@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.svs
+*.ndpi
+*.czi
+.DS_Store
+.env
