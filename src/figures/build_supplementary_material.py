@@ -186,10 +186,10 @@ PAIP 2020 R2P-MIL (Target ROC / Source Thr.) & 0.945 & -- & 0.145 & -- & 57.1\% 
 def build_table_s5_seeds() -> str:
     df = pd.read_csv(REV_DIR / "wave4/seed_summary_20261216_attempt1/per_seed.csv")
     label_map = {
-        "r2p_mil": "R2P-MIL", "r2p_wo_pathway": "w/o Pathway", "tangle": "TANGLE",
+        "r2p_mil": "R2P-MIL", "w_o_pathway": "w/o Pathway", "tangle": "TANGLE",
         "wsi_only": "WSI-only", "abmil": "ABMIL"
     }
-    order = ["r2p_mil", "r2p_wo_pathway", "tangle", "wsi_only", "abmil"]
+    order = ["r2p_mil", "w_o_pathway", "tangle", "wsi_only", "abmil"]
     rows = []
     for m in order:
         sub_m = df[df["method"] == m]
@@ -367,8 +367,8 @@ CPTAC slide limitation & GDC returned no slide-level tissue-type records matchab
 {build_table_s6_hallmarks()}
 {build_tables_s7_s8_s9()}
 
-\section*{{Supplementary Note S2: Anonymized Reproducibility Package and Compute Accounting}}
-To support transparent peer review, our anonymized review package includes: (1) full PyTorch training and evaluation scripts for R2P-MIL, WSI-only, ABMIL, TransMIL, Visual SSL, Shuffled RNA, and the $2\times2$ TANGLE-schedule adaptation; (2) locked five-fold patient split manifests and all-label expansion manifests; (3) the 20-case QC exclusion list; (4) exact hyperparameter configs (seeds 20260715/16/17, inner-validation splits, gradient-cached batch sweeps); and (5) summary CSV/JSON verification scripts. On a single NVIDIA RTX A6000 (48 GiB), R2P-MIL requires 1.89M parameters, 3.44 GiB peak training VRAM, and 8.57 ms/case feature-to-head inference (measured across 47 PAIP 2020 slides), compared with 7.09M parameters, 9.35 GiB VRAM, and 24.95 ms/case for TANGLE, and 22.55 ms/case for TransMIL.
+\section*{{Supplementary Note S2: Public Code Repository and Compute Accounting}}
+All training, evaluation, ablation, external-transfer, and figure-generation code, together with audited summary artifacts, are publicly available at \url{{https://github.com/huo-yan-nan-hai/R2P-MIL}}. Specifically, the repository provides: (1) full PyTorch training and evaluation scripts for R2P-MIL, WSI-only, ABMIL, TransMIL, Visual SSL, Shuffled RNA, and the $2\times2$ TANGLE-schedule adaptation; (2) Wave 1--4 audit and statistical scripts (paired bootstrap, TMB subgroup/calibration diagnostics, external PAIP/SurGen/HEST-1k evaluation, official CMS1--4 probes, 3-seed stability, and hyperparameter sensitivity); (3) pure-code vector figure and supplementary table generators; and (4) audited CSV summary artifacts backing Tables~I--VI and Tables~S1--S9. On a single NVIDIA RTX A6000 (48 GiB), R2P-MIL requires 1.89M parameters, 3.44 GiB peak training VRAM, and 8.57 ms/case feature-to-head inference (measured across 47 PAIP 2020 slides), compared with 7.09M parameters, 9.35 GiB VRAM, and 24.95 ms/case for TANGLE, and 22.55 ms/case for TransMIL.
 
 \end{{document}}
 """
