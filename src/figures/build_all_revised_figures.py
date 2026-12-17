@@ -368,26 +368,30 @@ def build_fig3_mechanisms_and_stability():
     xs = [0, 1]
     axB.plot(xs, [0.820, 0.887], "-o", color=C_R2P, lw=1.7, markersize=4.4, markeredgecolor="white",
              markeredgewidth=0.5, label="R2P (TCGA)")
+    axB.plot(xs, [0.877, 0.897], "--o", color=C_WOPW, lw=1.4, markersize=4.1, markeredgecolor="white",
+             markeredgewidth=0.5, label="R2P (CPTAC)")
     axB.plot(xs, [0.856, 0.870], "-s", color=C_TANGLE, lw=1.45, markersize=4.1, markeredgecolor="white",
              markeredgewidth=0.5, label="TANGLE (TCGA)")
     axB.plot(xs, [0.901, 0.923], "--^", color=C_TRANSMIL, lw=1.4, markersize=4.3, markeredgecolor="white",
              markeredgewidth=0.5, label="TANGLE (CPTAC)")
 
-    axB.text(-0.08, 0.820, "0.820", ha="right", va="center", fontsize=6.2, color=C_R2P, fontweight="bold")
-    axB.text(1.08, 0.892, "0.887\n(+0.067)", ha="left", va="center", fontsize=5.9, color=C_R2P, fontweight="bold", linespacing=1.05)
-    axB.text(-0.08, 0.856, "0.856", ha="right", va="center", fontsize=6.2, color=C_TANGLE)
-    axB.text(1.08, 0.865, "0.870\n(+0.014)", ha="left", va="center", fontsize=5.9, color=C_TANGLE, linespacing=1.05)
-    axB.text(-0.08, 0.901, "0.901", ha="right", va="center", fontsize=6.2, color=C_TRANSMIL)
-    axB.text(1.08, 0.923, "0.923\n(+0.022)", ha="left", va="center", fontsize=5.9, color=C_TRANSMIL, linespacing=1.05)
+    axB.text(-0.08, 0.820, "0.820", ha="right", va="center", fontsize=6.0, color=C_R2P, fontweight="bold")
+    axB.text(1.08, 0.884, "0.887 (+0.067)", ha="left", va="center", fontsize=5.6, color=C_R2P, fontweight="bold")
+    axB.text(-0.08, 0.877, "0.877", ha="right", va="center", fontsize=6.0, color=C_WOPW)
+    axB.text(1.08, 0.899, "0.897 (+0.020)", ha="left", va="center", fontsize=5.6, color=C_WOPW)
+    axB.text(-0.08, 0.856, "0.856", ha="right", va="center", fontsize=6.0, color=C_TANGLE)
+    axB.text(1.08, 0.867, "0.870 (+0.014)", ha="left", va="center", fontsize=5.6, color=C_TANGLE)
+    axB.text(-0.08, 0.901, "0.901", ha="right", va="center", fontsize=6.0, color=C_TRANSMIL)
+    axB.text(1.08, 0.923, "0.923 (+0.022)", ha="left", va="center", fontsize=5.6, color=C_TRANSMIL)
 
     axB.set_xticks(xs)
     axB.set_xticklabels(["Flat ABMIL", "R2P Region"], fontweight="bold")
-    axB.set_xlim(-0.36, 1.50)
-    axB.set_ylim(0.80, 0.948)
+    axB.set_xlim(-0.36, 1.66)
+    axB.set_ylim(0.80, 0.945)
     axB.set_ylabel("MSI AUROC")
     axB.set_title("(B) 2×2 Architecture × Schedule", fontweight="bold", pad=26)
     axB.legend(loc="upper center", bbox_to_anchor=(0.48, 1.135), ncol=2, frameon=False,
-               fontsize=5.6, handletextpad=0.3, columnspacing=0.6)
+               fontsize=5.4, handletextpad=0.25, columnspacing=0.55)
     axB.grid(True, axis="y", linestyle=":", color="#CCCCCC", alpha=0.55)
 
     # --- Panel C: Data Efficiency (All-Label TCGA Expansion on Locked Test Folds) ---

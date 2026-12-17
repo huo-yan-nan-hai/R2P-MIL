@@ -1,0 +1,4085 @@
+{
+  "status": "passed",
+  "scope": "OpenSlide metadata only; no image pixels decoded",
+  "tcga_manifest_sha256": "a50ff64b1aaf475e753c63caeda1d30d5a234dd3b4fad760e676558400a6f32a",
+  "cptac_manifest_sha256": "97341752f8deee242e347bd39d162a35d82270f756adaee5b750ad1624eb8a69",
+  "tcga": {
+    "slides_opened": 352,
+    "mpp_x_distribution_um_per_px": {
+      "0.2325": 14,
+      "0.2456": 5,
+      "0.2457": 1,
+      "0.2465": 6,
+      "0.2468": 29,
+      "0.2472": 4,
+      "0.248": 1,
+      "0.252": 264,
+      "0.2525": 9,
+      "0.2527": 17,
+      "0.2533": 1,
+      "0.263447": 1
+    },
+    "mpp_y_distribution_um_per_px": {
+      "0.2325": 14,
+      "0.2456": 5,
+      "0.2457": 1,
+      "0.2465": 6,
+      "0.2468": 29,
+      "0.2472": 4,
+      "0.248": 1,
+      "0.252": 264,
+      "0.2525": 9,
+      "0.2527": 17,
+      "0.2533": 1,
+      "0.263447": 1
+    },
+    "grid_side_mm_min_median_max": [
+      0.8332800000000001,
+      0.903168,
+      0.944194048
+    ],
+    "slides": [
+      {
+        "slide": "TCGA-3L-AA1B-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-3L-AA1B-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-3L-AA1B-01Z-00-DX2.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-3L-AA1B-01Z-00-DX2.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-4N-A93T-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-4N-A93T-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-4N-A93T-01Z-00-DX2.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-4N-A93T-01Z-00-DX2.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-4T-AA8H-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-4T-AA8H-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-5M-AAT4-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-5M-AAT4-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-5M-AAT5-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-5M-AAT5-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-5M-AAT6-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-5M-AAT6-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-5M-AATE-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-5M-AATE-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-A6-2675-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-2675-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-2682-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-2682-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-2684-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-2684-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-2685-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-2685-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-2686-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-2686-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-4105-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-4105-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5656-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5656-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5657-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5657-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5659-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5659-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5660-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5660-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5661-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5661-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5662-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5662-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5664-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5664-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5665-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5665-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5666-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5666-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-5667-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-5667-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6137-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6137-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6138-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6138-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6140-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6140-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6141-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6141-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6142-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6142-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6648-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6648-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6649-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6649-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6650-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6650-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6651-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6651-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6652-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6652-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6653-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6653-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-6654-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-6654-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-A6-A565-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-A565-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2465,
+        "mpp_y_um_per_px": 0.2465,
+        "3584_px_grid_side_mm": 0.883456
+      },
+      {
+        "slide": "TCGA-A6-A566-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-A566-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2465,
+        "mpp_y_um_per_px": 0.2465,
+        "3584_px_grid_side_mm": 0.883456
+      },
+      {
+        "slide": "TCGA-A6-A567-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-A567-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2465,
+        "mpp_y_um_per_px": 0.2465,
+        "3584_px_grid_side_mm": 0.883456
+      },
+      {
+        "slide": "TCGA-A6-A56B-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-A56B-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2465,
+        "mpp_y_um_per_px": 0.2465,
+        "3584_px_grid_side_mm": 0.883456
+      },
+      {
+        "slide": "TCGA-A6-A5ZU-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-A5ZU-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2465,
+        "mpp_y_um_per_px": 0.2465,
+        "3584_px_grid_side_mm": 0.883456
+      },
+      {
+        "slide": "TCGA-A6-A5ZU-01Z-00-DX2.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-A6-A5ZU-01Z-00-DX2.svs",
+        "mpp_x_um_per_px": 0.2465,
+        "mpp_y_um_per_px": 0.2465,
+        "3584_px_grid_side_mm": 0.883456
+      },
+      {
+        "slide": "TCGA-AA-3526-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-3526-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AA-3675-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-3675-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AA-3685-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-3685-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AA-A01P-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-A01P-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AA-A01X-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-A01X-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AA-A01Z-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-A01Z-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AA-A02K-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-A02K-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AA-A02Y-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AA-A02Y-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AD-5900-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-5900-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6548-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6548-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6888-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6888-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6889-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6889-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6890-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6890-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6895-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6895-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6899-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6899-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6901-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6901-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6963-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6963-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6964-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6964-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-6965-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-6965-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-A5EJ-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-A5EJ-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AD-A5EK-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AD-A5EK-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-2687-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-2687-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-2690-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-2690-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-2693-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-2693-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-3911-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-3911-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-4110-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-4110-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-5654-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-5654-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-6136-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-6136-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-6655-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-6655-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-6672-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-6672-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AF-A56K-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-A56K-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2456,
+        "mpp_y_um_per_px": 0.2456,
+        "3584_px_grid_side_mm": 0.8802304000000001
+      },
+      {
+        "slide": "TCGA-AF-A56L-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-A56L-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2456,
+        "mpp_y_um_per_px": 0.2456,
+        "3584_px_grid_side_mm": 0.8802304000000001
+      },
+      {
+        "slide": "TCGA-AF-A56N-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AF-A56N-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.248,
+        "mpp_y_um_per_px": 0.248,
+        "3584_px_grid_side_mm": 0.888832
+      },
+      {
+        "slide": "TCGA-AG-3902-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AG-3902-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AG-4021-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AG-4021-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AG-4022-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AG-4022-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-AH-6544-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AH-6544-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AH-6547-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AH-6547-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AH-6549-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AH-6549-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AH-6643-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AH-6643-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AH-6644-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AH-6644-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AH-6897-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AH-6897-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AH-6903-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AH-6903-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AM-5820-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AM-5820-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AM-5821-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AM-5821-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AU-3779-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AU-3779-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-AU-6004-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AU-6004-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AY-5543-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-5543-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2457,
+        "mpp_y_um_per_px": 0.2457,
+        "3584_px_grid_side_mm": 0.8805888
+      },
+      {
+        "slide": "TCGA-AY-6196-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-6196-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AY-6197-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-6197-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AY-6386-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-6386-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AY-A54L-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-A54L-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2472,
+        "mpp_y_um_per_px": 0.2472,
+        "3584_px_grid_side_mm": 0.8859648
+      },
+      {
+        "slide": "TCGA-AY-A69D-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-A69D-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2472,
+        "mpp_y_um_per_px": 0.2472,
+        "3584_px_grid_side_mm": 0.8859648
+      },
+      {
+        "slide": "TCGA-AY-A71X-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-A71X-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2472,
+        "mpp_y_um_per_px": 0.2472,
+        "3584_px_grid_side_mm": 0.8859648
+      },
+      {
+        "slide": "TCGA-AY-A8YK-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AY-A8YK-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2472,
+        "mpp_y_um_per_px": 0.2472,
+        "3584_px_grid_side_mm": 0.8859648
+      },
+      {
+        "slide": "TCGA-AZ-4313-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-4313-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-4315-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-4315-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-4614-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-4614-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-4615-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-4615-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-4616-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-4616-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-4682-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-4682-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-4684-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-4684-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-5403-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-5403-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-5407-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-5407-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6598-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6598-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6599-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6599-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6600-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6600-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6601-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6601-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6603-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6603-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6605-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6605-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6606-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6606-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6607-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6607-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-AZ-6608-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-AZ-6608-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-BM-6198-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-BM-6198-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-5254-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-5254-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-5255-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-5255-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-5256-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-5256-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-5796-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-5796-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-5797-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-5797-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-6715-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-6715-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-6716-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-6716-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-6717-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-6717-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-6718-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-6718-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CA-6719-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CA-6719-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CI-6622-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CI-6622-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CI-6624-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CI-6624-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-4947-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-4947-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-4948-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-4948-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-4950-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-4950-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-4951-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-4951-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-4952-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-4952-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-5912-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-5912-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-5913-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-5913-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-5914-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-5914-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-5915-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-5915-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-5916-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-5916-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-6746-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-6746-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-6747-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-6747-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-6748-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-6748-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CK-6751-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CK-6751-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CL-4957-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CL-4957-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CL-5917-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CL-5917-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CL-5918-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CL-5918-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-4743-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-4743-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-4744-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-4744-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-4747-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-4747-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-4751-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-4751-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5344-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5344-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5348-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5348-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5349-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5349-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5860-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5860-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5861-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5861-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5862-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5862-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5863-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5863-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5864-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5864-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-5868-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-5868-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6161-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6161-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6162-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6162-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6163-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6163-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6164-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6164-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6165-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6165-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6166-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6166-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6167-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6167-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6168-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6168-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6169-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6169-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6170-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6170-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6171-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6171-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6172-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6172-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6674-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6674-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6675-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6675-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6676-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6676-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6677-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6677-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6678-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6678-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6679-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6679-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-CM-6680-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-CM-6680-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-5537-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-5537-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-5538-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-5538-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-5539-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-5539-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-5540-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-5540-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-5541-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-5541-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6529-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6529-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6530-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6530-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6531-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6531-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6532-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6532-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6533-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6533-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6534-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6534-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6535-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6535-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6536-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6536-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6537-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6537-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6538-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6538-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6539-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6539-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6540-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6540-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6541-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6541-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6898-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6898-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6920-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6920-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6922-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6922-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6923-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6923-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6924-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6924-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6926-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6926-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6927-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6927-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6928-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6928-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6929-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6929-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6930-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6930-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6931-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6931-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-6932-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-6932-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-D5-7000-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-D5-7000-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-4745-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-4745-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-4749-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-4749-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-5337-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-5337-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-5869-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-5869-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6154-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6154-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6155-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6155-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6156-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6156-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6157-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6157-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6158-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6158-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6160-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6160-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6681-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6681-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6682-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6682-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DC-6683-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DC-6683-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DM-A0X9-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A0X9-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A0XD-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A0XD-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A0XF-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A0XF-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1D0-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1D0-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1D4-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1D4-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1D6-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1D6-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1D7-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1D7-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1D8-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1D8-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1D9-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1D9-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1DA-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1DA-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1DB-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1DB-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A1HA-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A1HA-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A280-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A280-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A282-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A282-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A285-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A285-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A288-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A288-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A28A-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A28A-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A28E-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A28E-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A28F-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A28F-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A28G-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A28G-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A28H-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A28H-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A28K-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A28K-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DM-A28M-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DM-A28M-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DT-5265-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DT-5265-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-DY-A0XA-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DY-A0XA-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DY-A1DC-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DY-A1DC-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DY-A1DD-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DY-A1DD-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DY-A1DE-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DY-A1DE-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DY-A1DF-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DY-A1DF-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-DY-A1DG-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-DY-A1DG-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2468,
+        "mpp_y_um_per_px": 0.2468,
+        "3584_px_grid_side_mm": 0.8845312
+      },
+      {
+        "slide": "TCGA-EF-5830-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EF-5830-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6506-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6506-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6507-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6507-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6508-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6508-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6509-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6509-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6510-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6510-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6511-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6511-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6512-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6512-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6513-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6513-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6514-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6514-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6881-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6881-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6882-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6882-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6883-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6883-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6884-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6884-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6885-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6885-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-6917-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-6917-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-7002-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-7002-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-EI-7004-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-EI-7004-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6459-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6459-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6460-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6460-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6461-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6461-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6463-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6463-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6569-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6569-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6570-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6570-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6703-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6703-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6704-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6704-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6805-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6805-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6806-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6806-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6807-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6807-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6808-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6808-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6809-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6809-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6854-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6854-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6855-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6855-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F4-6856-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F4-6856-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6464-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6464-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6465-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6465-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6571-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6571-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6702-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6702-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6810-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6810-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6811-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6811-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6812-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6812-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6813-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6813-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6814-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6814-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6861-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6861-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.263447,
+        "mpp_y_um_per_px": 0.263447,
+        "3584_px_grid_side_mm": 0.944194048
+      },
+      {
+        "slide": "TCGA-F5-6863-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6863-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-F5-6864-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-F5-6864-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6293-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6293-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6294-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6294-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6295-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6295-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6297-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6297-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6298-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6298-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6299-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6299-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6302-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6302-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6303-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6303-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6304-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6304-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6306-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6306-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6307-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6307-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6309-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6309-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6310-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6310-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6311-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6311-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6314-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6314-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6315-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6315-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6317-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6317-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6320-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6320-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6321-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6321-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6322-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6322-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6323-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6323-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6586-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6586-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6588-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6588-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6625-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6625-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6626-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6626-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6627-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6627-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G4-6628-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G4-6628-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G5-6233-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G5-6233-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G5-6235-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G5-6235-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G5-6572-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G5-6572-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-G5-6641-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-G5-6641-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.252,
+        "mpp_y_um_per_px": 0.252,
+        "3584_px_grid_side_mm": 0.903168
+      },
+      {
+        "slide": "TCGA-NH-A50T-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A50T-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2456,
+        "mpp_y_um_per_px": 0.2456,
+        "3584_px_grid_side_mm": 0.8802304000000001
+      },
+      {
+        "slide": "TCGA-NH-A50U-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A50U-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-NH-A50V-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A50V-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2456,
+        "mpp_y_um_per_px": 0.2456,
+        "3584_px_grid_side_mm": 0.8802304000000001
+      },
+      {
+        "slide": "TCGA-NH-A5IV-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A5IV-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2456,
+        "mpp_y_um_per_px": 0.2456,
+        "3584_px_grid_side_mm": 0.8802304000000001
+      },
+      {
+        "slide": "TCGA-NH-A6GA-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A6GA-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-NH-A6GB-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A6GB-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-NH-A6GC-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A6GC-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-NH-A6GC-06Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A6GC-06Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2525,
+        "mpp_y_um_per_px": 0.2525,
+        "3584_px_grid_side_mm": 0.90496
+      },
+      {
+        "slide": "TCGA-NH-A8F7-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A8F7-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-NH-A8F8-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-NH-A8F8-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QG-A5YV-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QG-A5YV-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QG-A5YW-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QG-A5YW-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QG-A5YX-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QG-A5YX-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QG-A5Z1-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QG-A5Z1-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QG-A5Z1-01Z-00-DX2.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QG-A5Z1-01Z-00-DX2.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QG-A5Z2-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QG-A5Z2-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QG-A5Z2-01Z-00-DX2.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QG-A5Z2-01Z-00-DX2.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-QL-A97D-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-QL-A97D-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      },
+      {
+        "slide": "TCGA-SS-A7HO-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-SS-A7HO-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2533,
+        "mpp_y_um_per_px": 0.2533,
+        "3584_px_grid_side_mm": 0.9078272000000001
+      },
+      {
+        "slide": "TCGA-T9-A92H-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-T9-A92H-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-T9-A92H-01Z-00-DX2.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-T9-A92H-01Z-00-DX2.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-T9-A92H-01Z-00-DX3.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-T9-A92H-01Z-00-DX3.svs",
+        "mpp_x_um_per_px": 0.2325,
+        "mpp_y_um_per_px": 0.2325,
+        "3584_px_grid_side_mm": 0.8332800000000001
+      },
+      {
+        "slide": "TCGA-WS-AB45-01Z-00-DX1.svs",
+        "source_path": "/home/datasets/public_datasets/Histopathology_public_dataset/TCGA_WSI/TCGA_DATAs/TCGA-CRC/FFPE/TCGA-WS-AB45-01Z-00-DX1.svs",
+        "mpp_x_um_per_px": 0.2527,
+        "mpp_y_um_per_px": 0.2527,
+        "3584_px_grid_side_mm": 0.9056768
+      }
+    ]
+  },
+  "cptac": {
+    "slides_opened": 223,
+    "mpp_x_distribution_um_per_px": {
+      "0.2501": 223
+    },
+    "mpp_y_distribution_um_per_px": {
+      "0.2501": 223
+    },
+    "grid_side_mm_min_median_max": [
+      0.8963584,
+      0.8963584,
+      0.8963584
+    ],
+    "slides": [
+      {
+        "slide": "01CO001-760f15d2-444c-4deb-b133-62f3ca.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO001/01CO001-760f15d2-444c-4deb-b133-62f3ca.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO005-05a33362-82bb-48ac-8feb-ad2ea1.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO005/01CO005-05a33362-82bb-48ac-8feb-ad2ea1.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO005-59891744-2db3-4541-a86a-7f911f.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO005/01CO005-59891744-2db3-4541-a86a-7f911f.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO005-900134d7-7100-4189-aa08-f3b009.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO005/01CO005-900134d7-7100-4189-aa08-f3b009.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO006-f9d6fb1b-988e-4d28-9272-cc672f.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO006/01CO006-f9d6fb1b-988e-4d28-9272-cc672f.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO008-8cc7e656-0152-4359-8566-0581c3.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO008/01CO008-8cc7e656-0152-4359-8566-0581c3.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO008-9452572f-e3ec-4063-a82e-43ac90.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO008/01CO008-9452572f-e3ec-4063-a82e-43ac90.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO008-dd3d1ffd-139e-42b4-b09a-591802.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO008/01CO008-dd3d1ffd-139e-42b4-b09a-591802.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO013-08071b2d-89b8-4e5a-8ee7-11719b.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO013/01CO013-08071b2d-89b8-4e5a-8ee7-11719b.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO013-7fa5c56a-2345-4a8c-b60b-36bddc.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO013/01CO013-7fa5c56a-2345-4a8c-b60b-36bddc.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO013-c7aeb685-31b3-445e-8177-a3e729.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO013/01CO013-c7aeb685-31b3-445e-8177-a3e729.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO014-a8b2aca2-6450-46b4-be95-f4ead8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO014/01CO014-a8b2aca2-6450-46b4-be95-f4ead8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO014-be2d5946-3452-4003-880a-e0372e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO014/01CO014-be2d5946-3452-4003-880a-e0372e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO014-c9730cb4-b52c-4ca8-9652-4509d0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO014/01CO014-c9730cb4-b52c-4ca8-9652-4509d0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO015-34c25790-b5bf-4dff-9e40-dea366.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO015/01CO015-34c25790-b5bf-4dff-9e40-dea366.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO015-6e20c8e9-ab75-4996-9296-445b00.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO015/01CO015-6e20c8e9-ab75-4996-9296-445b00.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO015-b873f54a-5a86-4dca-90f9-715820.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO015/01CO015-b873f54a-5a86-4dca-90f9-715820.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO019-573048dd-2502-40e0-8e8c-c41bb8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO019/01CO019-573048dd-2502-40e0-8e8c-c41bb8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO019-b734774e-f790-46ad-9064-fe1d59.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO019/01CO019-b734774e-f790-46ad-9064-fe1d59.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO022-525b8739-5c19-4ea1-986e-792581.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO022/01CO022-525b8739-5c19-4ea1-986e-792581.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO022-7a0266b4-b07c-41dc-8ddd-350e1b.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO022/01CO022-7a0266b4-b07c-41dc-8ddd-350e1b.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO022-927faf80-de47-424f-966d-eb0cc4.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO022/01CO022-927faf80-de47-424f-966d-eb0cc4.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO022-b4e91300-405e-4239-b8da-5e1a42.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO022/01CO022-b4e91300-405e-4239-b8da-5e1a42.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "01CO022-eb519615-41c6-403e-bc8e-e7622c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/01CO022/01CO022-eb519615-41c6-403e-bc8e-e7622c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO002-159c49fd-40ff-4616-b6b6-be21a6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO002/05CO002-159c49fd-40ff-4616-b6b6-be21a6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO002-7e32b2a3-29af-49f3-90d3-d56590.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO002/05CO002-7e32b2a3-29af-49f3-90d3-d56590.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO003-7cc7f69f-99f5-4b23-a9e0-ba0dc8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO003/05CO003-7cc7f69f-99f5-4b23-a9e0-ba0dc8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO005-21880d70-69eb-4f09-bea9-8de3e6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO005/05CO005-21880d70-69eb-4f09-bea9-8de3e6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO005-50f754a6-119b-4624-a6dc-763283.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO005/05CO005-50f754a6-119b-4624-a6dc-763283.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO005-a23ef085-a2a1-4ffc-9d1a-56c0f0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO005/05CO005-a23ef085-a2a1-4ffc-9d1a-56c0f0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO006-37219a7c-6fe2-4684-a494-d0be08.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO006/05CO006-37219a7c-6fe2-4684-a494-d0be08.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO006-a8955d38-7a72-4f9d-9c70-5c0f08.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO006/05CO006-a8955d38-7a72-4f9d-9c70-5c0f08.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO006-caf7d236-16ed-40c7-a1e1-ca01ad.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO006/05CO006-caf7d236-16ed-40c7-a1e1-ca01ad.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO007-9899e1ad-62e1-4cc2-91fc-49b85c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO007/05CO007-9899e1ad-62e1-4cc2-91fc-49b85c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO011-8495cc54-eb88-40ab-b03f-363edf.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO011/05CO011-8495cc54-eb88-40ab-b03f-363edf.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO011-c1b66358-d103-493c-b8ec-92c43b.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO011/05CO011-c1b66358-d103-493c-b8ec-92c43b.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO011-e2eb3672-3727-4c54-adfc-3ab198.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO011/05CO011-e2eb3672-3727-4c54-adfc-3ab198.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO014-124cee7c-1854-47d9-b803-fb3f49.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO014/05CO014-124cee7c-1854-47d9-b803-fb3f49.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO014-6968a80f-fd06-4669-b4bd-9a5cb5.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO014/05CO014-6968a80f-fd06-4669-b4bd-9a5cb5.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO014-9bba0a92-9eb5-42ba-8c0f-865141.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO014/05CO014-9bba0a92-9eb5-42ba-8c0f-865141.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO015-0aef1fe8-ca61-4113-81d0-d82ee7.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO015/05CO015-0aef1fe8-ca61-4113-81d0-d82ee7.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO015-416bb805-e4cd-4ca6-8fdd-1eec2d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO015/05CO015-416bb805-e4cd-4ca6-8fdd-1eec2d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO015-4d32d48d-90f8-4aa9-a70d-93fbc1.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO015/05CO015-4d32d48d-90f8-4aa9-a70d-93fbc1.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO020-803736b3-9ca9-4f9f-bdfe-8783e3.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO020/05CO020-803736b3-9ca9-4f9f-bdfe-8783e3.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO026-2606ea3f-cf02-4b20-8c88-4e7168.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO026/05CO026-2606ea3f-cf02-4b20-8c88-4e7168.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO026-41ee934e-f7a3-4ef5-8a83-e2ac56.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO026/05CO026-41ee934e-f7a3-4ef5-8a83-e2ac56.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO026-b2615b47-5ac2-4775-9205-50990d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO026/05CO026-b2615b47-5ac2-4775-9205-50990d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO028-b33d1f76-2405-4ae3-ba20-37fc71.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO028/05CO028-b33d1f76-2405-4ae3-ba20-37fc71.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO028-e0068ac5-f557-443a-bd4b-bdfcef.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO028/05CO028-e0068ac5-f557-443a-bd4b-bdfcef.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO029-58a92726-4d1f-4e44-8938-52b97d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO029/05CO029-58a92726-4d1f-4e44-8938-52b97d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO029-b80b976c-8496-4604-8f16-2ec2fa.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO029/05CO029-b80b976c-8496-4604-8f16-2ec2fa.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO029-fab6245c-89d9-469f-bf59-5ac2b9.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO029/05CO029-fab6245c-89d9-469f-bf59-5ac2b9.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO032-695b0b00-a86b-43c0-a6c8-50a840.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO032/05CO032-695b0b00-a86b-43c0-a6c8-50a840.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO032-7075cf34-0429-47d1-b7de-922165.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO032/05CO032-7075cf34-0429-47d1-b7de-922165.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO033-2f8b02e4-1848-4abc-a95e-dd9eb5.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO033/05CO033-2f8b02e4-1848-4abc-a95e-dd9eb5.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO033-a4ae882e-5378-4acb-bd16-ddd4e8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO033/05CO033-a4ae882e-5378-4acb-bd16-ddd4e8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO034-2815cb64-9b6e-49fc-bad2-7837f0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO034/05CO034-2815cb64-9b6e-49fc-bad2-7837f0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO034-42216d99-e8ff-43c9-b6db-28c3a6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO034/05CO034-42216d99-e8ff-43c9-b6db-28c3a6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO035-0f6ef7cd-ecc2-410d-b838-9430fc.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO035/05CO035-0f6ef7cd-ecc2-410d-b838-9430fc.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO035-1312a0e0-5025-433e-9670-0595bb.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO035/05CO035-1312a0e0-5025-433e-9670-0595bb.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO035-dfdf03a6-c324-4d8c-a909-ea7345.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO035/05CO035-dfdf03a6-c324-4d8c-a909-ea7345.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO037-5a007558-764c-463b-a788-fdbccb.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO037/05CO037-5a007558-764c-463b-a788-fdbccb.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO037-e2e83b72-b14b-4b06-9461-1115d6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO037/05CO037-e2e83b72-b14b-4b06-9461-1115d6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO037-f7c447bb-def9-4962-83d0-00c663.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO037/05CO037-f7c447bb-def9-4962-83d0-00c663.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO039-278e5a61-9d85-4b78-ac5d-e89ff6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO039/05CO039-278e5a61-9d85-4b78-ac5d-e89ff6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO039-66b57abc-0d49-46bb-a390-0e11a9.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO039/05CO039-66b57abc-0d49-46bb-a390-0e11a9.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO039-c952715e-35ca-4e18-ad6f-dd4e39.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO039/05CO039-c952715e-35ca-4e18-ad6f-dd4e39.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO041-b4dd4a04-5eda-43dd-8298-215b07.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO041/05CO041-b4dd4a04-5eda-43dd-8298-215b07.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO041-ce47b803-bd11-473f-b4a2-f99643.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO041/05CO041-ce47b803-bd11-473f-b4a2-f99643.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO041-fbe48b23-a4e7-4cb2-9767-9473ac.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO041/05CO041-fbe48b23-a4e7-4cb2-9767-9473ac.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO044-8af80ae9-2088-4124-91fb-8d6c17.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO044/05CO044-8af80ae9-2088-4124-91fb-8d6c17.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO045-92c1ebb5-ac1d-4bf5-a14f-516e1d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO045/05CO045-92c1ebb5-ac1d-4bf5-a14f-516e1d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO047-01bf1906-9bdc-41c3-89a0-b89ef6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO047/05CO047-01bf1906-9bdc-41c3-89a0-b89ef6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO047-506131e8-6460-472f-9e25-71f8b1.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO047/05CO047-506131e8-6460-472f-9e25-71f8b1.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO047-f6173181-0993-4a5f-a4cd-5f30b1.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO047/05CO047-f6173181-0993-4a5f-a4cd-5f30b1.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO048-4976cbf9-cad4-48ce-b234-622c70.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO048/05CO048-4976cbf9-cad4-48ce-b234-622c70.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO048-92f7419c-c57a-4b50-bdc9-4d09ca.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO048/05CO048-92f7419c-c57a-4b50-bdc9-4d09ca.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO049-56b6be96-9ee4-45ce-8e68-f448f4.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO049/05CO049-56b6be96-9ee4-45ce-8e68-f448f4.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO049-d7608884-a0d6-4e9e-aac7-6cd813.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO049/05CO049-d7608884-a0d6-4e9e-aac7-6cd813.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO050-17cd2121-d347-431c-9cc7-fbab14.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO050/05CO050-17cd2121-d347-431c-9cc7-fbab14.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO050-5271982c-5de1-4d6e-b414-b1f3ef.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO050/05CO050-5271982c-5de1-4d6e-b414-b1f3ef.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO050-b1cc5c9c-4bd6-44ef-9ae0-f91e78.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO050/05CO050-b1cc5c9c-4bd6-44ef-9ae0-f91e78.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO053-66b829db-1cdd-460d-b2f3-0e9ca9.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO053/05CO053-66b829db-1cdd-460d-b2f3-0e9ca9.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO053-c40de11e-c220-4f04-9ba1-083786.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO053/05CO053-c40de11e-c220-4f04-9ba1-083786.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO054-43192517-085e-450e-9481-0a6713.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO054/05CO054-43192517-085e-450e-9481-0a6713.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO054-e57f0b7a-b96c-4ee5-838a-80f338.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO054/05CO054-e57f0b7a-b96c-4ee5-838a-80f338.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "05CO055-ccaab7e8-e841-4397-80aa-370b58.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/05CO055/05CO055-ccaab7e8-e841-4397-80aa-370b58.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "06CO001-23252883-0253-41f0-85c5-f8b43e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/06CO001/06CO001-23252883-0253-41f0-85c5-f8b43e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "06CO001-87408d9e-4029-4e8f-b14c-8efc04.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/06CO001/06CO001-87408d9e-4029-4e8f-b14c-8efc04.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "06CO002-4b263734-430f-41dc-a296-8691f0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/06CO002/06CO002-4b263734-430f-41dc-a296-8691f0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "06CO002-da69a576-c1e8-4051-86dd-df6b7f.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/06CO002/06CO002-da69a576-c1e8-4051-86dd-df6b7f.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO005-c41e39fe-c26c-4421-ac9f-8a536a.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO005/09CO005-c41e39fe-c26c-4421-ac9f-8a536a.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO005-ec9afcc4-ccf7-4226-b0e8-d6897d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO005/09CO005-ec9afcc4-ccf7-4226-b0e8-d6897d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO005-f37310af-e89b-4114-a95e-a1616f.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO005/09CO005-f37310af-e89b-4114-a95e-a1616f.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO006-46f8ee83-175d-4f90-a596-de67ac.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO006/09CO006-46f8ee83-175d-4f90-a596-de67ac.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO006-c2c53076-b5db-4b7d-983c-a35740.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO006/09CO006-c2c53076-b5db-4b7d-983c-a35740.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO006-dfffd5bb-b7c7-4918-ab28-fd3167.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO006/09CO006-dfffd5bb-b7c7-4918-ab28-fd3167.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO008-aa0f5b40-3290-4255-8f4d-f45d4e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO008/09CO008-aa0f5b40-3290-4255-8f4d-f45d4e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO008-dbb83659-09df-4024-81ef-ad6ac7.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO008/09CO008-dbb83659-09df-4024-81ef-ad6ac7.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO011-1425a1a1-c835-47a2-a9b9-4db5d0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO011/09CO011-1425a1a1-c835-47a2-a9b9-4db5d0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO013-dffcac99-9eac-4717-aeb6-f4a2e7.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO013/09CO013-dffcac99-9eac-4717-aeb6-f4a2e7.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO014-1ea1d7ee-e382-4a68-8e7c-74e833.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO014/09CO014-1ea1d7ee-e382-4a68-8e7c-74e833.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO014-31e0ccb0-2756-4d35-b89c-e2dec4.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO014/09CO014-31e0ccb0-2756-4d35-b89c-e2dec4.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO014-8b9e4266-7754-4f2c-ac9e-329905.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO014/09CO014-8b9e4266-7754-4f2c-ac9e-329905.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO015-1ab06c24-ffc0-4323-a0cc-e9f5c5.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO015/09CO015-1ab06c24-ffc0-4323-a0cc-e9f5c5.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO015-7fd01ffe-59ae-46b2-a458-41e9d4.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO015/09CO015-7fd01ffe-59ae-46b2-a458-41e9d4.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO015-d068de5f-8394-46bc-b03a-c6dc9c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO015/09CO015-d068de5f-8394-46bc-b03a-c6dc9c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO018-372c900a-fced-4eef-9dc4-7282ec.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO018/09CO018-372c900a-fced-4eef-9dc4-7282ec.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO018-743c74e4-cd76-4f38-8cb4-3c9107.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO018/09CO018-743c74e4-cd76-4f38-8cb4-3c9107.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO019-79097be1-cd36-4a23-99d1-3d744f.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO019/09CO019-79097be1-cd36-4a23-99d1-3d744f.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO019-981d8993-e8aa-4f87-ae32-283ad3.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO019/09CO019-981d8993-e8aa-4f87-ae32-283ad3.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO019-b913f361-c5c2-4e49-91ca-719bd8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO019/09CO019-b913f361-c5c2-4e49-91ca-719bd8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO022-2ffe77b8-5e6b-42b3-9f02-4c6a20.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO022/09CO022-2ffe77b8-5e6b-42b3-9f02-4c6a20.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO022-c89c1638-e666-45fb-aa0d-b35d8d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO022/09CO022-c89c1638-e666-45fb-aa0d-b35d8d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "09CO022-f69deaeb-6b6f-4c61-8900-fd0f26.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/09CO022/09CO022-f69deaeb-6b6f-4c61-8900-fd0f26.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO005-bc574f73-89ba-44d7-992e-82622c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO005/11CO005-bc574f73-89ba-44d7-992e-82622c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO005-eaa1aff9-f90d-4351-8993-feb76b.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO005/11CO005-eaa1aff9-f90d-4351-8993-feb76b.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO007-799893aa-d523-4a08-9ea7-611cca.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO007/11CO007-799893aa-d523-4a08-9ea7-611cca.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO007-c7c71492-d281-4cc3-bab2-d7c0aa.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO007/11CO007-c7c71492-d281-4cc3-bab2-d7c0aa.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO008-98742d96-cc2f-43f0-9de2-bc7afe.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO008/11CO008-98742d96-cc2f-43f0-9de2-bc7afe.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO008-de439530-464e-481b-91ab-0685b9.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO008/11CO008-de439530-464e-481b-91ab-0685b9.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO010-0f757044-9bc8-4ed4-90f3-e0a49a.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO010/11CO010-0f757044-9bc8-4ed4-90f3-e0a49a.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO010-ae11951c-a14f-4dea-8b82-35aec6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO010/11CO010-ae11951c-a14f-4dea-8b82-35aec6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO018-3d797911-d476-436f-9cce-33e20c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO018/11CO018-3d797911-d476-436f-9cce-33e20c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO019-722378ea-d1a7-4cfc-aca5-ba45f9.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO019/11CO019-722378ea-d1a7-4cfc-aca5-ba45f9.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO020-321fb3b2-ebb6-4ea5-b737-081264.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO020/11CO020-321fb3b2-ebb6-4ea5-b737-081264.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO020-52d61ab1-5781-4b47-8e88-37c2ea.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO020/11CO020-52d61ab1-5781-4b47-8e88-37c2ea.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO021-642fc6c3-8d4a-4e3d-ad0a-cc088a.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO021/11CO021-642fc6c3-8d4a-4e3d-ad0a-cc088a.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO021-cf795cd2-317b-4897-a35e-390001.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO021/11CO021-cf795cd2-317b-4897-a35e-390001.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO022-21c6f56a-8881-421b-81fa-c354cb.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO022/11CO022-21c6f56a-8881-421b-81fa-c354cb.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO022-2b810478-7956-4a8b-870d-184859.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO022/11CO022-2b810478-7956-4a8b-870d-184859.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO027-1435c3d6-a697-422f-9a8b-2cceef.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO027/11CO027-1435c3d6-a697-422f-9a8b-2cceef.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO027-5da00abd-5fa7-4deb-95f1-7982e0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO027/11CO027-5da00abd-5fa7-4deb-95f1-7982e0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO030-4cdeecb5-19fb-493c-91f5-eb0efc.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO030/11CO030-4cdeecb5-19fb-493c-91f5-eb0efc.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO030-ab01157f-21d9-491d-8cad-167f21.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO030/11CO030-ab01157f-21d9-491d-8cad-167f21.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO031-255fbb3b-890c-458b-afe9-217a5d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO031/11CO031-255fbb3b-890c-458b-afe9-217a5d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO031-c6ae57a7-65a0-438e-bae2-97b1c8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO031/11CO031-c6ae57a7-65a0-438e-bae2-97b1c8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO032-01d1ffca-4235-4dfe-bf62-56f71d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO032/11CO032-01d1ffca-4235-4dfe-bf62-56f71d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO032-615a007c-8d19-4e95-b246-43f9a0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO032/11CO032-615a007c-8d19-4e95-b246-43f9a0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO033-8960a27e-69d8-4ec8-a795-c6cf8a.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO033/11CO033-8960a27e-69d8-4ec8-a795-c6cf8a.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO033-9c034adf-d6be-4525-84c3-552d3c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO033/11CO033-9c034adf-d6be-4525-84c3-552d3c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO036-21cab01c-e968-42cc-9651-1e53c0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO036/11CO036-21cab01c-e968-42cc-9651-1e53c0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO036-2739ad00-dcb2-4485-ac9b-b77851.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO036/11CO036-2739ad00-dcb2-4485-ac9b-b77851.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO037-1563ef63-d2e6-406f-adc1-255949.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO037/11CO037-1563ef63-d2e6-406f-adc1-255949.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO039-d6584b4a-ca99-4a2a-8b4e-c8b22e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO039/11CO039-d6584b4a-ca99-4a2a-8b4e-c8b22e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO039-e295a7d1-a0d0-4b0b-bdc2-729a0d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO039/11CO039-e295a7d1-a0d0-4b0b-bdc2-729a0d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO042-2167c594-c33f-4795-b95b-69bd07.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO042/11CO042-2167c594-c33f-4795-b95b-69bd07.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO043-591fb460-703a-437d-8d9a-ff2a35.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO043/11CO043-591fb460-703a-437d-8d9a-ff2a35.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO043-90cfa6ba-f874-48b5-9cd0-f65426.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO043/11CO043-90cfa6ba-f874-48b5-9cd0-f65426.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO044-7e3d5ae0-3dcc-4207-8dd2-59ab4b.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO044/11CO044-7e3d5ae0-3dcc-4207-8dd2-59ab4b.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO044-b605fafc-f7dd-44cc-9c86-da04e3.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO044/11CO044-b605fafc-f7dd-44cc-9c86-da04e3.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO045-d097d43a-af93-4c15-8c16-eb8d7e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO045/11CO045-d097d43a-af93-4c15-8c16-eb8d7e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO045-f4bccfe4-98d0-466b-a6d7-44341b.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO045/11CO045-f4bccfe4-98d0-466b-a6d7-44341b.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO047-3ca0ab23-70ae-4083-bd7d-9f71d8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO047/11CO047-3ca0ab23-70ae-4083-bd7d-9f71d8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO047-cd6a4013-2958-44b9-a4f1-45c9e4.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO047/11CO047-cd6a4013-2958-44b9-a4f1-45c9e4.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO048-43e0432b-343d-4e12-817f-21281c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO048/11CO048-43e0432b-343d-4e12-817f-21281c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO048-cfb4831f-e9ee-4e11-80fb-958f6f.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO048/11CO048-cfb4831f-e9ee-4e11-80fb-958f6f.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO051-f2a13f8d-b129-4567-beae-049b15.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO051/11CO051-f2a13f8d-b129-4567-beae-049b15.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO051-f6b1079b-9d67-4c63-b3d0-d562b5.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO051/11CO051-f6b1079b-9d67-4c63-b3d0-d562b5.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO052-0630ecb0-b664-4e75-bb3c-fb62ee.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO052/11CO052-0630ecb0-b664-4e75-bb3c-fb62ee.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO052-b97ac2ac-804d-4a14-966b-21b10d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO052/11CO052-b97ac2ac-804d-4a14-966b-21b10d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO053-092c5a37-325b-4181-b230-2d8fff.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO053/11CO053-092c5a37-325b-4181-b230-2d8fff.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO053-ecf1ca92-c8b7-470f-baf4-81cf73.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO053/11CO053-ecf1ca92-c8b7-470f-baf4-81cf73.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO054-9bf309bc-0fb6-4060-aba2-888eb3.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO054/11CO054-9bf309bc-0fb6-4060-aba2-888eb3.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO054-f6a7f764-2495-4a1d-89a2-e12f51.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO054/11CO054-f6a7f764-2495-4a1d-89a2-e12f51.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO057-e515eb5c-8005-416a-9b42-59de9d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO057/11CO057-e515eb5c-8005-416a-9b42-59de9d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO058-d3078fa8-0692-411f-8441-0c7c48.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO058/11CO058-d3078fa8-0692-411f-8441-0c7c48.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO059-d4afb9cf-2f90-44b9-bd60-d03069.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO059/11CO059-d4afb9cf-2f90-44b9-bd60-d03069.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO060-be619b8a-e19c-4bad-9530-5cd380.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO060/11CO060-be619b8a-e19c-4bad-9530-5cd380.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO060-fe4b3b1c-9f7f-4109-8a76-ca1d6f.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO060/11CO060-fe4b3b1c-9f7f-4109-8a76-ca1d6f.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO061-8c73f3a5-fea8-4942-90c0-966f66.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO061/11CO061-8c73f3a5-fea8-4942-90c0-966f66.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO062-e8faa3a7-9fc7-428e-9334-a0afd0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO062/11CO062-e8faa3a7-9fc7-428e-9334-a0afd0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO070-c8694e31-2c8f-4eb6-a7ef-a137d9.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO070/11CO070-c8694e31-2c8f-4eb6-a7ef-a137d9.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO070-f383abb4-131c-4dff-865f-ef7e43.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO070/11CO070-f383abb4-131c-4dff-865f-ef7e43.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO072-0f238226-864c-4de0-8c61-01e729.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO072/11CO072-0f238226-864c-4de0-8c61-01e729.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO072-64b606d7-d40f-41ae-b220-a66324.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO072/11CO072-64b606d7-d40f-41ae-b220-a66324.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO077-5557e478-3e6f-475b-8acc-1b4159.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO077/11CO077-5557e478-3e6f-475b-8acc-1b4159.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO077-dbec2531-96e2-4ba5-bde0-b6ba5a.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO077/11CO077-dbec2531-96e2-4ba5-bde0-b6ba5a.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO079-77c493b1-34ba-4efc-8def-987116.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO079/11CO079-77c493b1-34ba-4efc-8def-987116.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "11CO079-f6afe41c-111d-4818-8485-fe95e0.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/11CO079/11CO079-f6afe41c-111d-4818-8485-fe95e0.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO002-5a85e6e7-35ab-4ca9-ab62-707e77.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO002/14CO002-5a85e6e7-35ab-4ca9-ab62-707e77.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO002-7884aa97-6fc9-4b94-a6d3-c96edb.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO002/14CO002-7884aa97-6fc9-4b94-a6d3-c96edb.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO002-9efa91b4-1ad3-4758-83f9-c2fc25.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO002/14CO002-9efa91b4-1ad3-4758-83f9-c2fc25.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO003-ea6df59d-5240-4927-b19d-d44590.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO003/14CO003-ea6df59d-5240-4927-b19d-d44590.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO003-fca55a75-883a-40fe-859d-fbc72e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO003/14CO003-fca55a75-883a-40fe-859d-fbc72e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO003-fd4edc52-09ef-4b01-be7c-f23f05.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO003/14CO003-fd4edc52-09ef-4b01-be7c-f23f05.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO005-db3f5ad9-d14d-4126-a3e7-d80faa.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO005/14CO005-db3f5ad9-d14d-4126-a3e7-d80faa.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "14CO005-ec35366b-9add-42c6-8e02-b467e2.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/14CO005/14CO005-ec35366b-9add-42c6-8e02-b467e2.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "15CO001-c2db7236-990c-42b6-9ffb-2ad150.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/15CO001/15CO001-c2db7236-990c-42b6-9ffb-2ad150.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "15CO001-cd89ffbb-574a-4052-bd9a-00c890.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/15CO001/15CO001-cd89ffbb-574a-4052-bd9a-00c890.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "15CO002-74f7759a-279c-4098-b080-358900.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/15CO002/15CO002-74f7759a-279c-4098-b080-358900.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "15CO002-c65afd57-530c-4366-b2c8-463a46.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/15CO002/15CO002-c65afd57-530c-4366-b2c8-463a46.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO002-491b5c1f-745b-43ed-b5b8-73ae8c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO002/16CO002-491b5c1f-745b-43ed-b5b8-73ae8c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO002-6f5853a3-1d47-4a54-94dc-970c1c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO002/16CO002-6f5853a3-1d47-4a54-94dc-970c1c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO002-820a3f08-5bb1-44b3-a133-ee167e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO002/16CO002-820a3f08-5bb1-44b3-a133-ee167e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO003-47b9deba-dea0-4e0c-8b0a-4864c3.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO003/16CO003-47b9deba-dea0-4e0c-8b0a-4864c3.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO003-526c3664-5b9b-4a2b-a00e-a14623.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO003/16CO003-526c3664-5b9b-4a2b-a00e-a14623.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO006-4bb08fad-fa5e-471e-978b-6b09ab.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO006/16CO006-4bb08fad-fa5e-471e-978b-6b09ab.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO006-97423edb-6f19-4b41-a7cb-af1635.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO006/16CO006-97423edb-6f19-4b41-a7cb-af1635.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO006-d7a1d7b7-a6a1-4cc8-b6a2-343515.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO006/16CO006-d7a1d7b7-a6a1-4cc8-b6a2-343515.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO006-d90e784a-b818-4aeb-ad47-6d3419.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO006/16CO006-d90e784a-b818-4aeb-ad47-6d3419.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO011-7782134d-02db-44ee-adfa-fc1372.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO011/16CO011-7782134d-02db-44ee-adfa-fc1372.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO011-a90eb718-6a8f-4cbf-89c1-f9e9bd.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO011/16CO011-a90eb718-6a8f-4cbf-89c1-f9e9bd.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO011-c5e9fc3f-27a8-4b53-8591-6b648a.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO011/16CO011-c5e9fc3f-27a8-4b53-8591-6b648a.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO012-6a9a1d66-d666-44df-a68e-ddc58d.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO012/16CO012-6a9a1d66-d666-44df-a68e-ddc58d.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "16CO012-ca6d1f65-9ff2-4b02-828d-4dee4a.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/16CO012/16CO012-ca6d1f65-9ff2-4b02-828d-4dee4a.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "20CO001-b2400046-1d25-429d-a821-6040a6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/20CO001/20CO001-b2400046-1d25-429d-a821-6040a6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "20CO001-d8345fa1-f692-4025-bc82-bfaec6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/20CO001/20CO001-d8345fa1-f692-4025-bc82-bfaec6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "20CO003-2d266d2d-4bb3-436c-a3e7-06acb2.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/20CO003/20CO003-2d266d2d-4bb3-436c-a3e7-06acb2.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "20CO003-87802c46-f41e-4baf-9d30-a6330c.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/20CO003/20CO003-87802c46-f41e-4baf-9d30-a6330c.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "20CO004-e196a0b4-2a05-43de-bb30-ceb761.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/20CO004/20CO004-e196a0b4-2a05-43de-bb30-ceb761.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "20CO004-e6381203-174e-47d4-a400-a50631.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/20CO004/20CO004-e6381203-174e-47d4-a400-a50631.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "20CO007-0065bfd9-e1b9-43a8-9379-9658ba.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/20CO007/20CO007-0065bfd9-e1b9-43a8-9379-9658ba.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "21CO006-5f823547-ee16-45b7-a6a0-ef25d6.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/21CO006/21CO006-5f823547-ee16-45b7-a6a0-ef25d6.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "21CO007-a467b905-fc0b-427b-8753-6d38dd.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/21CO007/21CO007-a467b905-fc0b-427b-8753-6d38dd.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "21CO007-e98cdedc-c426-44c1-84b0-dcaf52.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/21CO007/21CO007-e98cdedc-c426-44c1-84b0-dcaf52.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "22CO004-03b36559-7cf4-4c07-bd5c-8eaeab.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/22CO004/22CO004-03b36559-7cf4-4c07-bd5c-8eaeab.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "22CO004-a2f03d85-5f1a-4b3e-9dbf-74e67e.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/22CO004/22CO004-a2f03d85-5f1a-4b3e-9dbf-74e67e.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "22CO006-4d86cf19-8d5b-46b5-ab4c-ace0b2.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/22CO006/22CO006-4d86cf19-8d5b-46b5-ab4c-ace0b2.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "22CO006-e1cd3d70-132b-452f-ba10-026721.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/22CO006/22CO006-e1cd3d70-132b-452f-ba10-026721.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "24CO005-b75e68fd-cfa1-4e9e-b4c1-a57ad8.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/24CO005/24CO005-b75e68fd-cfa1-4e9e-b4c1-a57ad8.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "27CO004-6cf8ca7a-35ff-4227-a084-623349.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/27CO004/27CO004-6cf8ca7a-35ff-4227-a084-623349.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      },
+      {
+        "slide": "27CO004-d0511ea6-43c3-4c61-b08e-cf49b7.svs",
+        "source_path": "/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA/WSI_SVS/27CO004/27CO004-d0511ea6-43c3-4c61-b08e-cf49b7.svs",
+        "mpp_x_um_per_px": 0.2501,
+        "mpp_y_um_per_px": 0.2501,
+        "3584_px_grid_side_mm": 0.8963584
+      }
+    ]
+  }
+}
