@@ -1,8 +1,8 @@
 {
   "created_at": "2026-07-12T12:06:07",
-  "source_step2": "/home/datasets/public_datasets/zyb_data/CRC/data/tcga_crc_multimodal_step2_20260708",
-  "clean_step2": "/home/datasets/public_datasets/zyb_data/CRC/data/tcga_crc_multimodal_step2_20260712_exclude_bad25",
-  "bad_slide_csv": "/home/datasets/public_datasets/zyb_data/CRC/lists/tcga_crc_missing25_slides_mpp02325_20260707.csv",
+  "source_step2": "/CRC/data/tcga_crc_multimodal_step2_20260708",
+  "clean_step2": "/CRC/data/tcga_crc_multimodal_step2_20260712_exclude_bad25",
+  "bad_slide_csv": "/CRC/lists/tcga_crc_missing25_slides_mpp02325_20260707.csv",
   "policy": "exclude any case containing one of the 25 mpp=0.2325 forced slides from paired training/evaluation manifests; keep raw data untouched",
   "n_bad_slides": 25,
   "n_bad_cases_from_slide_ids": 25,
