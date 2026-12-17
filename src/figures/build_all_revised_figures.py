@@ -275,31 +275,30 @@ def build_fig2_tcga_classification():
         return float(sub["mean"].iloc[0]), float(sub["std"].iloc[0])
 
     methods_b = [
-        ("R2P-MIL", C_R2P, "o", 6.2, 1.35, 10, lambda g: lookup_mut("R2P", g)),
-        ("TANGLE", C_TANGLE, "s", 4.8, 0.95, 8, lambda g: lookup_mut("TANGLE", g)),
-        ("TransMIL", C_TRANSMIL, "^", 5.0, 0.90, 7, lambda g: tm_map[g]),
-        ("TITAN (probe)", C_TITAN, "D", 5.0, 0.95, 9, lambda g: (
+        ("R2P-MIL", C_R2P, "o", 4.6, 1.10, 10, lambda g: lookup_mut("R2P", g)),
+        ("TANGLE", C_TANGLE, "s", 3.6, 0.85, 8, lambda g: lookup_mut("TANGLE", g)),
+        ("TransMIL", C_TRANSMIL, "^", 3.8, 0.80, 7, lambda g: tm_map[g]),
+        ("TITAN (probe)", C_TITAN, "D", 3.7, 0.85, 9, lambda g: (
             float(tit_6g[tit_6g["gene"].str.upper() == g]["fold_mean_auc"].iloc[0]),
             float(tit_6g[tit_6g["gene"].str.upper() == g]["fold_auc_sample_sd"].iloc[0]),
         )),
-        ("ABMIL", C_ABMIL, "v", 4.6, 0.85, 5, lambda g: lookup_mut("ABMIL", g)),
-        ("WSI-only", C_WSI, "P", 4.8, 0.85, 6, lambda g: lookup_mut("WSI", g)),
+        ("ABMIL", C_ABMIL, "v", 3.6, 0.78, 5, lambda g: lookup_mut("ABMIL", g)),
+        ("WSI-only", C_WSI, "P", 3.7, 0.78, 6, lambda g: lookup_mut("WSI", g)),
     ]
 
     x = np.arange(len(genes))
-    # Subtle alternating vertical bands per gene for crystal-clear visual grouping
     for gi in range(len(genes)):
         if gi % 2 == 1:
             axB.axvspan(gi - 0.44, gi + 0.44, color="#F3F5F8", zorder=0)
 
-    offsets = np.linspace(-0.29, 0.29, len(methods_b))
+    offsets = np.linspace(-0.28, 0.28, len(methods_b))
     for (mname, col, mk, ms, elw, zo, fn), off in zip(methods_b, offsets):
         vals = [fn(g)[0] for g in genes]
         sds = [fn(g)[1] for g in genes]
         axB.errorbar(
             x + off, vals, yerr=sds, fmt=mk, color=col,
-            markersize=ms, markeredgecolor="white", markeredgewidth=0.6,
-            elinewidth=elw, capsize=1.8, alpha=0.95 if mname == "R2P-MIL" else 0.88,
+            markersize=ms, markeredgecolor="white", markeredgewidth=0.5,
+            elinewidth=elw, capsize=1.35, alpha=0.95 if mname == "R2P-MIL" else 0.88,
             zorder=zo, label=mname
         )
 
@@ -309,9 +308,9 @@ def build_fig2_tcga_classification():
     axB.set_ylabel("Five-Fold Mean AUROC (± SD)")
     axB.set_xlim(-0.52, len(genes) - 0.48)
     axB.set_ylim(0.38, 0.96)
-    axB.set_title("(B) TCGA Six-Gene Mutation Panel (All Six Comparators)", fontweight="bold", pad=22)
+    axB.set_title("(B) TCGA Six-Gene Mutation Panel", fontweight="bold", pad=22)
     axB.legend(loc="upper center", bbox_to_anchor=(0.5, 1.09), ncol=3, frameon=False,
-               fontsize=6.5, handletextpad=0.35, columnspacing=1.0)
+               fontsize=6.4, handletextpad=0.35, columnspacing=1.0, markerscale=0.95)
     axB.grid(True, axis="y", linestyle=":", color="#CCCCCC", alpha=0.55)
 
     save_fig(fig, "fig2_tcga_classification")
@@ -323,8 +322,8 @@ def build_fig2_tcga_classification():
 def build_fig3_mechanisms_and_stability():
     seeds = pd.read_csv(REV_DIR / "wave4/seed_summary_20261216_attempt1/per_seed.csv")
 
-    fig = plt.figure(figsize=(8.8, 3.55))
-    gs = GridSpec(1, 3, width_ratios=[1.18, 1.08, 1.16], wspace=0.52)
+    fig = plt.figure(figsize=(9.1, 3.65))
+    gs = GridSpec(1, 3, width_ratios=[1.15, 1.12, 1.18], wspace=0.58)
 
     # --- Panel A: 3-Seed Retraining Stability (MSI AUROC with individual seed points) ---
     axA = fig.add_subplot(gs[0, 0])
@@ -344,51 +343,51 @@ def build_fig3_mechanisms_and_stability():
         vals = sub["fold_mean"].values
         mu, sd = float(np.mean(vals)), float(np.std(vals, ddof=1))
         for j, (_, row) in enumerate(sub.sort_values("seed").iterrows()):
-            axA.scatter(row["fold_mean"], idx + (j - 1) * 0.14, s=24, color=col, alpha=0.48,
+            axA.scatter(row["fold_mean"], idx + (j - 1) * 0.16, s=13, color=col, alpha=0.52,
                         marker=seed_markers[int(row["seed"])], edgecolor="none", zorder=4)
-        axA.errorbar(mu, idx, xerr=sd, fmt="D", color=col, markersize=5.8,
-                     markeredgecolor="white", markeredgewidth=0.7, elinewidth=1.45, capsize=2.5, zorder=6)
-        axA.text(mu + sd + 0.006, idx, f"{mu:.3f}", va="center", ha="left",
-                 fontsize=6.5, fontweight="bold" if mkey == "r2p_mil" else "normal", color="#222222")
+        axA.errorbar(mu, idx, xerr=sd, fmt="D", color=col, markersize=4.3,
+                     markeredgecolor="white", markeredgewidth=0.6, elinewidth=1.2, capsize=2.0, zorder=6)
+        axA.text(mu + sd + 0.008, idx, f"{mu:.3f}", va="center", ha="left",
+                 fontsize=6.3, fontweight="bold" if mkey == "r2p_mil" else "normal", color="#222222")
 
     axA.set_yticks(y_a)
     axA.set_yticklabels([x[1] for x in order_a], fontweight="bold")
-    axA.set_xlim(0.74, 0.935)
+    axA.set_xlim(0.74, 0.945)
     axA.set_xlabel("TCGA 5-Fold MSI AUROC")
-    axA.set_title("(A) 3-Seed Retraining Stability", fontweight="bold", pad=22)
+    axA.set_title("(A) 3-Seed Retraining Stability", fontweight="bold", pad=26)
     axA.grid(True, axis="x", linestyle=":", color="#CCCCCC", alpha=0.55)
     h_a = [
-        Line2D([0], [0], marker="D", color="none", markerfacecolor="#444444", markersize=5, label="3-seed mean ± SD"),
-        Line2D([0], [0], marker="o", color="none", markerfacecolor="#888888", alpha=0.65, markersize=4.5, label="Individual seeds"),
+        Line2D([0], [0], marker="D", color="none", markerfacecolor="#444444", markersize=4.2, label="3-seed mean ± SD"),
+        Line2D([0], [0], marker="o", color="none", markerfacecolor="#888888", alpha=0.65, markersize=3.6, label="Individual seeds"),
     ]
-    axA.legend(handles=h_a, loc="upper center", bbox_to_anchor=(0.48, 1.11), ncol=2, frameon=False,
-               fontsize=6.0, handletextpad=0.25, columnspacing=0.8)
+    axA.legend(handles=h_a, loc="upper center", bbox_to_anchor=(0.48, 1.12), ncol=2, frameon=False,
+               fontsize=5.9, handletextpad=0.25, columnspacing=0.8)
 
     # --- Panel B: 2x2 Architecture x Schedule Decoupling (Interaction Slope Plot) ---
     axB = fig.add_subplot(gs[0, 1])
     xs = [0, 1]
-    axB.plot(xs, [0.820, 0.887], "-o", color=C_R2P, lw=2.0, markersize=6.0, markeredgecolor="white",
-             label="R2P (TCGA)")
-    axB.plot(xs, [0.856, 0.870], "-s", color=C_TANGLE, lw=1.7, markersize=5.6, markeredgecolor="white",
-             label="TANGLE (TCGA)")
-    axB.plot(xs, [0.901, 0.923], "--^", color=C_TRANSMIL, lw=1.55, markersize=5.8, markeredgecolor="white",
-             label="TANGLE (CPTAC)")
+    axB.plot(xs, [0.820, 0.887], "-o", color=C_R2P, lw=1.7, markersize=4.4, markeredgecolor="white",
+             markeredgewidth=0.5, label="R2P (TCGA)")
+    axB.plot(xs, [0.856, 0.870], "-s", color=C_TANGLE, lw=1.45, markersize=4.1, markeredgecolor="white",
+             markeredgewidth=0.5, label="TANGLE (TCGA)")
+    axB.plot(xs, [0.901, 0.923], "--^", color=C_TRANSMIL, lw=1.4, markersize=4.3, markeredgecolor="white",
+             markeredgewidth=0.5, label="TANGLE (CPTAC)")
 
-    axB.text(-0.07, 0.820, "0.820", ha="right", va="center", fontsize=6.4, color=C_R2P, fontweight="bold")
-    axB.text(1.07, 0.892, "0.887\n(+0.067)", ha="left", va="center", fontsize=6.1, color=C_R2P, fontweight="bold", linespacing=1.05)
-    axB.text(-0.07, 0.856, "0.856", ha="right", va="center", fontsize=6.4, color=C_TANGLE)
-    axB.text(1.07, 0.865, "0.870\n(+0.014)", ha="left", va="center", fontsize=6.1, color=C_TANGLE, linespacing=1.05)
-    axB.text(-0.07, 0.901, "0.901", ha="right", va="center", fontsize=6.4, color=C_TRANSMIL)
-    axB.text(1.07, 0.923, "0.923\n(+0.022)", ha="left", va="center", fontsize=6.1, color=C_TRANSMIL, linespacing=1.05)
+    axB.text(-0.08, 0.820, "0.820", ha="right", va="center", fontsize=6.2, color=C_R2P, fontweight="bold")
+    axB.text(1.08, 0.892, "0.887\n(+0.067)", ha="left", va="center", fontsize=5.9, color=C_R2P, fontweight="bold", linespacing=1.05)
+    axB.text(-0.08, 0.856, "0.856", ha="right", va="center", fontsize=6.2, color=C_TANGLE)
+    axB.text(1.08, 0.865, "0.870\n(+0.014)", ha="left", va="center", fontsize=5.9, color=C_TANGLE, linespacing=1.05)
+    axB.text(-0.08, 0.901, "0.901", ha="right", va="center", fontsize=6.2, color=C_TRANSMIL)
+    axB.text(1.08, 0.923, "0.923\n(+0.022)", ha="left", va="center", fontsize=5.9, color=C_TRANSMIL, linespacing=1.05)
 
     axB.set_xticks(xs)
     axB.set_xticklabels(["Flat ABMIL", "R2P Region"], fontweight="bold")
-    axB.set_xlim(-0.34, 1.48)
-    axB.set_ylim(0.80, 0.945)
+    axB.set_xlim(-0.36, 1.50)
+    axB.set_ylim(0.80, 0.948)
     axB.set_ylabel("MSI AUROC")
-    axB.set_title("(B) 2×2 Architecture × Schedule", fontweight="bold", pad=22)
-    axB.legend(loc="upper center", bbox_to_anchor=(0.48, 1.12), ncol=2, frameon=False,
-               fontsize=5.8, handletextpad=0.3, columnspacing=0.65)
+    axB.set_title("(B) 2×2 Architecture × Schedule", fontweight="bold", pad=26)
+    axB.legend(loc="upper center", bbox_to_anchor=(0.48, 1.135), ncol=2, frameon=False,
+               fontsize=5.6, handletextpad=0.3, columnspacing=0.6)
     axB.grid(True, axis="y", linestyle=":", color="#CCCCCC", alpha=0.55)
 
     # --- Panel C: Data Efficiency (All-Label TCGA Expansion on Locked Test Folds) ---
@@ -404,24 +403,24 @@ def build_fig3_mechanisms_and_stability():
     for i, (lbl, msi_v, tmb_v, col) in enumerate(eff_items):
         if i % 2 == 1:
             axC.axhspan(i - 0.45, i + 0.45, color="#F5F7FA", zorder=0)
-        axC.hlines(i + 0.14, 0.45, msi_v, color=col, lw=1.6, alpha=0.75, zorder=3)
-        axC.scatter(msi_v, i + 0.14, s=36, color=col, edgecolor="white", lw=0.6, zorder=5,
+        axC.hlines(i + 0.15, 0.45, msi_v, color=col, lw=1.35, alpha=0.75, zorder=3)
+        axC.scatter(msi_v, i + 0.15, s=22, color=col, edgecolor="white", lw=0.5, zorder=5,
                     label="MSI AUROC" if i == 3 else None)
-        axC.text(msi_v + 0.010, i + 0.14, f"{msi_v:.3f}", va="center", fontsize=6.2,
+        axC.text(msi_v + 0.015, i + 0.15, f"{msi_v:.3f}", va="center", fontsize=6.1,
                  fontweight="bold" if i >= 3 else "normal", color="#222222")
 
-        axC.hlines(i - 0.16, 0.45, tmb_v, color=col, lw=1.2, ls="--", alpha=0.55, zorder=3)
-        axC.scatter(tmb_v, i - 0.16, s=28, facecolors="white", edgecolors=col, lw=1.2, marker="s", zorder=5,
+        axC.hlines(i - 0.16, 0.45, tmb_v, color=col, lw=1.05, ls="--", alpha=0.55, zorder=3)
+        axC.scatter(tmb_v, i - 0.16, s=18, facecolors="white", edgecolors=col, lw=1.05, marker="s", zorder=5,
                     label="TMB Pearson r" if i == 3 else None)
-        axC.text(tmb_v + 0.010, i - 0.16, f"{tmb_v:.3f}", va="center", fontsize=6.0, color="#555555")
+        axC.text(tmb_v + 0.015, i - 0.16, f"{tmb_v:.3f}", va="center", fontsize=5.9, color="#555555")
 
     axC.set_yticks(y_c)
-    axC.set_yticklabels([x[0] for x in eff_items], fontsize=6.3)
-    axC.set_xlim(0.45, 0.98)
+    axC.set_yticklabels([x[0] for x in eff_items], fontsize=6.2)
+    axC.set_xlim(0.45, 0.995)
     axC.set_xlabel("Locked Test-Fold Metric Value")
-    axC.set_title("(C) All-Label TCGA Data Efficiency", fontweight="bold", pad=22)
-    axC.legend(loc="upper center", bbox_to_anchor=(0.48, 1.11), ncol=2, frameon=False,
-               fontsize=6.0, handletextpad=0.3, columnspacing=0.8)
+    axC.set_title("(C) All-Label TCGA Data Efficiency", fontweight="bold", pad=26)
+    axC.legend(loc="upper center", bbox_to_anchor=(0.48, 1.12), ncol=2, frameon=False,
+               fontsize=5.9, handletextpad=0.3, columnspacing=0.8)
     axC.grid(True, axis="x", linestyle=":", color="#CCCCCC", alpha=0.55)
 
     save_fig(fig, "fig3_mechanisms_and_stability")
@@ -739,9 +738,9 @@ def build_fig5_pathway_diagnostics():
 
 
 if __name__ == "__main__":
-    build_fig1_architecture()
+    # Fig. 1 is exported directly from the author's edited original SVG via build_fig1_from_original_svg.py
     build_fig2_tcga_classification()
     build_fig3_mechanisms_and_stability()
     build_fig4_tmb_diagnostics()
     build_fig5_pathway_diagnostics()
-    print("ALL 5 REDESIGNED FIGURES GENERATED SUCCESSFULLY.")
+    print("ALL REVISED DATA FIGURES (FIGS 2-5) GENERATED SUCCESSFULLY.")
