@@ -12,7 +12,7 @@ import h5py
 import pandas as pd
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 OUT = REVISION / "wave2_zero_shot/W2_data_contract_audit_retry5_20261215"
 HEST = Path("/home/datasets/public_datasets/CRC_public_dataset/multimodal/HEST_CRC")

@@ -16,7 +16,7 @@ import pandas as pd
 import torch
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"
 RESULTS = ROOT / "results/jbhi_resubmission/r2p_foldlocal"
 PROJECT_SCRIPTS = ROOT / "projects/02_tcga_multimodal_mol_guided/scripts/jbhi_resubmission"

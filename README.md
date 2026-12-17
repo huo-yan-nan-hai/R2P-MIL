@@ -21,7 +21,7 @@ All RNA encoders, slide projections, and pathway heads are discarded before down
 - **3-Seed Retraining Stability (`20260715 / 20260716 / 20260717`):** R2P-MIL (`0.876 ± 0.014` MSI, `0.635 ± 0.019` TMB `r`, `0.800 ± 0.015` RMSE) beats WSI-only, ABMIL, and TANGLE on **3/3 seeds** with **3.8x fewer parameters** (`1.89M` vs. `7.09M`), **2.7x lower VRAM** (`3.44` vs. `9.35 GiB`), and **2.9x faster inference** (`8.57` vs. `24.95 ms/case`) than TANGLE.
 - **2x2 Architecture-by-Schedule Decoupling:** R2P Region hierarchy beats Flat ABMIL under *both* R2P (`0.887` vs. `0.820`) and TANGLE (`0.870` vs. `0.856`; CPTAC MSI `0.923`, PAIP `0.952`) schedules.
 - **All-Label TCGA Data Efficiency (`+60%` unlabeled-RNA slides):** Paired-only R2P-MIL (`0.887`) beats all-label ABMIL (`0.818`), WSI-only (`0.840`), and TransMIL (`0.854`); R2P paired pretraining + all-label fine-tuning reaches TMB `r = 0.652`, RMSE `0.795`, MSI `0.883 ± 0.043`.
-- **Auxiliary Pathway Validation & Honest Boundaries:** Zero-shot Hallmark prediction reaches `r = 0.361` on held-out TCGA and `r = 0.285` on external CPTAC (highest diagonal specificity `+0.121` vs. Shuffled `-0.014`), prototypes show no collapse and track MSigDB gene-set Jaccard overlap (`rho = 0.594`), and frozen TCGA CMS1-4 macro AUROC reaches `0.822` (vs. Shuffled `0.662`). External zero-shot MSI AUROCs reach `0.897` (CPTAC), `0.945` (PAIP 2020), and `0.799 / 0.829` (SurGen SR1482/SR386) without establishing superiority over TANGLE; within-MSS continuous TMB attenuates on CPTAC, and HEST-1k spot-level spatial localization is negative (`AUC 0.472-0.505`).
+- **Auxiliary Pathway Validation & Honest Boundaries:** Zero-shot Hallmark prediction reaches `r = 0.361` on held-out TCGA and `r = 0.285` on external CPTAC (highest diagonal specificity `+0.121` vs. w/o Global `+0.103` and Shuffled `-0.003`), prototypes show no collapse and track MSigDB gene-set Jaccard overlap (`rho = 0.594`), and frozen TCGA CMS1-4 macro AUROC reaches `0.822` (vs. Shuffled `0.662`). External zero-shot MSI AUROCs reach `0.897` (CPTAC), `0.945` (PAIP 2020), and `0.799 / 0.829` (SurGen SR1482/SR386) without establishing superiority over TANGLE; within-MSS continuous TMB attenuates on CPTAC, and HEST-1k spot-level spatial localization is negative (`AUC 0.472-0.505`).
 
 ## Repository Structure
 
@@ -54,3 +54,7 @@ All datasets are publicly available under their original repositories and access
 ## License
 
 This repository is released under the MIT License (see `LICENSE`), subject to the respective access terms of the underlying public datasets and pretrained patch encoders.
+
+## Scope of Released Artifacts
+
+This lightweight repository releases the core training, evaluation, revision-experiment, and figure-generation scripts, outer locked five-fold patient manifests (`manifests/`), the 20-case QC exclusion audit, and audited summary CSV artifacts (`results_summary/`). Internal lab helper wrappers (e.g., local GPU queue helpers), inner-validation splits, binary `.pt` checkpoints, and patient-level prediction files are not bundled.

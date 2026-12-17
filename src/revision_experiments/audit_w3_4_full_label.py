@@ -15,7 +15,7 @@ import torch
 from scipy.stats import pearsonr, spearmanr
 from sklearn.metrics import roc_auc_score
 
-REVISION = Path("/home/datasets/public_datasets/zyb_data/CRC/results/jbhi_major_revision_20261214")
+REVISION = Path("${DATA_ROOT}/CRC/results/jbhi_major_revision_20261214")
 DEFAULT_ROOT = REVISION / "wave3/W3_4/full_label_20261215_attempt1"
 sys.path.insert(0, str(REVISION / "scripts"))
 import run_w3_4_full_label as training

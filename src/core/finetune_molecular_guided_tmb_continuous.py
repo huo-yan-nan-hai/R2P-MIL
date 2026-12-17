@@ -21,7 +21,7 @@ import torch
 from scipy.stats import pearsonr, spearmanr
 from torch import nn
 
-CRC_ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+CRC_ROOT = Path("${DATA_ROOT}/CRC")
 SCRIPT_DIR = CRC_ROOT / "projects" / "02_tcga_multimodal_mol_guided" / "scripts"
 for path in (CRC_ROOT, SCRIPT_DIR):
     if str(path) not in sys.path:

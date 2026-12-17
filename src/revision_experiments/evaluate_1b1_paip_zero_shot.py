@@ -16,7 +16,7 @@ from sklearn.metrics import average_precision_score, brier_score_loss, roc_auc_s
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REVISION_DIR = SCRIPT_DIR.parent
-OUT_DIR = Path("/home/datasets/public_datasets/zyb_data/CRC/results/jbhi_major_revision_20261214/wave1_zero_shot/1B_1_paip2020_msi")
+OUT_DIR = Path("${DATA_ROOT}/CRC/results/jbhi_major_revision_20261214/wave1_zero_shot/1B_1_paip2020_msi")
 PREDICTION_FILE = OUT_DIR / "predictions.csv"
 LABEL_FILE = Path("/home/datasets/public_datasets/CRC_public_dataset/morphology/PAIP2020/traning_data_MSI.csv")
 METHODS = ["R2P-MIL", "w/o Pathway", "TANGLE", "ABMIL", "WSI-only", "Shuffled RNA"]
@@ -280,7 +280,7 @@ if __name__ == "__main__":
     try:
         main()
     except Exception:
-        out = Path("/home/datasets/public_datasets/zyb_data/CRC/results/jbhi_major_revision_20261214/wave1_zero_shot/1B_1_paip2020_msi")
+        out = Path("${DATA_ROOT}/CRC/results/jbhi_major_revision_20261214/wave1_zero_shot/1B_1_paip2020_msi")
         if out.exists():
             write_json(out / "evaluation_status.json", {"status": "failed", "updated_utc": now(), "traceback": traceback.format_exc()})
         raise

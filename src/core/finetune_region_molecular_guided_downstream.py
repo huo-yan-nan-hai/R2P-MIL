@@ -15,7 +15,7 @@ import torch
 from sklearn.metrics import roc_auc_score
 from torch import nn
 
-CRC_ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+CRC_ROOT = Path("${DATA_ROOT}/CRC")
 if str(CRC_ROOT) not in sys.path:
     sys.path.insert(0, str(CRC_ROOT))
 

@@ -18,7 +18,7 @@ import pandas as pd
 import torch
 
 
-CRC_ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+CRC_ROOT = Path("${DATA_ROOT}/CRC")
 PROJECT = CRC_ROOT / "projects/02_tcga_multimodal_mol_guided"
 SCRIPT_ROOT = PROJECT / "scripts"
 TRAINER_DIR = SCRIPT_ROOT / "jbhi_resubmission"

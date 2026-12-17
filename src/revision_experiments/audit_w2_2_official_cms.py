@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
-ROOT = Path('/home/datasets/public_datasets/zyb_data/CRC')
+ROOT = Path('${DATA_ROOT}/CRC')
 REV = ROOT / 'results/jbhi_major_revision_20261214'
 FOLDS = ROOT / 'data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25/paired_5fold.csv'
 SOURCE = REV / 'wave2_subtypes_source_20261216/cms_labels_public_all.txt'

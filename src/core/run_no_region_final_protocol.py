@@ -18,7 +18,7 @@ import numpy as np
 from torch import nn
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 SCRIPT_DIR = ROOT / "projects" / "02_tcga_multimodal_mol_guided" / "scripts"
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))

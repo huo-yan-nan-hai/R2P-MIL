@@ -20,7 +20,7 @@ import torch.nn.functional as F
 from scipy.stats import spearmanr
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 PUBLIC = Path("/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA")
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"
 RESULTS = ROOT / "results/jbhi_resubmission"

@@ -20,7 +20,7 @@ from sklearn.metrics import roc_auc_score
 from torch import nn
 
 REVISION = Path(__file__).resolve().parents[1]
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"
 FOLD_SHA256 = "7c734175cf249ca00a502e7d47dc0e5f3866b5e5d8bebd01c23266736eb42589"

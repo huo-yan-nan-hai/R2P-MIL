@@ -129,7 +129,8 @@ def build_table_s3_tmb() -> str:
         if len(pc):
             pr_val = fmt(pc["partial_r_controlling_msi"].iloc[0])
             pp_val = fmt_p(pc["partial_r_p_value"].iloc[0])
-            pr_str = f"{pr_val} ($p$={pp_val})"
+            n_pc = int(pc["n_complete_msi"].iloc[0])
+            pr_str = f"{pr_val} ($p$={pp_val}, $n$={n_pc})"
         sl = fmt(r["calibration_slope_observed_on_predicted"])
         ic = fmt(r["calibration_intercept_observed_on_predicted"])
         mse = fmt(r["mean_signed_error_prediction_minus_observed"])
@@ -382,7 +383,7 @@ Configuration & TCGA MSI AUC & TMB $r$ & TMB RMSE & Slide$\rightarrow$RNA R@10 &
 Grid 1,792 px ($4\times4$, $\sim$0.45 mm) & 0.864 $\pm$ 0.060 & \textbf{0.642} & \textbf{0.775} & 0.564 & \textbf{0.378} \\
 Grid 3,584 px ($8\times8$, $\sim$0.90 mm, default rerun) & \textbf{0.895 $\pm$ 0.064} & 0.608 & 0.803 & 0.555 & 0.366 \\
 Grid 7,168 px ($16\times16$, $\sim$1.80 mm) & 0.826 $\pm$ 0.076 & 0.545 & 0.842 & 0.450 & 0.340 \\
-$\lambda_{\mathrm{pw}} = 0.05$ / $0.30$ & 0.884 / 0.888 & 0.612 / 0.623 & 0.806 / 0.802 & 0.555 / 0.556 & 0.358 / 0.358 \\
+$\lambda_{\mathrm{pw}} = 0.05$ / $0.30$ & 0.884 / 0.888 & 0.612 / 0.623 & 0.808 / 0.802 & 0.555 / 0.556 & 0.369 / 0.358 \\
 Hallmark-50 / w/o Region RelPos & 0.885 / 0.859 & 0.601 / 0.595 & 0.840 / 0.829 & 0.544 / 0.575 & 0.325 (50) / 0.376 \\
 Batch $B=4$ / $16$ / $32$ / $64$ (grad-cached, 40 ep) & \textbf{0.891} / 0.862 / 0.856 / 0.839 & 0.612 / 0.604 / \textbf{0.614} / 0.584 & \textbf{0.805} / 0.816 / 0.811 / 0.850 & 0.558 / 0.567 / 0.526 / \textbf{0.573} & -- \\
 \bottomrule
@@ -426,7 +427,7 @@ Item & Specification \\
 \midrule
 TCGA filtering & 616 FFPE pts (625 WSIs) $\rightarrow$ 364 paired with HiSeqV2 (380 RNA) $\rightarrow$ 344 post-QC (352 WSIs); 328 MSI, 328 TMB (324 overlap) \\
 Tiling & TRIDENT v0.3.0, UNI2-h (1,536-d), $20\times$, $224\times224$ px, level-0 stride 448 px, overlap 0; 3,584-px bins ($\sim$0.90 mm) \\
-External cohorts & CPTAC-COAD (106 pts / 223 WSIs), PAIP 2020 (47 WSIs), SurGen SR1482 (81 pts) \& SR386 (84 pts), HEST-1k (12 slides / 4 pts) \\
+External cohorts & CPTAC-COAD (106 pts / 223 WSIs), PAIP 2020 (47 WSIs), SurGen SR1482 (81 / 118 WSIs, exploratory) \& SR386 (84 / 84), HEST-1k (4 pts / 12 slides) \\
 CPTAC limitation & GDC returned no slide-level tissue-type records matchable to TCIA SVS filenames; all 106 cases are Primary Tumor \\
 \bottomrule
 \end{{tabular}}
@@ -441,7 +442,7 @@ CPTAC limitation & GDC returned no slide-level tissue-type records matchable to 
 {build_table_s8_routing_hest()}
 {build_table_s9_sensitivity()}
 
-\noindent\textbf{{Note S2 (Code Repository \& Compute Accounting):}} Training, evaluation, ablation, external-transfer, and figure scripts plus audited summary CSVs are available at \url{{https://github.com/huo-yan-nan-hai/R2P-MIL}}. On one RTX A6000 (48 GiB), R2P-MIL uses 1.89M params, 3.44 GiB peak VRAM, and 8.57 ms/case inference (47 PAIP slides), vs. 7.09M / 9.35 GiB / 24.95 ms for TANGLE and 22.55 ms for TransMIL.
+\noindent\textbf{{Note S2 (Code Repository \& Compute Accounting):}} Core training, evaluation, revision-experiment, and figure scripts, outer locked five-fold patient manifests, the 20-case QC exclusion audit, and audited summary CSVs are available at \url{{https://github.com/huo-yan-nan-hai/R2P-MIL}} (internal helper modules, inner-validation splits, binary checkpoints, and patient-level predictions are not bundled). On one RTX A6000 (48 GiB), R2P-MIL uses 1.89M params, 3.44 GiB peak VRAM, and 8.57 ms/case inference (47 PAIP slides), vs. 7.09M / 9.35 GiB / 24.95 ms for TANGLE and 22.55 ms for TransMIL.
 
 \end{{document}}
 """

@@ -17,7 +17,7 @@ import torch
 import torch.nn.functional as F
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 SCRIPTS = REVISION / "scripts"
 OUT_DIR = REVISION / "wave2_zero_shot/W2_1_cosine_route_sensitivity"

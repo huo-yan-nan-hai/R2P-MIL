@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC/results")
+ROOT = Path("${DATA_ROOT}/CRC/results")
 REV = ROOT / "jbhi_major_revision_20261214"
 BASE = ROOT / "jbhi_resubmission"
 OUT = REV / "wave4/seed_summary_20261216_attempt1"

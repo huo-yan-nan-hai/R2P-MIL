@@ -7,7 +7,9 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
+import cv2
 import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 from matplotlib.gridspec import GridSpec
 from matplotlib.lines import Line2D
@@ -317,16 +319,17 @@ def build_fig2_tcga_classification():
 
 
 # =============================================================================
-# FIG. 3: NEW Spacious Mechanism, 3-Seed Stability & Data-Efficiency Showcase
+# FIG. 3: Nature/TMI-Grade Mechanism, 3-Seed Stability & Dual-Axis Data Efficiency
 # =============================================================================
 def build_fig3_mechanisms_and_stability():
     seeds = pd.read_csv(REV_DIR / "wave4/seed_summary_20261216_attempt1/per_seed.csv")
 
-    fig = plt.figure(figsize=(9.1, 3.65))
-    gs = GridSpec(1, 3, width_ratios=[1.15, 1.12, 1.18], wspace=0.58)
+    fig = plt.figure(figsize=(9.8, 3.85))
+    gs_outer = GridSpec(1, 3, width_ratios=[1.15, 1.18, 1.48], wspace=0.58)
+    gs_c = gs_outer[0, 2].subgridspec(1, 2, wspace=0.18)
 
-    # --- Panel A: 3-Seed Retraining Stability (MSI AUROC with individual seed points) ---
-    axA = fig.add_subplot(gs[0, 0])
+    # --- Panel A: 3-Seed Retraining Stability (clean vertical seed separation + hollow mean diamond) ---
+    axA = fig.add_subplot(gs_outer[0, 0])
     order_a = [
         ("abmil", "ABMIL", C_ABMIL),
         ("wsi_only", "WSI-only", C_WSI),
@@ -334,98 +337,127 @@ def build_fig3_mechanisms_and_stability():
         ("w_o_pathway", "w/o Pathway", C_WOPW),
         ("r2p_mil", "R2P-MIL", C_R2P),
     ]
-    y_a = np.arange(len(order_a))
-    seed_markers = {20260715: "o", 20260716: "s", 20260717: "^"}
+    y_a = np.arange(len(order_a)) * 1.28
+    seed_specs = [(20260715, "o", -0.24, "Seed 715"),
+                  (20260716, "s", 0.0, "Seed 716"),
+                  (20260717, "^", +0.24, "Seed 717")]
     for idx, (mkey, mlbl, col) in enumerate(order_a):
+        yc = y_a[idx]
         if idx % 2 == 1:
-            axA.axhspan(idx - 0.45, idx + 0.45, color="#F5F7FA", zorder=0)
+            axA.axhspan(yc - 0.56, yc + 0.56, color="#F7F8FA", zorder=0)
         sub = seeds[(seeds["method"] == mkey) & (seeds["task"] == "msi_mantis") & (seeds["metric"] == "auc")]
         vals = sub["fold_mean"].values
-        mu, sd = float(np.mean(vals)), float(np.std(vals, ddof=1))
-        for j, (_, row) in enumerate(sub.sort_values("seed").iterrows()):
-            axA.scatter(row["fold_mean"], idx + (j - 1) * 0.16, s=13, color=col, alpha=0.52,
-                        marker=seed_markers[int(row["seed"])], edgecolor="none", zorder=4)
-        axA.errorbar(mu, idx, xerr=sd, fmt="D", color=col, markersize=4.3,
-                     markeredgecolor="white", markeredgewidth=0.6, elinewidth=1.2, capsize=2.0, zorder=6)
-        axA.text(mu + sd + 0.008, idx, f"{mu:.3f}", va="center", ha="left",
-                 fontsize=6.3, fontweight="bold" if mkey == "r2p_mil" else "normal", color="#222222")
+        mu = float(np.mean(vals))
+        lo_v, hi_v = float(np.min(vals)), float(np.max(vals))
+        # Subtle min-to-max range line (cleaner than n=3 SD bar)
+        axA.hlines(yc, lo_v, hi_v, color=col, lw=1.0, alpha=0.45, zorder=2)
+        for s_id, mk, dy, _ in seed_specs:
+            v = float(sub[sub["seed"] == s_id]["fold_mean"].iloc[0])
+            axA.scatter(v, yc + dy, s=17, color=col, alpha=0.78, marker=mk,
+                        edgecolor="white", lw=0.35, zorder=4)
+        # Hollow bold diamond for 3-seed mean
+        axA.scatter(mu, yc, s=36, facecolors="white", edgecolors=col, lw=1.5, marker="D", zorder=6)
+        axA.text(hi_v + 0.007, yc, f"{mu:.3f}", va="center", ha="left",
+                 fontsize=6.5, fontweight="bold" if mkey == "r2p_mil" else "normal", color="#222222")
 
     axA.set_yticks(y_a)
-    axA.set_yticklabels([x[1] for x in order_a], fontweight="bold")
-    axA.set_xlim(0.74, 0.945)
+    axA.set_yticklabels([x[1] for x in order_a], fontweight="bold", fontsize=7.2)
+    axA.set_xlim(0.74, 0.935)
+    axA.set_ylim(-0.75, y_a[-1] + 0.75)
     axA.set_xlabel("TCGA 5-Fold MSI AUROC")
     axA.set_title("(A) 3-Seed Retraining Stability", fontweight="bold", pad=26)
-    axA.grid(True, axis="x", linestyle=":", color="#CCCCCC", alpha=0.55)
+    axA.grid(True, axis="x", linestyle=":", color="#D5D5D5", alpha=0.6)
     h_a = [
-        Line2D([0], [0], marker="D", color="none", markerfacecolor="#444444", markersize=4.2, label="3-seed mean ± SD"),
-        Line2D([0], [0], marker="o", color="none", markerfacecolor="#888888", alpha=0.65, markersize=3.6, label="Individual seeds"),
+        Line2D([0], [0], marker="D", color="none", markerfacecolor="white", markeredgecolor="#333333",
+               markeredgewidth=1.2, markersize=4.5, label="Mean"),
+        Line2D([0], [0], marker="o", color="none", markerfacecolor="#666666", markersize=3.8, label="715"),
+        Line2D([0], [0], marker="s", color="none", markerfacecolor="#666666", markersize=3.6, label="716"),
+        Line2D([0], [0], marker="^", color="none", markerfacecolor="#666666", markersize=4.0, label="717"),
     ]
-    axA.legend(handles=h_a, loc="upper center", bbox_to_anchor=(0.48, 1.12), ncol=2, frameon=False,
-               fontsize=5.9, handletextpad=0.25, columnspacing=0.8)
+    axA.legend(handles=h_a, loc="upper center", bbox_to_anchor=(0.48, 1.12), ncol=4, frameon=False,
+               fontsize=5.8, handletextpad=0.18, columnspacing=0.55)
 
-    # --- Panel B: 2x2 Architecture x Schedule Decoupling (Interaction Slope Plot) ---
-    axB = fig.add_subplot(gs[0, 1])
+    # --- Panel B: 2x2 Architecture x Schedule (unified 2-color: Blue=R2P sched, Orange=TANGLE sched; Solid=TCGA, Dashed=CPTAC) ---
+    axB = fig.add_subplot(gs_outer[0, 1])
     xs = [0, 1]
-    axB.plot(xs, [0.820, 0.887], "-o", color=C_R2P, lw=1.7, markersize=4.4, markeredgecolor="white",
-             markeredgewidth=0.5, label="R2P (TCGA)")
-    axB.plot(xs, [0.877, 0.897], "--o", color=C_WOPW, lw=1.4, markersize=4.1, markeredgecolor="white",
-             markeredgewidth=0.5, label="R2P (CPTAC)")
-    axB.plot(xs, [0.856, 0.870], "-s", color=C_TANGLE, lw=1.45, markersize=4.1, markeredgecolor="white",
-             markeredgewidth=0.5, label="TANGLE (TCGA)")
-    axB.plot(xs, [0.901, 0.923], "--^", color=C_TRANSMIL, lw=1.4, markersize=4.3, markeredgecolor="white",
-             markeredgewidth=0.5, label="TANGLE (CPTAC)")
+    col_r2p_s = "#1764A0"
+    col_tan_s = "#C76B18"
+    axB.plot(xs, [0.820, 0.887], "-o", color=col_r2p_s, lw=1.8, markersize=4.6, markeredgecolor="white",
+             markeredgewidth=0.5, zorder=5)
+    axB.plot(xs, [0.877, 0.897], "--o", color=col_r2p_s, lw=1.45, markersize=4.4, markeredgecolor="white",
+             markeredgewidth=0.5, alpha=0.85, zorder=4)
+    axB.plot(xs, [0.856, 0.870], "-s", color=col_tan_s, lw=1.7, markersize=4.4, markeredgecolor="white",
+             markeredgewidth=0.5, zorder=5)
+    axB.plot(xs, [0.901, 0.923], "--s", color=col_tan_s, lw=1.45, markersize=4.2, markeredgecolor="white",
+             markeredgewidth=0.5, alpha=0.85, zorder=4)
 
-    axB.text(-0.08, 0.820, "0.820", ha="right", va="center", fontsize=6.0, color=C_R2P, fontweight="bold")
-    axB.text(1.08, 0.884, "0.887 (+0.067)", ha="left", va="center", fontsize=5.6, color=C_R2P, fontweight="bold")
-    axB.text(-0.08, 0.877, "0.877", ha="right", va="center", fontsize=6.0, color=C_WOPW)
-    axB.text(1.08, 0.899, "0.897 (+0.020)", ha="left", va="center", fontsize=5.6, color=C_WOPW)
-    axB.text(-0.08, 0.856, "0.856", ha="right", va="center", fontsize=6.0, color=C_TANGLE)
-    axB.text(1.08, 0.867, "0.870 (+0.014)", ha="left", va="center", fontsize=5.6, color=C_TANGLE)
-    axB.text(-0.08, 0.901, "0.901", ha="right", va="center", fontsize=6.0, color=C_TRANSMIL)
-    axB.text(1.08, 0.923, "0.923 (+0.022)", ha="left", va="center", fontsize=5.6, color=C_TRANSMIL)
+    pill = dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85)
+    axB.text(-0.07, 0.820, "0.820", ha="right", va="center", fontsize=6.5, color=col_r2p_s, fontweight="bold", bbox=pill)
+    axB.text(1.07, 0.883, "0.887 (+0.067)", ha="left", va="center", fontsize=6.3, color=col_r2p_s, fontweight="bold", bbox=pill)
+    axB.text(-0.07, 0.877, "0.877", ha="right", va="center", fontsize=6.5, color=col_r2p_s, bbox=pill)
+    axB.text(1.07, 0.901, "0.897 (+0.020)", ha="left", va="center", fontsize=6.2, color=col_r2p_s, bbox=pill)
+    axB.text(-0.07, 0.856, "0.856", ha="right", va="center", fontsize=6.5, color=col_tan_s, bbox=pill)
+    axB.text(1.07, 0.866, "0.870 (+0.014)", ha="left", va="center", fontsize=6.2, color=col_tan_s, bbox=pill)
+    axB.text(-0.07, 0.901, "0.901", ha="right", va="center", fontsize=6.5, color=col_tan_s, bbox=pill)
+    axB.text(1.07, 0.923, "0.923 (+0.022)", ha="left", va="center", fontsize=6.2, color=col_tan_s, bbox=pill)
 
     axB.set_xticks(xs)
-    axB.set_xticklabels(["Flat ABMIL", "R2P Region"], fontweight="bold")
-    axB.set_xlim(-0.36, 1.66)
-    axB.set_ylim(0.80, 0.945)
+    axB.set_xticklabels(["Flat ABMIL", "R2P Region"], fontweight="bold", fontsize=7.2)
+    axB.set_xlim(-0.38, 1.72)
+    axB.set_ylim(0.805, 0.942)
     axB.set_ylabel("MSI AUROC")
     axB.set_title("(B) 2×2 Architecture × Schedule", fontweight="bold", pad=26)
-    axB.legend(loc="upper center", bbox_to_anchor=(0.48, 1.135), ncol=2, frameon=False,
-               fontsize=5.4, handletextpad=0.25, columnspacing=0.55)
-    axB.grid(True, axis="y", linestyle=":", color="#CCCCCC", alpha=0.55)
-
-    # --- Panel C: Data Efficiency (All-Label TCGA Expansion on Locked Test Folds) ---
-    axC = fig.add_subplot(gs[0, 2])
-    eff_items = [
-        ("ABMIL\n(all-label, 523)", 0.818, 0.484, C_ABMIL),
-        ("WSI-only\n(all-label, 523)", 0.840, 0.502, C_WSI),
-        ("TransMIL\n(all-label, 523)", 0.854, 0.576, C_TRANSMIL),
-        ("R2P-MIL\n(paired only, 344)", 0.887, 0.619, C_R2P),
-        ("R2P-MIL\n(PT + all-label FT)", 0.883, 0.652, "#073B6B"),
+    h_b = [
+        Line2D([0], [0], color=col_r2p_s, lw=1.7, label="R2P sched."),
+        Line2D([0], [0], color=col_tan_s, lw=1.7, label="TANGLE sched."),
+        Line2D([0], [0], color="#444444", lw=1.4, ls="-", label="TCGA"),
+        Line2D([0], [0], color="#444444", lw=1.4, ls="--", label="CPTAC"),
     ]
-    y_c = np.arange(len(eff_items))
+    axB.legend(handles=h_b, loc="upper center", bbox_to_anchor=(0.48, 1.135), ncol=2, frameon=False,
+               fontsize=5.8, handletextpad=0.3, columnspacing=0.75)
+    axB.grid(True, axis="y", linestyle=":", color="#D5D5D5", alpha=0.6)
+
+    # --- Panel C: Split Dual-Axis Data Efficiency (Left = MSI AUROC, Right = TMB Pearson r) ---
+    eff_items = [
+        ("ABMIL (all-label)", 0.818, 0.484, C_ABMIL),
+        ("WSI-only (all-label)", 0.840, 0.502, C_WSI),
+        ("TransMIL (all-label)", 0.854, 0.576, C_TRANSMIL),
+        ("R2P-MIL (paired)", 0.887, 0.619, C_R2P),
+        ("R2P-MIL (PT+all FT)", 0.883, 0.652, "#073B6B"),
+    ]
+    y_c = np.arange(len(eff_items)) * 1.25
+
+    axC1 = fig.add_subplot(gs_c[0, 0])
+    axC2 = fig.add_subplot(gs_c[0, 1])
     for i, (lbl, msi_v, tmb_v, col) in enumerate(eff_items):
+        yc = y_c[i]
         if i % 2 == 1:
-            axC.axhspan(i - 0.45, i + 0.45, color="#F5F7FA", zorder=0)
-        axC.hlines(i + 0.15, 0.45, msi_v, color=col, lw=1.35, alpha=0.75, zorder=3)
-        axC.scatter(msi_v, i + 0.15, s=22, color=col, edgecolor="white", lw=0.5, zorder=5,
-                    label="MSI AUROC" if i == 3 else None)
-        axC.text(msi_v + 0.015, i + 0.15, f"{msi_v:.3f}", va="center", fontsize=6.1,
-                 fontweight="bold" if i >= 3 else "normal", color="#222222")
+            axC1.axhspan(yc - 0.54, yc + 0.54, color="#F7F8FA", zorder=0)
+            axC2.axhspan(yc - 0.54, yc + 0.54, color="#F7F8FA", zorder=0)
+        axC1.hlines(yc, 0.78, msi_v, color=col, lw=1.6, alpha=0.8, zorder=3)
+        axC1.scatter(msi_v, yc, s=26, color=col, edgecolor="white", lw=0.5, zorder=5)
+        axC1.text(msi_v + 0.006, yc, f"{msi_v:.3f}", va="center", fontsize=6.3,
+                  fontweight="bold" if i >= 3 else "normal", color="#222222")
 
-        axC.hlines(i - 0.16, 0.45, tmb_v, color=col, lw=1.05, ls="--", alpha=0.55, zorder=3)
-        axC.scatter(tmb_v, i - 0.16, s=18, facecolors="white", edgecolors=col, lw=1.05, marker="s", zorder=5,
-                    label="TMB Pearson r" if i == 3 else None)
-        axC.text(tmb_v + 0.015, i - 0.16, f"{tmb_v:.3f}", va="center", fontsize=5.9, color="#555555")
+        axC2.hlines(yc, 0.45, tmb_v, color=col, lw=1.6, alpha=0.8, zorder=3)
+        axC2.scatter(tmb_v, yc, s=24, color=col, edgecolor="white", lw=0.5, marker="s", zorder=5)
+        axC2.text(tmb_v + 0.009, yc, f"{tmb_v:.3f}", va="center", fontsize=6.3,
+                  fontweight="bold" if i >= 3 else "normal", color="#222222")
 
-    axC.set_yticks(y_c)
-    axC.set_yticklabels([x[0] for x in eff_items], fontsize=6.2)
-    axC.set_xlim(0.45, 0.995)
-    axC.set_xlabel("Locked Test-Fold Metric Value")
-    axC.set_title("(C) All-Label TCGA Data Efficiency", fontweight="bold", pad=26)
-    axC.legend(loc="upper center", bbox_to_anchor=(0.48, 1.12), ncol=2, frameon=False,
-               fontsize=5.9, handletextpad=0.3, columnspacing=0.8)
-    axC.grid(True, axis="x", linestyle=":", color="#CCCCCC", alpha=0.55)
+    axC1.set_yticks(y_c)
+    axC1.set_yticklabels(["ABMIL\n(all-label)", "WSI-only\n(all-label)", "TransMIL\n(all-label)", "R2P-MIL\n(paired)", "R2P-MIL\n(PT+all FT)"], fontsize=6.4, fontweight="bold")
+    axC1.set_xlim(0.78, 0.935)
+    axC1.set_ylim(-0.72, y_c[-1] + 0.72)
+    axC1.set_xlabel("MSI AUROC")
+    axC1.set_title("(C) All-Label Data Efficiency", fontweight="bold", pad=26, loc="left")
+    axC1.grid(True, axis="x", linestyle=":", color="#D5D5D5", alpha=0.6)
+
+    axC2.set_yticks(y_c)
+    axC2.set_yticklabels([])
+    axC2.set_xlim(0.45, 0.715)
+    axC2.set_ylim(-0.72, y_c[-1] + 0.72)
+    axC2.set_xlabel("TMB Pearson r")
+    axC2.grid(True, axis="x", linestyle=":", color="#D5D5D5", alpha=0.6)
 
     save_fig(fig, "fig3_mechanisms_and_stability")
 
@@ -566,8 +598,46 @@ def build_fig4_tmb_diagnostics():
 
 
 # =============================================================================
-# FIG. 5: Pathway Validation — Spacious Cleveland Dumbbell + Annotated Prototype Topology + Tight Routing
+# FIG. 5: Nature/TMI-Grade Pathway Validation + Soft H&E-Overlay Region Routing
 # =============================================================================
+def _tissue_mask(rgb):
+    vals = rgb.astype(float)
+    gray, chroma = vals.mean(axis=2), vals.max(axis=2) - vals.min(axis=2)
+    m = ((gray < 245) & ((chroma > 8) | (gray < 215))).astype("uint8")
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
+    return cv2.morphologyEx(m, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5))) > 0
+
+
+def _interp_routing_over_he(base, mask, arrays):
+    coords = arrays["coords"]
+    values = arrays["log_ratio"]
+    width, height = arrays["slide_dimensions"]
+    sx, sy = base.shape[1] / width, base.shape[0] / height
+    patch = float(arrays["nominal_patch_size_level0"])
+    x0 = np.clip(np.floor(coords[:, 0] * sx).astype(int), 0, base.shape[1] - 1)
+    x1 = np.clip(np.ceil((coords[:, 0] + patch) * sx).astype(int), 1, base.shape[1])
+    y0 = np.clip(np.floor(coords[:, 1] * sy).astype(int), 0, base.shape[0] - 1)
+    y1 = np.clip(np.ceil((coords[:, 1] + patch) * sy).astype(int), 1, base.shape[0])
+    integ = cv2.integral(mask.astype("float32"))
+    frac = (integ[y1, x1] - integ[y0, x1] - integ[y1, x0] + integ[y0, x0]) / np.maximum((x1 - x0) * (y1 - y0), 1)
+    ctr = coords + patch / 2
+    cx = np.rint(ctr[:, 0] * sx).astype(int)
+    cy = np.rint(ctr[:, 1] * sy).astype(int)
+    keep = (frac >= 0.25) & (cx >= 0) & (cx < base.shape[1]) & (cy >= 0) & (cy < base.shape[0])
+    denom = np.zeros(base.shape[:2], "float32")
+    np.add.at(denom, (cy[keep], cx[keep]), frac[keep])
+    sigma = max(1.5, patch * (sx + sy) / 2 * 3.5 / 2)
+    denom = cv2.GaussianBlur(denom, (0, 0), sigma)
+    support = (denom > max(denom.max() * 0.015, 1e-8)) & mask
+    heats = []
+    for k in range(3):
+        num = np.zeros(base.shape[:2], "float32")
+        np.add.at(num, (cy[keep], cx[keep]), values[keep, k] * frac[keep])
+        num = cv2.GaussianBlur(num, (0, 0), sigma)
+        heats.append(num / np.maximum(denom, 1e-6))
+    return np.stack(heats, axis=-1), support, sx
+
+
 def build_fig5_pathway_diagnostics():
     tcga_hm = pd.read_csv(REV_DIR / "wave1_local_stats/1A_6_hallmark_specificity/metrics.csv")
     cptac_hm = pd.read_csv(REV_DIR / "wave1_zero_shot/1B_3_cptac_native_target/metrics_by_pathway.csv")
@@ -596,10 +666,10 @@ def build_fig5_pathway_diagnostics():
         "HALLMARK_TNFA_SIGNALING_VIA_NFKB": "TNFα via NFκB",
     }
 
-    fig = plt.figure(figsize=(8.2, 6.45))
-    gs = GridSpec(2, 2, height_ratios=[1.38, 1.0], width_ratios=[1.22, 1.0], hspace=0.42, wspace=0.28)
+    fig = plt.figure(figsize=(8.6, 6.85))
+    gs = GridSpec(2, 2, height_ratios=[1.30, 1.08], width_ratios=[1.22, 1.0], hspace=0.38, wspace=0.28)
 
-    # --- Panel A: Clean Cleveland Dumbbell Plot (replaces cramped 60-bar chart!) ---
+    # --- Panel A: Clean Cleveland Comparison (single-row top legend; grey bar ONLY connects CPTAC R2P vs CPTAC Shuffled) ---
     axA = fig.add_subplot(gs[0, 0])
     m_tcga = tcga_hm[["pathway", "fold_mean_pearson_r"]].rename(columns={"fold_mean_pearson_r": "tcga_r2p"})
     m_cp_r2p = cptac_hm[cptac_hm["method"] == "R2P-MIL"][["pathway", "pearson_fold_mean"]].rename(columns={"pearson_fold_mean": "cptac_r2p"})
@@ -609,134 +679,126 @@ def build_fig5_pathway_diagnostics():
     y = np.arange(len(hm))
     for i, row in hm.iterrows():
         if i % 2 == 1:
-            axA.axhspan(i - 0.45, i + 0.45, color="#F5F7FA", zorder=0)
-        lo_x = min(row["cptac_shuf"], row["cptac_r2p"], row["tcga_r2p"])
-        hi_x = max(row["cptac_shuf"], row["cptac_r2p"], row["tcga_r2p"])
-        axA.hlines(i, lo_x, hi_x, color="#C8D2DC", lw=1.35, zorder=2)
+            axA.axhspan(i - 0.45, i + 0.45, color="#F7F8FA", zorder=0)
+        # Connect ONLY same-cohort CPTAC pair (R2P vs Shuffled)
+        lo_x = min(row["cptac_shuf"], row["cptac_r2p"])
+        hi_x = max(row["cptac_shuf"], row["cptac_r2p"])
+        axA.hlines(i - 0.10, lo_x, hi_x, color="#C6D0DA", lw=1.25, zorder=2)
 
     axA.axvline(0.0, color="#666666", lw=0.85, linestyle="--", zorder=1)
-    axA.scatter(hm["cptac_shuf"], y, s=26, facecolors="white", edgecolors=C_SHUF, lw=1.15, marker="o",
-                zorder=4, label="CPTAC Shuffled (mean −0.014)")
-    axA.scatter(hm["cptac_r2p"], y, s=34, color=C_TRANSMIL, edgecolor="white", lw=0.5, marker="D",
-                zorder=5, label="CPTAC Zero-Shot R2P (mean 0.285)")
-    axA.scatter(hm["tcga_r2p"], y, s=38, color=C_R2P, edgecolor="white", lw=0.55, marker="o",
-                zorder=6, label="TCGA Held-Out R2P (mean 0.361)")
+    axA.scatter(hm["cptac_shuf"], y - 0.10, s=21, facecolors="white", edgecolors=C_SHUF, lw=1.1, marker="o",
+                zorder=4, label="CPTAC Shuffled (−0.014)")
+    axA.scatter(hm["cptac_r2p"], y - 0.10, s=26, color=C_TRANSMIL, edgecolor="white", lw=0.45, marker="D",
+                zorder=5, label="CPTAC R2P (0.285)")
+    axA.scatter(hm["tcga_r2p"], y + 0.14, s=28, color=C_R2P, edgecolor="white", lw=0.45, marker="o",
+                zorder=6, label="TCGA R2P (0.361)")
 
     axA.set_yticks(y)
-    axA.set_yticklabels([short_map.get(p, p) for p in hm["pathway"]], fontsize=6.6)
+    axA.set_yticklabels([short_map.get(p, p) for p in hm["pathway"]], fontsize=6.7)
     axA.set_xlim(-0.27, 0.54)
+    axA.set_ylim(-0.7, len(hm) - 0.3)
     axA.set_xlabel("Five-Fold Mean Pearson r")
-    axA.set_title("(A) Held-Out TCGA & External CPTAC Hallmark Recovery", fontweight="bold", pad=26)
-    axA.legend(loc="upper center", bbox_to_anchor=(0.48, 1.098), ncol=2, frameon=False,
-               fontsize=5.8, handletextpad=0.25, columnspacing=0.65)
-    axA.grid(True, axis="x", linestyle=":", color="#CCCCCC", alpha=0.55)
+    axA.set_title("(A) Held-Out TCGA & External CPTAC Hallmark Recovery", fontweight="bold", pad=22)
+    axA.legend(loc="upper center", bbox_to_anchor=(0.48, 1.072), ncol=3, frameon=False,
+               fontsize=5.5, handletextpad=0.18, columnspacing=0.48)
+    axA.grid(True, axis="x", linestyle=":", color="#D5D5D5", alpha=0.6)
 
-    # --- Panel B: Prototype Cosine vs MSigDB Gene-Set Overlap (190 unique pairs + biological labels) ---
+    # --- Panel B: Prototype Cosine vs MSigDB Jaccard Overlap (NO invalid non-independent CI band; clean labels) ---
     axB = fig.add_subplot(gs[0, 1])
     uproto = proto_df[proto_df["pathway_i"] < proto_df["pathway_j"]].copy()
     pair_avg = uproto.groupby(["pathway_i", "pathway_j"], as_index=False)[["prototype_cosine", "gene_set_jaccard"]].mean()
     rho_val = spearmanr(pair_avg["gene_set_jaccard"], pair_avg["prototype_cosine"]).statistic
 
-    # Bootstrap 95% linear regression band
-    rng = np.random.default_rng(42)
-    xs = np.linspace(0, pair_avg["gene_set_jaccard"].max() * 1.03, 80)
+    xs = np.linspace(0, pair_avg["gene_set_jaccard"].max() * 1.02, 60)
     x_arr, y_arr = pair_avg["gene_set_jaccard"].values, pair_avg["prototype_cosine"].values
     sl, ic = np.polyfit(x_arr, y_arr, 1)
-    boot_lines = []
-    for _ in range(500):
-        idx = rng.integers(0, len(x_arr), len(x_arr))
-        bsl, bic = np.polyfit(x_arr[idx], y_arr[idx], 1)
-        boot_lines.append(bsl * xs + bic)
-    lo_band, hi_band = np.percentile(boot_lines, [2.5, 97.5], axis=0)
 
     axB.axhline(0, color="#888888", lw=0.8, ls="--", zorder=1)
-    axB.fill_between(xs, lo_band, hi_band, color=C_TANGLE, alpha=0.14, zorder=2)
-    axB.plot(xs, sl * xs + ic, color=C_TANGLE, lw=1.4, zorder=4)
-    axB.scatter(x_arr, y_arr, s=18, alpha=0.72, color=C_R2P, edgecolor="white", lw=0.35, zorder=3)
+    axB.plot(xs, sl * xs + ic, color=C_TANGLE, lw=1.35, ls="-", zorder=4)
+    axB.scatter(x_arr, y_arr, s=16, alpha=0.72, color=C_R2P, edgecolor="white", lw=0.3, zorder=3)
 
-    # Annotate 3 iconic biological pairs cleanly
     annots = [
-        ("HALLMARK_INFLAMMATORY_RESPONSE", "HALLMARK_INTERFERON_GAMMA_RESPONSE", "Inflamm. ↔ IFN-γ", (-46, 16)),
-        ("HALLMARK_INFLAMMATORY_RESPONSE", "HALLMARK_TNFA_SIGNALING_VIA_NFKB", "Inflamm. ↔ TNFα", (-18, 22)),
-        ("HALLMARK_E2F_TARGETS", "HALLMARK_G2M_CHECKPOINT", "E2F ↔ G2M", (-56, -16)),
+        ("HALLMARK_INFLAMMATORY_RESPONSE", "HALLMARK_INTERFERON_GAMMA_RESPONSE", "Inflamm. ↔ IFN-γ", (-46, 18)),
+        ("HALLMARK_INFLAMMATORY_RESPONSE", "HALLMARK_TNFA_SIGNALING_VIA_NFKB", "Inflamm. ↔ TNFα", (10, -20)),
+        ("HALLMARK_E2F_TARGETS", "HALLMARK_G2M_CHECKPOINT", "E2F ↔ G2M", (-56, -15)),
     ]
     for p1, p2, txt, dxy in annots:
         sub = pair_avg[((pair_avg["pathway_i"] == p1) & (pair_avg["pathway_j"] == p2)) |
                        ((pair_avg["pathway_i"] == p2) & (pair_avg["pathway_j"] == p1))]
         if len(sub):
             px, py = float(sub["gene_set_jaccard"].iloc[0]), float(sub["prototype_cosine"].iloc[0])
-            axB.scatter([px], [py], s=32, color=C_TANGLE, edgecolor="white", lw=0.6, zorder=6)
-            axB.annotate(txt, (px, py), xytext=dxy, textcoords="offset points", fontsize=5.9, fontweight="bold",
+            axB.scatter([px], [py], s=28, color=C_TANGLE, edgecolor="white", lw=0.55, zorder=6)
+            axB.annotate(txt, (px, py), xytext=dxy, textcoords="offset points", fontsize=6.1, fontweight="bold",
                          color="#222222", arrowprops=dict(arrowstyle="-", color="#666666", lw=0.65), zorder=7)
 
-    axB.text(0.04, 0.96, f"190 unique pathway pairs\nMean fold ρ = 0.594 (avg-cos ρ = {rho_val:.3f})\nMean |cos| = 0.109 (no collapse)",
-             transform=axB.transAxes, va="top", fontsize=6.3,
-             bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#D5D5D5", alpha=0.94), zorder=8)
+    axB.text(0.04, 0.96, f"190 unique pathway pairs\nFold ρ = 0.556–0.637 (mean 0.594)\nMean |cos| = 0.109 (no collapse)",
+             transform=axB.transAxes, va="top", fontsize=6.2,
+             bbox=dict(boxstyle="round,pad=0.28", fc="#F4F6F9", ec="none"), zorder=8)
     axB.set_xlabel("MSigDB Hallmark Gene-Set Jaccard Overlap")
     axB.set_ylabel("Trained Prototype Cosine Similarity")
-    axB.set_title("(B) Prototype Geometry Tracks Pathway Biology", fontweight="bold", pad=26)
-    axB.set_xlim(-0.008, 0.232)
-    axB.set_ylim(-0.16, 0.49)
-    axB.grid(True, linestyle=":", color="#CCCCCC", alpha=0.55)
+    axB.set_title("(B) Prototype Geometry Tracks Pathway Biology", fontweight="bold", pad=22)
+    axB.set_xlim(-0.008, 0.236)
+    axB.set_ylim(-0.14, 0.42)
+    axB.grid(True, linestyle=":", color="#D5D5D5", alpha=0.6)
 
-    # --- Panel C: Compact, Larger Region-Level Routing Maps (eliminating horizontal waste) ---
-    gsC = gs[1, :].subgridspec(2, 4, wspace=0.04, hspace=0.10)
+    # --- Panel C: Soft H&E-Overlaid Desaturated Blue-Wine Region Routing (preserves beloved original aesthetic!) ---
+    routing_cmap = LinearSegmentedColormap.from_list("routing_soft", ["#3B6F93", "#F4F3F1", "#B64E65"])
+    limit = 0.055
+    norm = TwoSlopeNorm(vmin=-limit, vcenter=0.0, vmax=limit)
+
+    gsC = gs[1, :].subgridspec(2, 4, wspace=0.03, hspace=0.08)
     cases = [("01CO001", "01CO001\n(MSS)"), ("05CO003", "05CO003\n(MSI-H)")]
-    col_titles = ["H&E Thumbnail", "EMT (region routing)", "IFN-γ Resp. (region routing)", "Hypoxia (region routing)"]
-    vmax = 0.055
-    sc_ref = None
+    col_titles = ["H&E", "EMT", "Interferon-γ", "Hypoxia"]
+
     for row_i, (cid, clabel) in enumerate(cases):
-        he = np.asarray(Image.open(EV_DIR / f"public_wsi_routing/{cid}_he.png"))
-        npz = np.load(EV_DIR / f"public_wsi_routing/{cid}_routing.npz")
-        coords = npz["coords"]
-        log_ratio = npz["log_ratio"]
-        slide_w, slide_h = npz["slide_dimensions"]
-        th_h, th_w = he.shape[:2]
-        sx, sy = th_w / float(slide_w), th_h / float(slide_h)
+        arrays = np.load(EV_DIR / f"public_wsi_routing/{cid}_routing.npz")
+        base = np.asarray(Image.open(EV_DIR / f"public_wsi_routing/{cid}_he.png").convert("RGB")).copy()
+        mask = _tissue_mask(base)
+        heats, support, sx = _interp_routing_over_he(base, mask, arrays)
+        base[~mask] = 255
 
-        # Crop tightly around tissue bounding box so each slide fills its frame cleanly!
-        cx, cy = coords[:, 0] * sx, coords[:, 1] * sy
-        pad_x, pad_y = 0.08 * th_w, 0.06 * th_h
-        x0, x1 = max(0, cx.min() - pad_x), min(th_w, cx.max() + pad_x)
-        y0, y1 = max(0, cy.min() - pad_y), min(th_h, cy.max() + pad_y)
-        # Keep square aspect ratio around tissue center
-        span = max(x1 - x0, y1 - y0)
-        mx, my = 0.5 * (x0 + x1), 0.5 * (y0 + y1)
-        x0, x1 = max(0, mx - span / 2), min(th_w, mx + span / 2)
-        y0, y1 = max(0, my - span / 2), min(th_h, my + span / 2)
+        yy, xx = np.where(mask)
+        pad_px = 24
+        y0, y1 = max(0, yy.min() - pad_px), min(base.shape[0], yy.max() + pad_px + 1)
+        x0, x1 = max(0, xx.min() - pad_px), min(base.shape[1], xx.max() + pad_px + 1)
 
-        ax0 = fig.add_subplot(gsC[row_i, 0])
-        ax0.imshow(he)
-        ax0.set_xlim(x0, x1); ax0.set_ylim(y1, y0)
-        ax0.set_xticks([]); ax0.set_yticks([])
-        ax0.set_ylabel(clabel, fontsize=7.0, fontweight="bold", labelpad=5)
-        for sp in ax0.spines.values():
-            sp.set_visible(True); sp.set_linewidth(0.6); sp.set_color("#AAAAAA")
-        if row_i == 0:
-            ax0.set_title(col_titles[0], fontsize=7.3, fontweight="bold", pad=4)
+        imgs = [base]
+        for k in range(3):
+            col_rgb = routing_cmap(norm(np.clip(heats[:, :, k], -limit, limit)))[..., :3] * 255
+            ov = base.copy()
+            ov[support] = (0.35 * base[support] + 0.65 * col_rgb[support]).clip(0, 255).astype("uint8")
+            imgs.append(ov)
 
-        for p_i in range(3):
-            axp = fig.add_subplot(gsC[row_i, p_i + 1])
-            axp.set_facecolor("#FAFAFA")
-            sc = axp.scatter(cx, cy, c=log_ratio[:, p_i],
-                             cmap="RdBu_r", vmin=-vmax, vmax=vmax, s=4.8, marker="s", linewidths=0)
-            sc_ref = sc
-            axp.set_xlim(x0, x1); axp.set_ylim(y1, y0)
-            axp.set_aspect("equal")
-            axp.set_xticks([]); axp.set_yticks([])
-            for sp in axp.spines.values():
-                sp.set_visible(True); sp.set_linewidth(0.6); sp.set_color("#AAAAAA")
+        for col_i, im in enumerate(imgs):
+            axp = fig.add_subplot(gsC[row_i, col_i])
+            cropped = im[y0:y1, x0:x1]
+            axp.imshow(cropped, interpolation="bilinear")
+            axp.axis("off")
             if row_i == 0:
-                axp.set_title(col_titles[p_i + 1], fontsize=7.3, fontweight="bold", pad=4)
+                axp.set_title(col_titles[col_i], fontsize=7.6, fontweight="bold", pad=4)
+            if col_i == 0:
+                # Horizontal case label on left + 1 mm scale bar
+                axp.text(-0.14, 0.5, clabel, transform=axp.transAxes, ha="right", va="center",
+                         fontsize=7.0, fontweight="bold", color="#1A1A1A")
+                mpp = float(arrays["mpp"])
+                if np.isfinite(mpp):
+                    bar_px = (1000.0 / mpp) * sx
+                    bx = cropped.shape[1] * 0.05
+                    by = cropped.shape[0] * 0.94
+                    axp.plot([bx, bx + bar_px], [by, by], color="#111111", lw=1.4)
+                    axp.text(bx + bar_px / 2, by - cropped.shape[0] * 0.035, "1 mm", fontsize=6.0, ha="center",
+                             bbox=dict(fc="white", ec="none", alpha=0.82, pad=0.25))
 
-    cax = fig.add_axes([0.920, 0.115, 0.012, 0.27])
-    cb = fig.colorbar(sc_ref, cax=cax)
-    cb.set_label(r"Region $\log(\alpha_{rk} / \bar{\alpha}_r)$", fontsize=6.8)
-    cb.ax.tick_params(labelsize=6.2)
+    # Explicit clipped colorbar matching exact ±0.055 declaration with extend='both'
+    cax = fig.add_axes([0.922, 0.115, 0.013, 0.285])
+    cb = fig.colorbar(matplotlib.cm.ScalarMappable(norm=norm, cmap=routing_cmap), cax=cax, extend="both",
+                      ticks=[-0.055, -0.025, 0.0, 0.025, 0.055])
+    cb.ax.set_yticklabels(["−0.055", "−0.025", "0", "+0.025", "+0.055"])
+    cb.set_label(r"Region $\log(\alpha_{rk} / \bar{\alpha}_r)$" + "\n(clipped ±0.055; H = 0.999)", fontsize=6.4, labelpad=4)
+    cb.ax.tick_params(labelsize=6.1, length=2.2)
 
-    fig.text(0.50, 0.422,
-             "(C) Region-Level Relative Routing (CPTAC, fold0.pt; shared patch weight cancels; HEST-1k spatial localization negative)",
-             ha="center", va="center", fontsize=7.6, fontweight="bold", color="#1A1A1A")
+    fig.text(0.50, 0.448, "(C) Region-Level Relative Routing", ha="center", va="center",
+             fontsize=8.6, fontweight="bold", color="#1A1A1A")
 
     save_fig(fig, "fig5_pathway_diagnostics")
 

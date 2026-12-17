@@ -17,7 +17,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 EXP_ROOT = REVISION / "wave3/W3_1"

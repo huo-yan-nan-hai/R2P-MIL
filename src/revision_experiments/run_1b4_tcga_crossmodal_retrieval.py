@@ -21,7 +21,7 @@ import torch
 import torch.nn.functional as F
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"
 FEATURE_DIR = ROOT / "wsi_features/TCGA_CRC_UNI2H_20x224"

@@ -18,7 +18,7 @@ from scipy.stats import pearsonr, rankdata, spearmanr
 from sklearn.metrics import roc_auc_score
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 PUBLIC = Path("/home/datasets/public_datasets")
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 INFERENCE = REVISION / "wave2_zero_shot/W2_1_external_route_inference_20261215_attempt2"

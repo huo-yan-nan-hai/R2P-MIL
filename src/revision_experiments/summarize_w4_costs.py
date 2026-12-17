@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-REV = Path("/home/datasets/public_datasets/zyb_data/CRC/results/jbhi_major_revision_20261214")
+REV = Path("${DATA_ROOT}/CRC/results/jbhi_major_revision_20261214")
 OUT = REV / "wave4/compute_accounting_20261216_attempt1"
 RUNS = {
     20260716: ["r2p_mil_attempt2", "w_o_pathway_attempt1", "tangle_attempt1",

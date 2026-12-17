@@ -14,7 +14,7 @@ import pandas as pd
 from sklearn.metrics import average_precision_score, brier_score_loss, roc_auc_score
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 EXPERIMENT = ROOT / "experiments/project2_public_encoder_fair_comparison_20261022"
 AUDITS = EXPERIMENT / "audits"
 LEGACY = EXPERIMENT / "results/surgen_official_test_uni2h_zero_shot_20261026_r1"

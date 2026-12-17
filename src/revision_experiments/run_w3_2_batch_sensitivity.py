@@ -20,7 +20,7 @@ import torch.nn.functional as F
 from scipy.stats import pearsonr, spearmanr
 from sklearn.metrics import roc_auc_score
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 FOLD_SHA256 = "7c734175cf249ca00a502e7d47dc0e5f3866b5e5d8bebd01c23266736eb42589"

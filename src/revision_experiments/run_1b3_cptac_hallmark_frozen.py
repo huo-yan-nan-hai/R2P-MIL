@@ -20,7 +20,7 @@ import pandas as pd
 import torch
 
 
-ROOT = Path("/home/datasets/public_datasets/zyb_data/CRC")
+ROOT = Path("${DATA_ROOT}/CRC")
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 RESULTS = ROOT / "results/jbhi_resubmission"
 TASK_MANIFEST = ROOT / "data/cptac_coad_downstream_20260801/cptac_coad_wsi_task_manifest.csv"

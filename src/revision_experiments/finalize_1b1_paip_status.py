@@ -10,7 +10,7 @@ from pathlib import Path
 import pandas as pd
 
 
-OUT_DIR = Path("/home/datasets/public_datasets/zyb_data/CRC/results/jbhi_major_revision_20261214/wave1_zero_shot/1B_1_paip2020_msi")
+OUT_DIR = Path("${DATA_ROOT}/CRC/results/jbhi_major_revision_20261214/wave1_zero_shot/1B_1_paip2020_msi")
 LABEL_FILE = Path("/home/datasets/public_datasets/CRC_public_dataset/morphology/PAIP2020/traning_data_MSI.csv")
 METHODS = {"R2P-MIL", "w/o Pathway", "TANGLE", "ABMIL", "WSI-only", "Shuffled RNA"}
 
