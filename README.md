@@ -28,8 +28,10 @@ All RNA encoders, slide projections, and pathway heads are discarded before down
 ```text
 R2P-MIL/
 ├── assets/                     # Architecture schematic preview
+├── manifests/                  # Locked outer 5-fold patient manifests, 20-case QC exclusions, and 35-checkpoint inner train/val/test class counts (tcga_inner_split_counts.csv)
 ├── src/
-│   ├── core/                   # Fold-local RNA preprocessing, R2P-MIL / WSI-only / ABMIL / TANGLE training, fine-tuning, and routing export
+│   ├── wsi/                    # Region hierarchy & Fourier/RelPos attention modules (habmil.py)
+│   ├── core/                   # Fold-local RNA preprocessing (prepare_fold_local_rna.py, prepare_tcga_multimodal_step2_hallmark_hvg.py), R2P-MIL / WSI-only / ABMIL / TANGLE training, fine-tuning, and routing export
 │   ├── revision_experiments/   # 2x2 decoupling, gradient-cached batch sweep, Visual SSL, all-label TCGA, TransMIL, 3-seed stability, PAIP/SurGen/HEST-1k/CMS/TMB/pathway audits
 │   └── figures/                # Pure-code vector figure (Figs. 1-5) and Supplementary Material table generators
 ├── results_summary/            # Audited CSV summaries backing Tables I–VI and S1–S11
@@ -55,6 +57,16 @@ All datasets are publicly available under their original repositories and access
 
 This repository is released under the MIT License (see `LICENSE`), subject to the respective access terms of the underlying public datasets and pretrained patch encoders.
 
-## Scope of Released Artifacts
+## Minimal Usage & Artifact Provenance
 
-This lightweight repository releases the core training, evaluation, revision-experiment, and figure-generation scripts, outer locked five-fold patient manifests (`manifests/`), the 20-case QC exclusion audit, and audited summary CSV artifacts (`results_summary/`). Internal lab helper wrappers (e.g., local GPU queue helpers), inner-validation splits, binary `.pt` checkpoints, and patient-level prediction files are not bundled.
+```bash
+# 1. Prepare strictly fold-local RNA HVGs and 20-Hallmark targets
+export DATA_ROOT=/path/to/datasets
+python src/core/prepare_fold_local_rna.py
+
+# 2. Pretrain and fine-tune R2P-MIL across locked five-fold splits
+python src/core/train_region_molecular_guided.py --help
+```
+
+- **Fig. 5C Pretraining Checkpoint Provenance:** `r2p_foldlocal/pretraining/fold0.pt` — SHA-256 `5ecf455fb36439615420073c9ffc76edb669f289f96fd486766113a274ddb1f8`.
+- **Scope of Released Artifacts:** This lightweight repository releases the core training, model (`src/wsi/habmil.py`), RNA preprocessing (`src/core/prepare_tcga_multimodal_step2_hallmark_hvg.py`), evaluation, revision-experiment, and figure-generation scripts, outer five-fold patient manifests, 35-checkpoint inner train/val/test class counts (`manifests/tcga_inner_split_counts.csv`), the 20-case QC exclusion audit, and audited summary CSV artifacts (`results_summary/`). Binary `.pt` checkpoints and patient-level prediction files are not bundled.

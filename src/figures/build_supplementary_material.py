@@ -182,8 +182,9 @@ def build_table_s4_strata_cal() -> str:
             sub = ms[(ms["gene"] == gene) & (ms["method"] == m) & (ms["subgroup"] == s)]
             return fmt(sub["auc"].iloc[0]) if len(sub) else "--"
         combined_rows.append(
-            f"{gene} & {gv('R2P-MIL','ALL')}/{gv('R2P-MIL','MSS')} & {gv('TANGLE','ALL')}/{gv('TANGLE','MSS')} & "
-            f"{gv('WSI-only','ALL')}/{gv('WSI-only','MSS')} & "
+            f"{gene} & {gv('R2P-MIL','ALL')}/{gv('R2P-MIL','MSS')}/{gv('R2P-MIL','MSI-H')} & "
+            f"{gv('TANGLE','ALL')}/{gv('TANGLE','MSS')}/{gv('TANGLE','MSI-H')} & "
+            f"{gv('WSI-only','ALL')}/{gv('WSI-only','MSS')}/{gv('WSI-only','MSI-H')} & "
             f"{cp_row[0]} & {cp_row[1]} & {cp_row[2]} & {cp_row[3]} & {cp_row[4]} \\\\"
         )
 
@@ -209,15 +210,17 @@ def build_table_s4_strata_cal() -> str:
     return rf"""
 \begin{{table}}[htbp]
 \centering
-\caption{{Left: TCGA six-gene pooled AUROC (ALL $n=323$ / MSS $n=270$). Right: Zero-shot CPTAC six-gene AUROC ($n=106$; no Bonferroni-adjusted paired R2P contrast excluded zero).}}
+\caption{{Left: TCGA six-gene pooled AUROC (ALL $n=323$ / MSS $n=270$ / MSI-H $n=51$). Right: Zero-shot CPTAC six-gene AUROC ($n=106$; no Bonferroni-adjusted paired R2P contrast excluded zero).}}
 \scriptsize
+\resizebox{{\textwidth}}{{!}}{{%
 \begin{{tabular}}{{lccc@{{\hspace{{10pt}}}}lcccc}}
 \toprule
-Gene & R2P ALL/MSS & TANGLE ALL/MSS & WSI ALL/MSS & CPTAC ($n_{{\mathrm{{pos}}}}$) & R2P & TANGLE & ABMIL & WSI \\
+Gene & R2P ALL/MSS/MSI-H & TANGLE ALL/MSS/MSI-H & WSI ALL/MSS/MSI-H & CPTAC ($n_{{\mathrm{{pos}}}}$) & R2P & TANGLE & ABMIL & WSI \\
 \midrule
 {chr(10).join(combined_rows)}
 \bottomrule
-\end{{tabular}}
+\end{{tabular}}%
+}}
 \end{{table}}
 
 \begin{{table}}[htbp]
@@ -447,7 +450,7 @@ CPTAC limitation & GDC returned no slide-level tissue-type records matchable to 
 {build_table_s8_routing_hest()}
 {build_table_s9_sensitivity()}
 
-\noindent\textbf{{Note S2 (Code Repository \& Compute Accounting):}} Core training, evaluation, revision-experiment, and figure scripts, outer locked five-fold patient manifests, the 20-case QC exclusion audit, and audited summary CSVs are available at \url{{https://github.com/huo-yan-nan-hai/R2P-MIL}} (internal helper modules, inner-validation splits, binary checkpoints, and patient-level predictions are not bundled). On one RTX A6000 (48 GiB), R2P-MIL uses 1.89M params, 3.44 GiB peak VRAM, and 8.57 ms/case inference (47 PAIP slides), vs. 7.09M / 9.35 GiB / 24.95 ms for TANGLE and 22.55 ms for TransMIL.
+\noindent\textbf{{Note S2 (Code Repository \& Compute Accounting):}} Core training, model (\texttt{{src/wsi/habmil.py}}), RNA preprocessing, evaluation, revision-experiment, and figure scripts, outer five-fold manifests, 35-checkpoint inner train/val/test class-count manifests (\texttt{{manifests/tcga\_inner\_split\_counts.csv}}), the 20-case QC exclusion audit, \texttt{{fold0.pt}} SHA-256 (\texttt{{5ecf455fb3643961}}), and audited summary CSVs are available at \url{{https://github.com/huo-yan-nan-hai/R2P-MIL}} (binary checkpoints and patient-level predictions are not bundled). On one RTX A6000 (48 GiB), R2P-MIL uses 1.89M params, 3.44 GiB peak VRAM, and 8.57 ms/case inference (47 PAIP slides), vs. 7.09M / 9.35 GiB / 24.95 ms for TANGLE and 22.55 ms for TransMIL.
 
 \end{{document}}
 """
