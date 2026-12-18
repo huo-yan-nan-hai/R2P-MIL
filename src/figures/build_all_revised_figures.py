@@ -319,17 +319,18 @@ def build_fig2_tcga_classification():
 
 
 # =============================================================================
-# FIG. 3: Nature/TMI-Grade Mechanism, 3-Seed Stability & Dual-Axis Data Efficiency
+# FIG. 3: Mechanism, 3-Seed Stability & 2D Pareto Data Efficiency (Opt 1A + Opt 2B + Opt 2C)
 # =============================================================================
 def build_fig3_mechanisms_and_stability():
+    from matplotlib.patches import FancyArrowPatch
+
     seeds = pd.read_csv(REV_DIR / "wave4/seed_summary_20261216_attempt1/per_seed.csv")
 
-    fig = plt.figure(figsize=(9.8, 3.85))
-    gs_outer = GridSpec(1, 3, width_ratios=[1.15, 1.18, 1.48], wspace=0.58)
-    gs_c = gs_outer[0, 2].subgridspec(1, 2, wspace=0.18)
+    fig = plt.figure(figsize=(9.5, 3.65))
+    gs = GridSpec(1, 3, width_ratios=[1.14, 1.10, 1.22], wspace=0.38)
 
-    # --- Panel A: 3-Seed Retraining Stability (clean vertical seed separation + hollow mean diamond) ---
-    axA = fig.add_subplot(gs_outer[0, 0])
+    # --- Panel A: Translucent Horizontal Mean Bars + Small Individual Seed Dots (Option 1A) ---
+    axA = fig.add_subplot(gs[0, 0])
     order_a = [
         ("abmil", "ABMIL", C_ABMIL),
         ("wsi_only", "WSI-only", C_WSI),
@@ -337,127 +338,84 @@ def build_fig3_mechanisms_and_stability():
         ("w_o_pathway", "w/o Pathway", C_WOPW),
         ("r2p_mil", "R2P-MIL", C_R2P),
     ]
-    y_a = np.arange(len(order_a)) * 1.28
-    seed_specs = [(20260715, "o", -0.24, "Seed 715"),
-                  (20260716, "s", 0.0, "Seed 716"),
-                  (20260717, "^", +0.24, "Seed 717")]
-    for idx, (mkey, mlbl, col) in enumerate(order_a):
-        yc = y_a[idx]
-        if idx % 2 == 1:
-            axA.axhspan(yc - 0.56, yc + 0.56, color="#F7F8FA", zorder=0)
+    seed_specs = [(20260715, "o", "715"), (20260716, "s", "716"), (20260717, "^", "717")]
+    y_a = np.arange(len(order_a))
+    for i, (mkey, mlbl, col) in enumerate(order_a):
         sub = seeds[(seeds["method"] == mkey) & (seeds["task"] == "msi_mantis") & (seeds["metric"] == "auc")]
         vals = sub["fold_mean"].values
         mu = float(np.mean(vals))
-        lo_v, hi_v = float(np.min(vals)), float(np.max(vals))
-        # Subtle min-to-max range line (cleaner than n=3 SD bar)
-        axA.hlines(yc, lo_v, hi_v, color=col, lw=1.0, alpha=0.45, zorder=2)
-        for s_id, mk, dy, _ in seed_specs:
+        axA.barh(i, mu - 0.72, left=0.72, height=0.52, color=col,
+                 alpha=0.22 if mkey != "r2p_mil" else 0.34, edgecolor=col, linewidth=0.9, zorder=2)
+        for j, (s_id, mk, _) in enumerate(seed_specs):
             v = float(sub[sub["seed"] == s_id]["fold_mean"].iloc[0])
-            axA.scatter(v, yc + dy, s=17, color=col, alpha=0.78, marker=mk,
-                        edgecolor="white", lw=0.35, zorder=4)
-        # Hollow bold diamond for 3-seed mean
-        axA.scatter(mu, yc, s=36, facecolors="white", edgecolors=col, lw=1.5, marker="D", zorder=6)
-        axA.text(hi_v + 0.007, yc, f"{mu:.3f}", va="center", ha="left",
+            axA.scatter(v, i + (j - 1) * 0.14, s=16, color=col, marker=mk,
+                        edgecolor="white", lw=0.4, zorder=5)
+        axA.text(max(vals) + 0.006, i, f"{mu:.3f}", va="center", ha="left",
                  fontsize=6.5, fontweight="bold" if mkey == "r2p_mil" else "normal", color="#222222")
 
     axA.set_yticks(y_a)
     axA.set_yticklabels([x[1] for x in order_a], fontweight="bold", fontsize=7.2)
-    axA.set_xlim(0.74, 0.935)
-    axA.set_ylim(-0.75, y_a[-1] + 0.75)
+    axA.set_xlim(0.72, 0.935)
     axA.set_xlabel("TCGA 5-Fold MSI AUROC")
-    axA.set_title("(A) 3-Seed Retraining Stability", fontweight="bold", pad=26)
+    axA.set_title("(A) 3-Seed Retraining Stability", fontweight="bold", pad=22)
     axA.grid(True, axis="x", linestyle=":", color="#D5D5D5", alpha=0.6)
-    h_a = [
-        Line2D([0], [0], marker="D", color="none", markerfacecolor="white", markeredgecolor="#333333",
-               markeredgewidth=1.2, markersize=4.5, label="Mean"),
-        Line2D([0], [0], marker="o", color="none", markerfacecolor="#666666", markersize=3.8, label="715"),
-        Line2D([0], [0], marker="s", color="none", markerfacecolor="#666666", markersize=3.6, label="716"),
-        Line2D([0], [0], marker="^", color="none", markerfacecolor="#666666", markersize=4.0, label="717"),
-    ]
-    axA.legend(handles=h_a, loc="upper center", bbox_to_anchor=(0.48, 1.12), ncol=4, frameon=False,
-               fontsize=5.8, handletextpad=0.18, columnspacing=0.55)
+    h_a = [Line2D([0], [0], marker=mk, color="none", markerfacecolor="#555555", markersize=3.8, label=f"Seed {lbl}")
+           for _, mk, lbl in seed_specs]
+    axA.legend(handles=h_a, loc="upper center", bbox_to_anchor=(0.48, 1.11), ncol=3, frameon=False,
+               fontsize=5.8, handletextpad=0.2, columnspacing=0.6)
 
-    # --- Panel B: 2x2 Architecture x Schedule (unified 2-color: Blue=R2P sched, Orange=TANGLE sched; Solid=TCGA, Dashed=CPTAC) ---
-    axB = fig.add_subplot(gs_outer[0, 1])
-    xs = [0, 1]
-    col_r2p_s = "#1764A0"
-    col_tan_s = "#C76B18"
-    axB.plot(xs, [0.820, 0.887], "-o", color=col_r2p_s, lw=1.8, markersize=4.6, markeredgecolor="white",
-             markeredgewidth=0.5, zorder=5)
-    axB.plot(xs, [0.877, 0.897], "--o", color=col_r2p_s, lw=1.45, markersize=4.4, markeredgecolor="white",
-             markeredgewidth=0.5, alpha=0.85, zorder=4)
-    axB.plot(xs, [0.856, 0.870], "-s", color=col_tan_s, lw=1.7, markersize=4.4, markeredgecolor="white",
-             markeredgewidth=0.5, zorder=5)
-    axB.plot(xs, [0.901, 0.923], "--s", color=col_tan_s, lw=1.45, markersize=4.2, markeredgecolor="white",
-             markeredgewidth=0.5, alpha=0.85, zorder=4)
-
-    pill = dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85)
-    axB.text(-0.07, 0.820, "0.820", ha="right", va="center", fontsize=6.5, color=col_r2p_s, fontweight="bold", bbox=pill)
-    axB.text(1.07, 0.883, "0.887 (+0.067)", ha="left", va="center", fontsize=6.3, color=col_r2p_s, fontweight="bold", bbox=pill)
-    axB.text(-0.07, 0.877, "0.877", ha="right", va="center", fontsize=6.5, color=col_r2p_s, bbox=pill)
-    axB.text(1.07, 0.901, "0.897 (+0.020)", ha="left", va="center", fontsize=6.2, color=col_r2p_s, bbox=pill)
-    axB.text(-0.07, 0.856, "0.856", ha="right", va="center", fontsize=6.5, color=col_tan_s, bbox=pill)
-    axB.text(1.07, 0.866, "0.870 (+0.014)", ha="left", va="center", fontsize=6.2, color=col_tan_s, bbox=pill)
-    axB.text(-0.07, 0.901, "0.901", ha="right", va="center", fontsize=6.5, color=col_tan_s, bbox=pill)
-    axB.text(1.07, 0.923, "0.923 (+0.022)", ha="left", va="center", fontsize=6.2, color=col_tan_s, bbox=pill)
-
-    axB.set_xticks(xs)
-    axB.set_xticklabels(["Flat ABMIL", "R2P Region"], fontweight="bold", fontsize=7.2)
-    axB.set_xlim(-0.38, 1.72)
-    axB.set_ylim(0.805, 0.942)
+    # --- Panel B: Grouped Vertical Bars for 2x2 Architecture x Schedule (Option 2B) ---
+    axB = fig.add_subplot(gs[0, 1])
+    groups = ["TCGA\n(R2P)", "TCGA\n(TANGLE)", "CPTAC\n(R2P)", "CPTAC\n(TANGLE)"]
+    flat = [0.820, 0.856, 0.877, 0.901]
+    hier = [0.887, 0.870, 0.897, 0.923]
+    xb = np.arange(len(groups))
+    w = 0.34
+    axB.bar(xb - w / 2, flat, width=w, color="#B8CBE0", edgecolor="#5B7DA1", lw=0.7, label="Flat ABMIL", zorder=3)
+    axB.bar(xb + w / 2, hier, width=w, color=C_R2P, edgecolor="#073B6B", lw=0.7, label="R2P Region", zorder=3)
+    for i, (f, h) in enumerate(zip(flat, hier)):
+        axB.text(i + w / 2, h + 0.004, f"+{h - f:.3f}", ha="center", va="bottom",
+                 fontsize=6.1, fontweight="bold", color=C_R2P)
+    axB.set_xticks(xb)
+    axB.set_xticklabels(groups, fontsize=6.4, fontweight="bold")
+    axB.set_ylim(0.78, 0.955)
     axB.set_ylabel("MSI AUROC")
-    axB.set_title("(B) 2×2 Architecture × Schedule", fontweight="bold", pad=26)
-    h_b = [
-        Line2D([0], [0], color=col_r2p_s, lw=1.7, label="R2P sched."),
-        Line2D([0], [0], color=col_tan_s, lw=1.7, label="TANGLE sched."),
-        Line2D([0], [0], color="#444444", lw=1.4, ls="-", label="TCGA"),
-        Line2D([0], [0], color="#444444", lw=1.4, ls="--", label="CPTAC"),
-    ]
-    axB.legend(handles=h_b, loc="upper center", bbox_to_anchor=(0.48, 1.135), ncol=2, frameon=False,
-               fontsize=5.8, handletextpad=0.3, columnspacing=0.75)
+    axB.set_title("(B) 2×2 Architecture × Schedule", fontweight="bold", pad=22)
+    axB.legend(loc="upper center", bbox_to_anchor=(0.5, 1.11), ncol=2, frameon=False, fontsize=6.2)
     axB.grid(True, axis="y", linestyle=":", color="#D5D5D5", alpha=0.6)
 
-    # --- Panel C: Split Dual-Axis Data Efficiency (Left = MSI AUROC, Right = TMB Pearson r) ---
-    eff_items = [
-        ("ABMIL (all-label)", 0.818, 0.484, C_ABMIL),
-        ("WSI-only (all-label)", 0.840, 0.502, C_WSI),
-        ("TransMIL (all-label)", 0.854, 0.576, C_TRANSMIL),
-        ("R2P-MIL (paired)", 0.887, 0.619, C_R2P),
-        ("R2P-MIL (PT+all FT)", 0.883, 0.652, "#073B6B"),
+    # --- Panel C: 2D Pareto Data Efficiency Frontier (Option 2C) ---
+    axC = fig.add_subplot(gs[0, 2])
+    pts = [
+        ("ABMIL\n(all-label, 523)", 0.818, 0.484, C_ABMIL, "v", (8, -14)),
+        ("WSI-only\n(all-label, 523)", 0.840, 0.502, C_WSI, "s", (8, -4)),
+        ("TransMIL\n(all-label, 523)", 0.854, 0.576, C_TRANSMIL, "^", (-18, 10)),
+        ("R2P-MIL\n(paired, 344)", 0.887, 0.619, C_R2P, "o", (-54, -14)),
+        ("R2P-MIL\n(PT + all-label FT)", 0.883, 0.652, "#073B6B", "D", (-68, 8)),
     ]
-    y_c = np.arange(len(eff_items)) * 1.25
+    axC.axvspan(0.865, 0.905, ymin=0.60, ymax=1.0, color="#EBF4FC", alpha=0.65, zorder=0)
+    axC.text(0.899, 0.674, "Pareto\nfrontier", ha="right", va="top", fontsize=6.0, style="italic", color="#3A6E9E")
 
-    axC1 = fig.add_subplot(gs_c[0, 0])
-    axC2 = fig.add_subplot(gs_c[0, 1])
-    for i, (lbl, msi_v, tmb_v, col) in enumerate(eff_items):
-        yc = y_c[i]
-        if i % 2 == 1:
-            axC1.axhspan(yc - 0.54, yc + 0.54, color="#F7F8FA", zorder=0)
-            axC2.axhspan(yc - 0.54, yc + 0.54, color="#F7F8FA", zorder=0)
-        axC1.hlines(yc, 0.78, msi_v, color=col, lw=1.6, alpha=0.8, zorder=3)
-        axC1.scatter(msi_v, yc, s=26, color=col, edgecolor="white", lw=0.5, zorder=5)
-        axC1.text(msi_v + 0.006, yc, f"{msi_v:.3f}", va="center", fontsize=6.3,
-                  fontweight="bold" if i >= 3 else "normal", color="#222222")
+    arr = FancyArrowPatch((0.887, 0.622), (0.883, 0.649), arrowstyle="-|>,head_length=4,head_width=2.5",
+                          color="#073B6B", lw=1.1, ls="--", connectionstyle="arc3,rad=-0.22", zorder=4)
+    axC.add_patch(arr)
 
-        axC2.hlines(yc, 0.45, tmb_v, color=col, lw=1.6, alpha=0.8, zorder=3)
-        axC2.scatter(tmb_v, yc, s=24, color=col, edgecolor="white", lw=0.5, marker="s", zorder=5)
-        axC2.text(tmb_v + 0.009, yc, f"{tmb_v:.3f}", va="center", fontsize=6.3,
-                  fontweight="bold" if i >= 3 else "normal", color="#222222")
+    for lbl, x, y, col, mk, dxy in pts:
+        is_r2p = "R2P" in lbl
+        axC.scatter(x, y, s=54 if is_r2p else 34, color=col, marker=mk,
+                    edgecolor="white", lw=0.7, zorder=6 if is_r2p else 5)
+        axC.annotate(lbl, (x, y), xytext=dxy, textcoords="offset points",
+                     fontsize=6.1, fontweight="bold" if is_r2p else "normal",
+                     color="#0B3D6B" if is_r2p else "#333333",
+                     arrowprops=dict(arrowstyle="-", color="#999999", lw=0.55) if abs(dxy[0]) > 14 else None,
+                     zorder=7)
 
-    axC1.set_yticks(y_c)
-    axC1.set_yticklabels(["ABMIL\n(all-label)", "WSI-only\n(all-label)", "TransMIL\n(all-label)", "R2P-MIL\n(paired)", "R2P-MIL\n(PT+all FT)"], fontsize=6.4, fontweight="bold")
-    axC1.set_xlim(0.78, 0.935)
-    axC1.set_ylim(-0.72, y_c[-1] + 0.72)
-    axC1.set_xlabel("MSI AUROC")
-    axC1.set_title("(C) All-Label Data Efficiency", fontweight="bold", pad=26, loc="left")
-    axC1.grid(True, axis="x", linestyle=":", color="#D5D5D5", alpha=0.6)
-
-    axC2.set_yticks(y_c)
-    axC2.set_yticklabels([])
-    axC2.set_xlim(0.45, 0.715)
-    axC2.set_ylim(-0.72, y_c[-1] + 0.72)
-    axC2.set_xlabel("TMB Pearson r")
-    axC2.grid(True, axis="x", linestyle=":", color="#D5D5D5", alpha=0.6)
+    axC.set_xlim(0.808, 0.903)
+    axC.set_ylim(0.460, 0.680)
+    axC.set_xlabel("Locked Test-Fold MSI AUROC")
+    axC.set_ylabel("Locked Test-Fold TMB Pearson r")
+    axC.set_title("(C) All-Label Data Efficiency Frontier", fontweight="bold", pad=22)
+    axC.grid(True, linestyle=":", color="#D5D5D5", alpha=0.6)
 
     save_fig(fig, "fig3_mechanisms_and_stability")
 
@@ -680,17 +638,17 @@ def build_fig5_pathway_diagnostics():
     for i, row in hm.iterrows():
         if i % 2 == 1:
             axA.axhspan(i - 0.45, i + 0.45, color="#F7F8FA", zorder=0)
-        # Connect ONLY same-cohort CPTAC pair (R2P vs Shuffled)
+        # Connect ONLY same-cohort CPTAC pair (R2P vs Shuffled) on the exact same horizontal line
         lo_x = min(row["cptac_shuf"], row["cptac_r2p"])
         hi_x = max(row["cptac_shuf"], row["cptac_r2p"])
-        axA.hlines(i - 0.10, lo_x, hi_x, color="#C6D0DA", lw=1.25, zorder=2)
+        axA.hlines(i, lo_x, hi_x, color="#C6D0DA", lw=1.25, zorder=2)
 
     axA.axvline(0.0, color="#666666", lw=0.85, linestyle="--", zorder=1)
-    axA.scatter(hm["cptac_shuf"], y - 0.10, s=21, facecolors="white", edgecolors=C_SHUF, lw=1.1, marker="o",
+    axA.scatter(hm["cptac_shuf"], y, s=21, facecolors="white", edgecolors=C_SHUF, lw=1.1, marker="o",
                 zorder=4, label="CPTAC Shuffled (−0.014)")
-    axA.scatter(hm["cptac_r2p"], y - 0.10, s=26, color=C_TRANSMIL, edgecolor="white", lw=0.45, marker="D",
+    axA.scatter(hm["cptac_r2p"], y, s=30, color=C_TRANSMIL, edgecolor="white", lw=0.55, marker="D",
                 zorder=5, label="CPTAC R2P (0.285)")
-    axA.scatter(hm["tcga_r2p"], y + 0.14, s=28, color=C_R2P, edgecolor="white", lw=0.45, marker="o",
+    axA.scatter(hm["tcga_r2p"], y, s=22, color=C_R2P, edgecolor="white", lw=0.55, marker="o",
                 zorder=6, label="TCGA R2P (0.361)")
 
     axA.set_yticks(y)
@@ -738,7 +696,7 @@ def build_fig5_pathway_diagnostics():
     axB.set_ylabel("Trained Prototype Cosine Similarity")
     axB.set_title("(B) Prototype Geometry Tracks Pathway Biology", fontweight="bold", pad=22)
     axB.set_xlim(-0.008, 0.236)
-    axB.set_ylim(-0.14, 0.42)
+    axB.set_ylim(-0.16, 0.42)
     axB.grid(True, linestyle=":", color="#D5D5D5", alpha=0.6)
 
     # --- Panel C: Soft H&E-Overlaid Desaturated Blue-Wine Region Routing (preserves beloved original aesthetic!) ---

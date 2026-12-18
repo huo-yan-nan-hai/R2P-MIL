@@ -421,7 +421,7 @@ def main():
 \centering
 \caption{{Data provenance, tiling specifications, and cohort filtering summary.}}
 \scriptsize
-\begin{{tabular}}{{ll}}
+\begin{{tabular}}{{p{{2.35cm}}p{{14.1cm}}}}
 \toprule
 Item & Specification \\
 \midrule
