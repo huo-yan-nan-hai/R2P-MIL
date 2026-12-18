@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Locked patient-level evaluation of six frozen SurGen methods."""
 from __future__ import annotations
+import os
 
 import argparse
 import hashlib

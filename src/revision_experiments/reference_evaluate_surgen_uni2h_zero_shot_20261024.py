@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Locked, post-inference evaluation of SurGen UNI2-h zero-shot predictions."""
 from __future__ import annotations
+import os
 
 import argparse
 import hashlib

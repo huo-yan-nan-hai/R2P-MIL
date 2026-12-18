@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Fit fold-safe MSI/TMB probes on frozen 20-pathway routing readouts."""
 from __future__ import annotations
+import os
 
 import hashlib
 import json

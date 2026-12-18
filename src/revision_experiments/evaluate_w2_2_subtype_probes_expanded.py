@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Outer-fold subtype probes for frozen bag and pathway-readout features."""
 from __future__ import annotations
+import os
 
 import hashlib
 import json

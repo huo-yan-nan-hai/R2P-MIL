@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Evaluate frozen CPTAC pathway predictions against cohort-native RNA targets."""
 from __future__ import annotations
+import os
 
 import hashlib
 import json

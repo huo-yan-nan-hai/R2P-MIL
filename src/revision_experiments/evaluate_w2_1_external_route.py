@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Evaluate frozen pathway-route outputs against CPTAC and HEST references."""
 from __future__ import annotations
+import os
 
 import argparse
 import hashlib

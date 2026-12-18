@@ -1,4 +1,3 @@
-import os
 #!/usr/bin/env python3
 """Run the final-protocol flat (no-region) R2P-MIL ablation.
 
@@ -8,6 +7,7 @@ patch-to-region-to-slide trunk with direct patch-to-slide pooling and
 patch-to-pathway routing.
 """
 from __future__ import annotations
+import os
 
 import json
 import builtins

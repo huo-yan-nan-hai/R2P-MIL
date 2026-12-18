@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Independent coverage, metric, checkpoint-link, and hash audit for W3-2."""
 from __future__ import annotations
+import os
 
 import argparse
 import hashlib

@@ -1,4 +1,4 @@
-﻿"""
+"""
 H-ABMIL: Hierarchical Attention-Based MIL.
 =========================================
 

@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Independent CPU audit for completed W4-2 pathway/grid sensitivity runs."""
 from __future__ import annotations
+import os
 
 import argparse
 import hashlib

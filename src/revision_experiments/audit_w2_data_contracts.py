@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Read-only source audit for W2 HEST spot annotations and subtype labels."""
 from __future__ import annotations
+import os
 
 import hashlib
 import json

@@ -1,7 +1,7 @@
-import os
 #!/usr/bin/env python3
 """Post-inference CPTAC Hallmark evaluation using source-fold RNA scalers."""
 from __future__ import annotations
+import os
 
 import argparse
 import hashlib
