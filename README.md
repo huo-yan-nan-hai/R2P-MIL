@@ -20,7 +20,7 @@ All RNA encoders, slide projections, and pathway heads are discarded before down
 - **Primary TCGA 5-Fold CV (`n = 344` paired, `328` MSI/TMB):** R2P-MIL achieves **0.887 ± 0.062** MSI AUROC and **0.619** continuous TMB Pearson `r` (RMSE `0.810`), outperforming WSI-only (`0.805`), ABMIL (`0.814`), TransMIL (`0.848`), Shuffled RNA (`0.806`), Visual SSL (`0.865`), and TANGLE (`0.856`).
 - **3-Seed Retraining Stability (`20260715 / 20260716 / 20260717`):** R2P-MIL (`0.876 ± 0.014` MSI, `0.635 ± 0.019` TMB `r`, `0.800 ± 0.015` RMSE) beats WSI-only, ABMIL, and TANGLE on **3/3 seeds** with **3.8x fewer parameters** (`1.89M` vs. `7.09M`), **2.7x lower VRAM** (`3.44` vs. `9.35 GiB`), and **2.9x faster inference** (`8.57` vs. `24.95 ms/case`) than TANGLE.
 - **2x2 Architecture-by-Schedule Decoupling:** R2P Region hierarchy beats Flat ABMIL under *both* R2P (`0.887` vs. `0.820`) and TANGLE (`0.870` vs. `0.856`; CPTAC MSI `0.923`, PAIP `0.952`) schedules.
-- **All-Label TCGA Data Efficiency (`+60%` unlabeled-RNA slides):** Paired-only R2P-MIL (`0.887`) beats all-label ABMIL (`0.818`), WSI-only (`0.840`), and TransMIL (`0.854`); R2P paired pretraining + all-label fine-tuning reaches TMB `r = 0.652`, RMSE `0.795`, MSI `0.883 ± 0.043`.
+- **All-Label TCGA Data Efficiency (`+195 MSI / +174 TMB` patients per outer training fold):** Paired-only R2P-MIL (`0.887`) beats all-label ABMIL (`0.818`), WSI-only (`0.840`), and TransMIL (`0.854`); R2P paired pretraining + all-label fine-tuning reaches TMB `r = 0.652`, RMSE `0.795`, MSI `0.883 ± 0.043`.
 - **Auxiliary Pathway Validation & Honest Boundaries:** Zero-shot Hallmark prediction reaches `r = 0.361` on held-out TCGA and `r = 0.285` on external CPTAC (highest diagonal specificity `+0.121` vs. w/o Global `+0.103` and Shuffled `-0.003`), prototypes show no collapse and track MSigDB gene-set Jaccard overlap (`rho = 0.594`), and frozen TCGA CMS1-4 macro AUROC reaches `0.822` (vs. Shuffled `0.662`). External zero-shot MSI AUROCs reach `0.897` (CPTAC), `0.945` (PAIP 2020), and `0.799 / 0.829` (SurGen SR1482/SR386) without establishing superiority over TANGLE; within-MSS continuous TMB attenuates on CPTAC, and HEST-1k spot-level spatial localization is negative (`AUC 0.472-0.505`).
 
 ## Repository Structure
@@ -32,7 +32,7 @@ R2P-MIL/
 │   ├── core/                   # Fold-local RNA preprocessing, R2P-MIL / WSI-only / ABMIL / TANGLE training, fine-tuning, and routing export
 │   ├── revision_experiments/   # 2x2 decoupling, gradient-cached batch sweep, Visual SSL, all-label TCGA, TransMIL, 3-seed stability, PAIP/SurGen/HEST-1k/CMS/TMB/pathway audits
 │   └── figures/                # Pure-code vector figure (Figs. 1-5) and Supplementary Material table generators
-├── results_summary/            # Audited CSV summaries backing Tables I-VII and S1-S9
+├── results_summary/            # Audited CSV summaries backing Tables I–VI and S1–S11
 ├── requirements.txt
 └── LICENSE
 ```

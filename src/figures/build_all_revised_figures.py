@@ -367,8 +367,8 @@ def build_fig3_mechanisms_and_stability():
     # --- Panel B: Grouped Vertical Bars for 2x2 Architecture x Schedule (Option 2B) ---
     axB = fig.add_subplot(gs[0, 1])
     groups = ["TCGA\n(R2P)", "TCGA\n(TANGLE)", "CPTAC\n(R2P)", "CPTAC\n(TANGLE)"]
-    flat = [0.820, 0.856, 0.877, 0.901]
-    hier = [0.887, 0.870, 0.897, 0.923]
+    flat = [0.820, 0.856, 0.877, 0.900720]
+    hier = [0.887, 0.870, 0.897, 0.923354]
     xb = np.arange(len(groups))
     w = 0.34
     axB.bar(xb - w / 2, flat, width=w, color="#B8CBE0", edgecolor="#5B7DA1", lw=0.7, label="Flat ABMIL", zorder=3)
@@ -648,7 +648,11 @@ def build_fig5_pathway_diagnostics():
                 zorder=4, label="CPTAC Shuffled (−0.014)")
     axA.scatter(hm["cptac_r2p"], y, s=30, color=C_TRANSMIL, edgecolor="white", lw=0.55, marker="D",
                 zorder=5, label="CPTAC R2P (0.285)")
-    axA.scatter(hm["tcga_r2p"], y, s=22, color=C_R2P, edgecolor="white", lw=0.55, marker="o",
+    y_tcga = np.array([
+        yi + 0.14 if p in ("HALLMARK_INTERFERON_GAMMA_RESPONSE", "HALLMARK_DNA_REPAIR") else float(yi)
+        for yi, p in zip(y, hm["pathway"])
+    ])
+    axA.scatter(hm["tcga_r2p"], y_tcga, s=24, color=C_R2P, edgecolor="white", lw=0.55, marker="o",
                 zorder=6, label="TCGA R2P (0.361)")
 
     axA.set_yticks(y)

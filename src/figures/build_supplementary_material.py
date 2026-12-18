@@ -385,7 +385,7 @@ Grid 3,584 px ($8\times8$, $\sim$0.90 mm, default rerun) & \textbf{0.895 $\pm$ 0
 Grid 7,168 px ($16\times16$, $\sim$1.80 mm) & 0.826 $\pm$ 0.076 & 0.545 & 0.842 & 0.450 & 0.340 \\
 $\lambda_{\mathrm{pw}} = 0.05$ / $0.30$ & 0.884 / 0.888 & 0.612 / 0.623 & 0.808 / 0.802 & 0.555 / 0.556 & 0.369 / 0.358 \\
 Hallmark-50 / w/o Region RelPos & 0.885 / 0.859 & 0.601 / 0.595 & 0.840 / 0.829 & 0.544 / 0.575 & 0.325 (50) / 0.376 \\
-Batch $B=4$ / $16$ / $32$ / $64$ (grad-cached, 40 ep) & \textbf{0.891} / 0.862 / 0.856 / 0.839 & 0.612 / 0.604 / \textbf{0.614} / 0.584 & \textbf{0.805} / 0.816 / 0.811 / 0.850 & 0.558 / 0.567 / 0.526 / \textbf{0.573} & -- \\
+Batch $B=4$ / $16$ / $32$ / $64$ (grad-cached, $\le$40 ep) & \textbf{0.891} / 0.862 / 0.856 / 0.839 & 0.612 / 0.604 / \textbf{0.614} / 0.584 & \textbf{0.805} / 0.816 / 0.811 / 0.850 & 0.558 / 0.567 / 0.526 / \textbf{0.573} & -- \\
 \bottomrule
 \end{tabular}%
 }
@@ -394,7 +394,11 @@ Batch $B=4$ / $16$ / $32$ / $64$ (grad-cached, 40 ep) & \textbf{0.891} / 0.862 /
 
 
 def main():
-    qc_ids = get_20_qc_ids()
+    qc_list = [x.strip() for x in get_20_qc_ids().split(",") if x.strip()]
+    qc_lines = " \\\\\n".join(
+        r"{\scriptsize\texttt{" + esc(", ".join(qc_list[i:i + 7])) + "}}"
+        for i in range(0, len(qc_list), 7)
+    )
     tex = rf"""\documentclass[9pt,letterpaper]{{article}}
 \usepackage[margin=0.48in]{{geometry}}
 \usepackage{{amsmath,amssymb}}
@@ -415,7 +419,8 @@ def main():
 \footnotesize Yibo Zhang, Weijun Pan, Kaixiang Sun, Yasi Zou, Heng Yang, Liang Zhao, Dexing Zhong, and Yanqing Ding --- IEEE JBHI (JBHI-07180-2026)
 \end{{center}}
 
-\noindent\textbf{{Note S1 (Cohort Provenance, Tiling \& QC Exclusions):}} TCGA-COAD/READ contained 616 FFPE patients (625 WSIs); intersecting with legacy HiSeqV2 RNA-seq (380 fresh-frozen primary tumor profiles) yielded 364 paired patients (372 WSIs). Twenty paired cases lacked native MPP metadata (triggering forced fallback $\mathrm{{mpp}}=0.2325$) and were excluded prior to modeling, leaving 344 patients (352 WSIs). TRIDENT v0.3.0 extracted 20$\times$ UNI2-h features ($224\times224$ px, level-0 stride 448 px, overlap 0; 3,584-px region side length 0.833--0.944 mm [median 0.903 mm] TCGA, 0.896 mm CPTAC). Official CMS labels used Synapse \texttt{{syn4978511}}. Excluded 20 paired QC IDs: {{\scriptsize\texttt{{{esc(qc_ids)}}}}}.
+\noindent\textbf{{Note S1 (Cohort Provenance, Tiling \& QC Exclusions):}} TCGA-COAD/READ contained 616 FFPE patients (625 WSIs); intersecting with legacy HiSeqV2 RNA-seq (380 fresh-frozen primary tumor profiles) yielded 364 paired patients (372 WSIs). Twenty paired cases lacked native MPP metadata (triggering forced fallback $\mathrm{{mpp}}=0.2325$) and were excluded prior to modeling, leaving 344 patients (352 WSIs). TRIDENT v0.3.0 extracted 20$\times$ UNI2-h features ($224\times224$ px, level-0 stride 448 px, overlap 0; 3,584-px region side length 0.833--0.944 mm [median 0.903 mm] TCGA, 0.896 mm CPTAC). Official CMS labels used Synapse \texttt{{syn4978511}}. Excluded 20 paired QC IDs:\\
+{qc_lines}.
 
 \begin{{table}}[htbp]
 \centering
