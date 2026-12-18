@@ -60,17 +60,27 @@ This repository is released under the MIT License (see `LICENSE`), subject to th
 ## Minimal Usage & Artifact Provenance
 
 ```bash
-# 1. Point DATA_ROOT to your local dataset directory containing CRC/
+# 1. Point DATA_ROOT to your local dataset directory containing CRC/ and add repo root to PYTHONPATH
 export DATA_ROOT=/path/to/datasets
+export PYTHONPATH="$PWD${PYTHONPATH:+:$PYTHONPATH}"
 
 # 2. Prepare strictly fold-local RNA HVGs and 20-Hallmark targets
 python src/core/prepare_fold_local_rna.py
 
 # 3. Primary JBHI fold-local training & evaluation entrypoint
 python src/core/train_foldlocal_jbhi_models.py --method r2p --fold 0 --out_dir results/r2p_fold0
-# (Also supports --method w_o_pathway | w_o_global | w_o_region | shuffled_rna | wsi_only | abmil | tangle)
+# Supported methods in train_foldlocal_jbhi_models.py:
+#   --method r2p | abmil | tangle_official
+# R2P-MIL ablations:
+#   --method r2p --r2p_variant no_pathway
+#   --method r2p --r2p_variant no_global
+# Additional comparators / ablations use dedicated entrypoints in src/core/ and src/revision_experiments/:
+#   WSI-only: src/core/train_jbhi_wsi_only.py
+#   w/o Region: src/core/run_no_region_final_protocol.py
+#   Shuffled RNA / Visual SSL / 2x2 / TransMIL / 3-seed: src/revision_experiments/
 ```
 
-- **Official TANGLE Reference:** TANGLE comparators follow the official CVPR 2024 implementation (`MahmoodLab/TANGLE`, 100 epochs, `B = 64`, `tau = 0.01`, smooth-rank checkpoint selection).
+- **Official TANGLE Reference & Placement:** TANGLE comparators follow the official CVPR 2024 implementation (`MahmoodLab/TANGLE`, commit `266a756a2574e18baab0b56a6809b5b274d48f14`; 100 epochs, `B = 64`, `tau = 0.01`, smooth-rank checkpoint selection; requires `einops`). Clone/place it at `${DATA_ROOT}/CRC/projects/02_tcga_multimodal_mol_guided/external_baselines/TANGLE_official_266a756/`.
+- **Required Local Input Files under `${DATA_ROOT}/CRC/`:** `paired_5fold.csv` (locked outer 5-fold patient manifest), `rna_case_expression_hiseqv2_log2.tsv.gz` (TCGA HiSeqV2 log2 RNA expression), `h.all.v2023.2.Hs.symbols.gmt` (MSigDB Hallmark gene sets), `pathway_targets_paired_raw.csv`, and extracted 20x UNI2-h patch feature `.h5` files (`features`, `coords`).
 - **Fig. 5C Pretraining Checkpoint Provenance:** `r2p_foldlocal/pretraining/fold0.pt` — SHA-256 `5ecf455fb36439615420073c9ffc76edb669f289f96fd486766113a274ddb1f8`.
 - **Scope of Released Artifacts:** This lightweight repository releases the core training, model (`src/wsi/habmil.py`), RNA preprocessing (`src/core/prepare_tcga_multimodal_step2_hallmark_hvg.py`), evaluation, revision-experiment, and figure-generation scripts, outer five-fold patient manifests, 35-checkpoint inner train/val/test class counts (`manifests/tcga_inner_split_counts.csv`), the 20-case QC exclusion audit, and audited summary CSV artifacts (`results_summary/`). Binary `.pt` checkpoints and patient-level prediction files are not bundled.
