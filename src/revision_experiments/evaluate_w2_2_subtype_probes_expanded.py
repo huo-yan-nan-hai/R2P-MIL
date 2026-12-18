@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Outer-fold subtype probes for frozen bag and pathway-readout features."""
 from __future__ import annotations
@@ -16,7 +17,7 @@ from sklearn.model_selection import GridSearchCV, StratifiedKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 STEP1 = ROOT / "data/tcga_crc_multimodal_step1_20260707"
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"

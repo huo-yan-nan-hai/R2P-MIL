@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"
 OUT = ROOT / "results/jbhi_resubmission/fold_local_rna"

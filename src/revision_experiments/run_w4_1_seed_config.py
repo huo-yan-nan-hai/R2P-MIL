@@ -9,7 +9,7 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 REVISION = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 SCRIPTS = PROJECT / "scripts/jbhi_resubmission"

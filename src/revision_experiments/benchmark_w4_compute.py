@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 REV = ROOT / "results/jbhi_major_revision_20261214"
 BASE = ROOT / "results/jbhi_resubmission"
 SCRIPTS = REV / "scripts"

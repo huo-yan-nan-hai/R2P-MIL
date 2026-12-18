@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Evaluate frozen pathway-route outputs against CPTAC and HEST references."""
 from __future__ import annotations
@@ -18,7 +19,7 @@ from scipy.stats import pearsonr, rankdata, spearmanr
 from sklearn.metrics import roc_auc_score
 
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 PUBLIC = Path("/home/datasets/public_datasets")
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 INFERENCE = REVISION / "wave2_zero_shot/W2_1_external_route_inference_20261215_attempt2"

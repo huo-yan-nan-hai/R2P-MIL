@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Run the final-protocol flat (no-region) R2P-MIL ablation.
 
@@ -18,7 +19,7 @@ import numpy as np
 from torch import nn
 
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 SCRIPT_DIR = ROOT / "projects" / "02_tcga_multimodal_mol_guided" / "scripts"
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))

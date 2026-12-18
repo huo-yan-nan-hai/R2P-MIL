@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Locked, post-inference evaluation of SurGen UNI2-h zero-shot predictions."""
 from __future__ import annotations
@@ -13,7 +14,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score, brier_score_loss, roc_auc_score
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 EXPERIMENT = ROOT / "experiments/project2_public_encoder_fair_comparison_20261022"
 AUDITS = EXPERIMENT / "audits"
 RESULTS = EXPERIMENT / "results"

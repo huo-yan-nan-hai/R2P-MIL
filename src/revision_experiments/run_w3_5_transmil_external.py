@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 REVISION_SCRIPTS = REVISION / "scripts"
 FOLD_SHA256 = "7c734175cf249ca00a502e7d47dc0e5f3866b5e5d8bebd01c23266736eb42589"

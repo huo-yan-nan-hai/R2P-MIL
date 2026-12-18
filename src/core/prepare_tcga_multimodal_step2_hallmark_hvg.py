@@ -1,3 +1,4 @@
+import os
 ﻿#!/usr/bin/env python3
 from __future__ import annotations
 
@@ -10,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 
-CRC_ROOT = Path("${DATA_ROOT}/CRC")
+CRC_ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 STEP1 = CRC_ROOT / "data" / "tcga_crc_multimodal_step1_20260707"
 BASE_STEP2 = CRC_ROOT / "data" / "tcga_crc_multimodal_step2_20260712_exclude_bad25"
 OUT = CRC_ROOT / "data" / "tcga_crc_multimodal_step2_20260714_hallmark_hvg_exclude_bad25"

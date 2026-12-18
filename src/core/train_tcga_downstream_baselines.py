@@ -14,7 +14,7 @@ import torch
 from sklearn.metrics import roc_auc_score
 from torch import nn
 
-CRC_ROOT = Path("${DATA_ROOT}/CRC")
+CRC_ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 if str(CRC_ROOT) not in sys.path:
     sys.path.insert(0, str(CRC_ROOT))
 
@@ -30,7 +30,10 @@ except Exception:
 import eval_downstream_transfer_strict_kfold as strict_eval
 import train_molecular_guided_repr as mol
 import train_region_molecular_guided as region_mol
-import train_region_graph_molecular_guided as region_graph
+try:
+    import train_region_graph_molecular_guided as region_graph
+except ImportError:
+    region_graph = None
 
 STEP1 = CRC_ROOT / "data" / "tcga_crc_multimodal_step1_20260707"
 STEP2 = Path(os.environ.get("TCGA_CRC_STEP2_DIR", CRC_ROOT / "data" / "tcga_crc_multimodal_step2_20260708"))

@@ -19,7 +19,7 @@ import pandas as pd
 import torch
 
 
-CRC_ROOT = Path("${DATA_ROOT}/CRC")
+CRC_ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 PROJECT = CRC_ROOT / "projects/02_tcga_multimodal_mol_guided"
 EXPERIMENT = CRC_ROOT / "experiments/project2_public_encoder_fair_comparison_20261022"
 RESULTS = CRC_ROOT / "results/jbhi_resubmission"

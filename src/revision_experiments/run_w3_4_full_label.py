@@ -18,7 +18,7 @@ from scipy.stats import pearsonr, spearmanr
 from sklearn.metrics import roc_auc_score
 from torch import nn
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 STEP1 = ROOT / "data/tcga_crc_multimodal_step1_20260707"
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"

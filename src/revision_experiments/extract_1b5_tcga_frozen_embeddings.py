@@ -16,7 +16,7 @@ import numpy as np
 import torch
 
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 SCRIPT_DIR = ROOT / "results/jbhi_major_revision_20261214/scripts"
 OUT_DIR = ROOT / "results/jbhi_major_revision_20261214/wave1_zero_shot/1B_5_tcga_frozen_embeddings"
 GPU_INDEX = 4

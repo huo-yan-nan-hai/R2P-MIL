@@ -60,13 +60,17 @@ This repository is released under the MIT License (see `LICENSE`), subject to th
 ## Minimal Usage & Artifact Provenance
 
 ```bash
-# 1. Prepare strictly fold-local RNA HVGs and 20-Hallmark targets
+# 1. Point DATA_ROOT to your local dataset directory containing CRC/
 export DATA_ROOT=/path/to/datasets
+
+# 2. Prepare strictly fold-local RNA HVGs and 20-Hallmark targets
 python src/core/prepare_fold_local_rna.py
 
-# 2. Pretrain and fine-tune R2P-MIL across locked five-fold splits
-python src/core/train_region_molecular_guided.py --help
+# 3. Primary JBHI fold-local training & evaluation entrypoint
+python src/core/train_foldlocal_jbhi_models.py --method r2p --fold 0 --out_dir results/r2p_fold0
+# (Also supports --method w_o_pathway | w_o_global | w_o_region | shuffled_rna | wsi_only | abmil | tangle)
 ```
 
+- **Official TANGLE Reference:** TANGLE comparators follow the official CVPR 2024 implementation (`MahmoodLab/TANGLE`, 100 epochs, `B = 64`, `tau = 0.01`, smooth-rank checkpoint selection).
 - **Fig. 5C Pretraining Checkpoint Provenance:** `r2p_foldlocal/pretraining/fold0.pt` — SHA-256 `5ecf455fb36439615420073c9ffc76edb669f289f96fd486766113a274ddb1f8`.
 - **Scope of Released Artifacts:** This lightweight repository releases the core training, model (`src/wsi/habmil.py`), RNA preprocessing (`src/core/prepare_tcga_multimodal_step2_hallmark_hvg.py`), evaluation, revision-experiment, and figure-generation scripts, outer five-fold patient manifests, 35-checkpoint inner train/val/test class counts (`manifests/tcga_inner_split_counts.csv`), the 20-case QC exclusion audit, and audited summary CSV artifacts (`results_summary/`). Binary `.pt` checkpoints and patient-level prediction files are not bundled.

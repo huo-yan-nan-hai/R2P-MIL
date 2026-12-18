@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Independent CPU audit for completed W4-1 seed/method runs."""
 from __future__ import annotations
@@ -14,7 +15,7 @@ import torch
 from scipy.stats import pearsonr, spearmanr
 from sklearn.metrics import roc_auc_score
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"
 MASTER = ROOT / "data/tcga_crc_multimodal_step1_20260707/tcga_crc_case_master.csv"

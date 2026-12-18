@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Fit fold-safe MSI/TMB probes on frozen 20-pathway routing readouts."""
 from __future__ import annotations
@@ -16,7 +17,7 @@ from sklearn.model_selection import GridSearchCV, KFold, StratifiedKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 INFERENCE = REVISION / "wave2_zero_shot/W2_1_tcga_route_probe_features_20261215"
 FOLD_FILE = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25/paired_5fold.csv"

@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Post-inference CPTAC Hallmark evaluation using source-fold RNA scalers."""
 from __future__ import annotations
@@ -13,7 +14,7 @@ import numpy as np
 import pandas as pd
 
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 PUBLIC = Path("/home/datasets/public_datasets/CRC_public_dataset/multimodal/CPTAC_COAD_WSI_RNA")
 RNA_MANIFEST = PUBLIC / "manifests/cptac_coad_wsi_rna_case_manifest.csv"
 RNA_ROOT = PUBLIC / "RNA_Seq_STAR_Counts"

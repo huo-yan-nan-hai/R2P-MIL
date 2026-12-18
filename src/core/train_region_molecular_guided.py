@@ -40,7 +40,7 @@ import pandas as pd
 import torch
 from torch import nn
 
-CRC_ROOT = Path("${DATA_ROOT}/CRC")
+CRC_ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 if str(CRC_ROOT) not in sys.path:
     sys.path.insert(0, str(CRC_ROOT))
 

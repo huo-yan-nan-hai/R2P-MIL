@@ -20,7 +20,7 @@ import pandas as pd
 import torch
 
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 PUBLIC = Path("/home/datasets/public_datasets")
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 SCRIPTS = REVISION / "scripts"

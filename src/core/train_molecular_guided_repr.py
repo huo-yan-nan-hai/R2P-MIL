@@ -40,7 +40,7 @@ from torch import nn
 import eval_downstream_transfer_strict_kfold as strict_eval
 
 
-CRC_ROOT = Path("${DATA_ROOT}/CRC")
+CRC_ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 STEP1 = CRC_ROOT / "data" / "tcga_crc_multimodal_step1_20260707"
 STEP2 = Path(os.environ.get("TCGA_CRC_STEP2_DIR", CRC_ROOT / "data" / "tcga_crc_multimodal_step2_20260708"))
 FOLD_FILE = STEP2 / "paired_5fold.csv"

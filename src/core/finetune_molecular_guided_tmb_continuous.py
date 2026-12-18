@@ -21,7 +21,7 @@ import torch
 from scipy.stats import pearsonr, spearmanr
 from torch import nn
 
-CRC_ROOT = Path("${DATA_ROOT}/CRC")
+CRC_ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 SCRIPT_DIR = CRC_ROOT / "projects" / "02_tcga_multimodal_mol_guided" / "scripts"
 for path in (CRC_ROOT, SCRIPT_DIR):
     if str(path) not in sys.path:
@@ -34,7 +34,10 @@ except Exception:
 
 import train_molecular_guided_repr as mol
 import train_region_molecular_guided as rg
-import train_multiscale_region_molecular_guided as ms
+try:
+    import train_multiscale_region_molecular_guided as ms
+except ImportError:
+    ms = None
 
 STEP1 = CRC_ROOT / "data" / "tcga_crc_multimodal_step1_20260707"
 STEP2 = Path(os.environ.get("TCGA_CRC_STEP2_DIR", CRC_ROOT / "data" / "tcga_crc_multimodal_step2_20260708"))

@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """Read-only source audit for W2 HEST spot annotations and subtype labels."""
 from __future__ import annotations
@@ -12,7 +13,7 @@ import h5py
 import pandas as pd
 
 
-ROOT = Path("${DATA_ROOT}/CRC")
+ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
 REVISION = ROOT / "results/jbhi_major_revision_20261214"
 OUT = REVISION / "wave2_zero_shot/W2_data_contract_audit_retry5_20261215"
 HEST = Path("/home/datasets/public_datasets/CRC_public_dataset/multimodal/HEST_CRC")
