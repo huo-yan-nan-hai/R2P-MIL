@@ -36,9 +36,18 @@ import finetune_region_molecular_guided_downstream as downstream
 import train_molecular_guided_repr as molecular
 import train_region_molecular_guided as regional
 import train_tcga_downstream_baselines as baselines
-from core.loss.tangle_loss import InfoNCE
-from core.models.mmssl import MMSSL
-from core.utils.learning import smooth_rank_measure
+try:
+    from core.loss.tangle_loss import InfoNCE
+except ImportError:
+    InfoNCE = None
+try:
+    from core.models.mmssl import MMSSL
+except ImportError:
+    MMSSL = None
+try:
+    from core.utils.learning import smooth_rank_measure
+except ImportError:
+    smooth_rank_measure = None
 
 
 def sha256(path):

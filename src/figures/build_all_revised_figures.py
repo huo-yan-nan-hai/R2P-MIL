@@ -364,15 +364,16 @@ def build_fig3_mechanisms_and_stability():
     axA.legend(handles=h_a, loc="upper center", bbox_to_anchor=(0.48, 1.11), ncol=3, frameon=False,
                fontsize=5.8, handletextpad=0.2, columnspacing=0.6)
 
-    # --- Panel B: Grouped Vertical Bars for 2x2 Architecture x Schedule (Option 2B) ---
+    # --- Panel B: Grouped Vertical Bars for Matched Global-Only 2x2 Architecture x Schedule ---
     axB = fig.add_subplot(gs[0, 1])
     groups = ["TCGA\n(R2P)", "TCGA\n(TANGLE)", "CPTAC\n(R2P)", "CPTAC\n(TANGLE)"]
-    flat = [0.820, 0.856, 0.877, 0.900720]
-    hier = [0.887, 0.870, 0.897, 0.923354]
+    # Exact full-precision unrounded AUROCs from audited Wave 1/3/4 CSVs (all four arms Global-only InfoNCE)
+    flat = [0.8201652892561985, 0.8564628099173554, 0.876543209877, 0.900720164609]
+    hier = [0.8831735537, 0.8701818181818182, 0.891460905350, 0.923353909465]
     xb = np.arange(len(groups))
     w = 0.34
     axB.bar(xb - w / 2, flat, width=w, color="#B8CBE0", edgecolor="#5B7DA1", lw=0.7, label="Flat ABMIL", zorder=3)
-    axB.bar(xb + w / 2, hier, width=w, color=C_R2P, edgecolor="#073B6B", lw=0.7, label="R2P Region", zorder=3)
+    axB.bar(xb + w / 2, hier, width=w, color=C_R2P, edgecolor="#073B6B", lw=0.7, label="R2P Region (Global)", zorder=3)
     for i, (f, h) in enumerate(zip(flat, hier)):
         axB.text(i + w / 2, h + 0.004, f"+{h - f:.3f}", ha="center", va="bottom",
                  fontsize=6.1, fontweight="bold", color=C_R2P)
@@ -380,8 +381,8 @@ def build_fig3_mechanisms_and_stability():
     axB.set_xticklabels(groups, fontsize=6.4, fontweight="bold")
     axB.set_ylim(0.78, 0.955)
     axB.set_ylabel("MSI AUROC")
-    axB.set_title("(B) 2×2 Architecture × Schedule", fontweight="bold", pad=22)
-    axB.legend(loc="upper center", bbox_to_anchor=(0.5, 1.11), ncol=2, frameon=False, fontsize=6.2)
+    axB.set_title("(B) 2×2 Architecture × Schedule (Global)", fontweight="bold", pad=22)
+    axB.legend(loc="upper center", bbox_to_anchor=(0.5, 1.11), ncol=2, frameon=False, fontsize=5.9, columnspacing=0.8)
     axB.grid(True, axis="y", linestyle=":", color="#D5D5D5", alpha=0.6)
 
     # --- Panel C: 2D Pareto Data Efficiency Frontier (Option 2C) ---

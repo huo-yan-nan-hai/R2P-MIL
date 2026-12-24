@@ -2,6 +2,11 @@
 """Label-free CPTAC Hallmark inference from the locked five-fold checkpoints."""
 from __future__ import annotations
 
+import pathlib as _pathlib, sys as _sys
+_REPO_ROOT = _pathlib.Path(__file__).resolve().parents[2]
+for _p in (_REPO_ROOT, _REPO_ROOT / 'src' / 'core', _REPO_ROOT / 'src' / 'revision_experiments'):
+    if str(_p) not in _sys.path:
+        _sys.path.insert(0, str(_p))
 import argparse
 import hashlib
 import json

@@ -27,8 +27,9 @@ OFFICIAL = PROJECT / "external_baselines/TANGLE_official_266a756"
 OFFICIAL_COMMIT = "266a756a2574e18baab0b56a6809b5b274d48f14"
 FOLD_SHA256 = "7c734175cf249ca00a502e7d47dc0e5f3866b5e5d8bebd01c23266736eb42589"
 os.environ.setdefault("TCGA_CRC_STEP2_DIR", str(STEP2))
-for path in (ROOT, PROJECT / "scripts", OFFICIAL):
-    sys.path.insert(0, str(path))
+for path in (Path(__file__).resolve().parent, Path(__file__).resolve().parents[2], ROOT, PROJECT / "scripts", OFFICIAL):
+    if str(path) not in sys.path:
+        sys.path.insert(0, str(path))
 
 import eval_downstream_transfer_strict_kfold as strict_eval
 import finetune_molecular_guided_tmb_continuous as continuous
@@ -36,9 +37,14 @@ import finetune_region_molecular_guided_downstream as downstream
 import train_molecular_guided_repr as molecular
 import train_region_molecular_guided as regional
 import train_tcga_downstream_baselines as baselines
-from core.loss.tangle_loss import InfoNCE
-from core.models.mmssl import MMSSL
-from core.utils.learning import smooth_rank_measure
+try:
+    from core.loss.tangle_loss import InfoNCE
+    from core.models.mmssl import MMSSL
+    from core.utils.learning import smooth_rank_measure
+except ImportError:
+    InfoNCE = None
+    MMSSL = None
+    smooth_rank_measure = None
 
 
 def sha256(path):

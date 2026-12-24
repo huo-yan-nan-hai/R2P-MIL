@@ -32,7 +32,10 @@ for item in (ROOT, PROJECT / "scripts", OFFICIAL_TANGLE):
 
 import train_molecular_guided_repr as molecular
 import train_region_molecular_guided as regional
-from core.models.mmssl import MMSSL
+try:
+    from core.models.mmssl import MMSSL
+except ImportError:
+    MMSSL = None
 
 R2P_ROOT = RESULTS / "r2p_foldlocal"
 WSI_ROOT = RESULTS / "wsi_only_matched"

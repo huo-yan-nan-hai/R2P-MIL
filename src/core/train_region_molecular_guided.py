@@ -41,8 +41,9 @@ import torch
 from torch import nn
 
 CRC_ROOT = Path(os.environ.get("DATA_ROOT", ".")) / "CRC"
-if str(CRC_ROOT) not in sys.path:
-    sys.path.insert(0, str(CRC_ROOT))
+for _p in (Path(__file__).resolve().parent, Path(__file__).resolve().parents[2], CRC_ROOT):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
 
 from src.wsi.habmil import FourierPositionEncoding, RelativePositionAttention
 

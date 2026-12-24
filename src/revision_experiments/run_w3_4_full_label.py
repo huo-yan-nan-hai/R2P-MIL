@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import pathlib as _pathlib, sys as _sys
+_REPO_ROOT = _pathlib.Path(__file__).resolve().parents[2]
+for _p in (_REPO_ROOT, _REPO_ROOT / 'src' / 'core', _REPO_ROOT / 'src' / 'revision_experiments'):
+    if str(_p) not in _sys.path:
+        _sys.path.insert(0, str(_p))
 import argparse
 import hashlib
 import json
@@ -43,7 +48,10 @@ import train_foldlocal_jbhi_models as base
 import train_region_molecular_guided as regional
 import train_tcga_downstream_baselines as baselines
 import run_w3_1_crossed_arch_schedule as w3
-from core.models.transmil import TransMIL
+try:
+    from core.models.transmil import TransMIL
+except ImportError:
+    TransMIL = None
 
 
 def sha256(path: Path) -> str:

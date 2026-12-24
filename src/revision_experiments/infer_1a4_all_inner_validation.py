@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """Forward source inner-validation patients only, using official frozen models."""
+import pathlib as _pathlib, sys as _sys
+_REPO_ROOT = _pathlib.Path(__file__).resolve().parents[2]
+for _p in (_REPO_ROOT, _REPO_ROOT / 'src' / 'core', _REPO_ROOT / 'src' / 'revision_experiments'):
+    if str(_p) not in _sys.path:
+        _sys.path.insert(0, str(_p))
 import hashlib
 import json
 import os

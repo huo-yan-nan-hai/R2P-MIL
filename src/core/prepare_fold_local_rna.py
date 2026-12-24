@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Train-only RNA selection and Hallmark targets for the locked outer folds."""
+import argparse
 import hashlib
 import json
 import os
@@ -14,8 +15,9 @@ PROJECT = ROOT / "projects/02_tcga_multimodal_mol_guided"
 STEP2 = ROOT / "data/tcga_crc_multimodal_step2_20260717_hallmark20_hvg_exclude_bad25"
 OUT = ROOT / "results/jbhi_resubmission/fold_local_rna"
 os.environ["TCGA_CRC_STEP2_DIR"] = str(STEP2)
-sys.path.insert(0, str(PROJECT / "scripts"))
-sys.path.insert(0, str(ROOT))
+for _p in (Path(__file__).resolve().parent, Path(__file__).resolve().parents[2], PROJECT / "scripts", ROOT):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
 import train_region_molecular_guided as regional
 import prepare_tcga_multimodal_step2_hallmark_hvg as preprocessing
 
@@ -29,6 +31,8 @@ def sha256(path):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Prepare strictly fold-local TCGA RNA HVGs and 20-Hallmark targets.")
+    parser.parse_args()
     fold_file = STEP2 / "paired_5fold.csv"
     expected = "7c734175cf249ca00a502e7d47dc0e5f3866b5e5d8bebd01c23266736eb42589"
     if sha256(fold_file) != expected:

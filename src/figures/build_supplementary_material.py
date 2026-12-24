@@ -54,7 +54,7 @@ def get_20_qc_ids() -> str:
         for v in d.values():
             if isinstance(v, list) and len(v) == 20 and all(isinstance(x, str) and x.startswith("TCGA-") for x in v):
                 return ", ".join(sorted(v))
-    return "See repository manifests (20 paired cases lacking native MPP metadata; forced fallback mpp=0.2325)."
+    return "See repository manifests (20 paired cases excluded prior to modeling because native MPP metadata were missing, which would otherwise require fallback mpp=0.2325)."
 
 
 def build_table_s2_compact_folds() -> str:
@@ -403,17 +403,19 @@ def main():
         for i in range(0, len(qc_list), 7)
     )
     tex = rf"""\documentclass[9pt,letterpaper]{{article}}
-\usepackage[margin=0.48in]{{geometry}}
+\usepackage[margin=0.45in]{{geometry}}
 \usepackage{{amsmath,amssymb}}
 \usepackage{{booktabs}}
 \usepackage{{graphicx}}
+\usepackage{{placeins}}
 \usepackage[hidelinks]{{hyperref}}
+\urlstyle{{same}}
 \usepackage{{caption}}
 \renewcommand{{\thetable}}{{S\arabic{{table}}}}
-\renewcommand{{\arraystretch}}{{1.04}}
-\captionsetup{{font=scriptsize,labelfont=bf,skip=3pt}}
-\setlength{{\textfloatsep}}{{6pt}}
-\setlength{{\intextsep}}{{6pt}}
+\renewcommand{{\arraystretch}}{{1.01}}
+\captionsetup{{font=scriptsize,labelfont=bf,skip=2pt}}
+\setlength{{\textfloatsep}}{{4.5pt}}
+\setlength{{\intextsep}}{{4.5pt}}
 
 \begin{{document}}
 \begin{{center}}
@@ -422,7 +424,7 @@ def main():
 \footnotesize Yibo Zhang, Weijun Pan, Kaixiang Sun, Yasi Zou, Heng Yang, Liang Zhao, Dexing Zhong, and Yanqing Ding --- IEEE JBHI (JBHI-07180-2026)
 \end{{center}}
 
-\noindent\textbf{{Note S1 (Cohort Provenance, Tiling \& QC Exclusions):}} TCGA-COAD/READ contained 616 FFPE patients (625 WSIs); intersecting with legacy HiSeqV2 RNA-seq (380 fresh-frozen primary tumor profiles, TCGA barcode \texttt{{-01}}, $\log_2$-transformed expression as distributed) yielded 364 paired patients (372 WSIs). Twenty paired cases lacked native MPP metadata (triggering forced fallback $\mathrm{{mpp}}=0.2325$) and were excluded prior to modeling, leaving 344 patients (352 WSIs). TRIDENT v0.3.0 performed automated tissue segmentation and $20\times$ resampling to extract UNI2-h features ($224\times224$ px, level-0 stride 448 px, overlap 0; 3,584-px region side length 0.833--0.944 mm [median 0.903 mm] TCGA, 0.896 mm CPTAC). Official CMS labels used Synapse \texttt{{syn4978511}}; TCGA mutation labels used the supplied gene-level table (wild-type negative, missing retained), while CPTAC-COAD (\texttt{{coad\_cptac\_2019}}) used \texttt{{MSI\_STATUS}} and coded mutation positivity as $\ge 1$ supplied MAF record without additional variant-class filtering (limiting direct cross-cohort comparison); CPTAC STAR RNA-seq used $\log_2(1+\mathrm{{TPM}})$. Excluded 20 paired QC IDs:\\
+\noindent\textbf{{Note S1 (Cohort Provenance, Tiling \& QC Exclusions):}} TCGA-COAD/READ contained 616 FFPE patients (625 WSIs); intersecting with legacy HiSeqV2 RNA-seq (380 fresh-frozen primary tumor profiles, TCGA barcode \texttt{{-01}}, $\log_2$-transformed expression as distributed) yielded 364 paired patients (372 WSIs). Twenty paired cases were excluded prior to modeling because their slides lacked native MPP metadata (which would otherwise have required an unverified fallback spacing of $\mathrm{{mpp}}=0.2325$), leaving 344 patients (352 WSIs). TRIDENT v0.3.0 performed automated tissue segmentation and $20\times$ resampling to extract UNI2-h features ($224\times224$ px, level-0 stride 448 px, overlap 0; 3,584-px region side length 0.833--0.944 mm [median 0.903 mm] TCGA, 0.896 mm CPTAC). Official CMS labels used Synapse \texttt{{syn4978511}}; TCGA mutation labels used the supplied gene-level table (wild-type negative, missing retained), while CPTAC-COAD (\texttt{{coad\_cptac\_2019}}) used \texttt{{MSI\_STATUS}} and coded mutation positivity as $\ge 1$ supplied MAF record without additional variant-class filtering (limiting direct cross-cohort comparison); CPTAC STAR RNA-seq used $\log_2(1+\mathrm{{TPM}})$. Excluded 20 paired QC IDs:\\
 {qc_lines}.
 
 \begin{{table}}[htbp]
@@ -450,7 +452,9 @@ CPTAC limitation & GDC returned no slide-level tissue-type records matchable to 
 {build_table_s8_routing_hest()}
 {build_table_s9_sensitivity()}
 
-\noindent\textbf{{Note S2 (Code Repository \& Compute Accounting):}} Core model (\texttt{{RegionHierPathwayMIL}} in \texttt{{src/core/train\_region\_molecular\_guided.py}}; Fourier/RelPos blocks in \texttt{{src/wsi/habmil.py}}), training, fold-local RNA preprocessing (\texttt{{src/core/prepare\_fold\_local\_rna.py}} reproduces inner splits and scalers from public HiSeqV2 + MSigDB Hallmark v2023.2 GMT \texttt{{8ff1f036f0988c99}}), evaluation, revision-experiment, and figure scripts, outer five-fold manifests, 35-checkpoint inner train/val/test class counts (\texttt{{manifests/tcga\_inner\_split\_counts.csv}}), the 20-case QC audit, \texttt{{fold0.pt}} SHA-256 prefix (\texttt{{5ecf455fb3643961}}), and audited summary CSVs are available at \url{{https://github.com/huo-yan-nan-hai/R2P-MIL}} (release tag \texttt{{jbhi-revision}}). Honoring our original commitment, trained aggregation checkpoints and patient-level predictions will be archived and released upon acceptance (and can be provided on request during review). On one RTX A6000 (48 GiB), R2P-MIL uses 1.89M params, 3.44 GiB peak VRAM, and 8.57 ms/case inference (47 PAIP slides), vs. 7.09M / 9.35 GiB / 24.95 ms for TANGLE and 22.55 ms for TransMIL.
+\FloatBarrier
+\vspace{{2pt}}
+{{\footnotesize\noindent\textbf{{Note S2 (Code Repository \& Compute Accounting):}} Core model (\texttt{{RegionHierPathwayMIL}} in \nolinkurl{{src/core/train_region_molecular_guided.py}}; Fourier/RelPos blocks in \nolinkurl{{src/wsi/habmil.py}}), training, fold-local RNA preprocessing (\nolinkurl{{src/core/prepare_fold_local_rna.py}} reproduces inner splits and scalers from public HiSeqV2 + MSigDB Hallmark v2023.2 GMT \nolinkurl{{8ff1f036f0988c99}}), evaluation, revision-experiment, and figure scripts, outer five-fold manifests, 35-checkpoint inner train/val/test class counts (\nolinkurl{{manifests/tcga_inner_split_counts.csv}}), the 20-case QC audit, \nolinkurl{{fold0.pt}} SHA-256 prefix (\nolinkurl{{5ecf455fb3643961}}), and audited summary CSVs are available at \url{{https://github.com/huo-yan-nan-hai/R2P-MIL}} (release tag \texttt{{jbhi-revision}}). Honoring our original commitment, trained aggregation checkpoints and patient-level predictions will be archived and released upon acceptance (and can be provided on request during review). On one RTX A6000 (48 GiB), R2P-MIL uses 1.89M params, 3.44 GiB peak VRAM, and 8.57 ms/case inference (47 PAIP slides), vs. 1.05M / 0.88 GiB / 4.89 ms for ABMIL, 1.89M / 1.17 GiB / 9.18 ms for WSI-only, 7.09M / 9.35 GiB / 24.95 ms for TANGLE, and 22.55 ms for TransMIL.\par}}
 
 \end{{document}}
 """
