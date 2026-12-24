@@ -204,7 +204,7 @@ def build_table_s4_strata_cal() -> str:
         cal_rows.append(
             f"TCGA R2P-MIL ({cal_name}) & {gf('AUROC')} & {gp('AUROC')} & {gf('Brier')} & {gf('ECE10')} / {gp('ECE10')} & -- \\\\"
         )
-    cal_rows.append(r"CPTAC R2P-MIL (Target ROC / Source Thr.) & 0.897 & -- & -- & -- & 63.0\% / 98.1\% (Source thr.: 0\% spec.) \\")
+    cal_rows.append(r"CPTAC R2P-MIL (Target ROC / Source Thr.) & 0.897 & -- & 0.113 & -- & 63.0\% / 98.1\% (Source thr.: 0\% spec.) \\")
     cal_rows.append(r"PAIP 2020 R2P-MIL (Target ROC / Source Thr.) & 0.945 & -- & 0.145 & -- & 57.1\% / 100\% (Source thr.: 0\% spec.) \\")
 
     return rf"""
@@ -225,12 +225,12 @@ Gene & R2P ALL/MSS/MSI-H & TANGLE ALL/MSS/MSI-H & WSI ALL/MSS/MSI-H & CPTAC ($n_
 
 \begin{{table}}[htbp]
 \centering
-\caption{{TCGA MSI calibration audit (raw vs. inner-validation Platt/Isotonic; inner-val was also used for early stopping, so calibration gains may carry mild optimistic bias) and external operating points achieving at least 95\% sensitivity on target-cohort ROC curves (CPTAC: 95.8\% sensitivity; PAIP 2020: 100\% sensitivity). TCGA values represent five-fold mean AUROCs, whereas external AUROCs were computed from patient-level predictions averaged across five frozen source models.}}
+\caption{{TCGA MSI calibration audit (raw vs. inner-validation Platt/Isotonic; inner-val was also used for early stopping, so calibration gains may carry mild optimistic bias) and external operating points achieving at least 95\% sensitivity on target-cohort ROC curves (CPTAC: 95.8\% sensitivity; PAIP 2020: 100\% sensitivity). TCGA values represent five-fold mean AUROCs and Brier scores, whereas external AUROCs and Brier scores were computed from patient-level predictions averaged across five frozen source models.}}
 \scriptsize
 \resizebox{{\textwidth}}{{!}}{{%
 \begin{{tabular}}{{lccccc}}
 \toprule
-Evaluation Setting & AUROC & Pooled OOF AUC & Fold Brier & Fold / Pooled ECE$_{{10}}$ & Spec.@$\ge$95\%Sens / NPV \\
+Evaluation Setting & AUROC & Pooled OOF AUC & Brier score & Fold / Pooled ECE$_{{10}}$ & Spec.@$\ge$95\%Sens / NPV \\
 \midrule
 {chr(10).join(cal_rows)}
 \bottomrule
@@ -403,7 +403,7 @@ def main():
         for i in range(0, len(qc_list), 7)
     )
     tex = rf"""\documentclass[9pt,letterpaper]{{article}}
-\usepackage[margin=0.45in]{{geometry}}
+\usepackage[margin=0.42in]{{geometry}}
 \usepackage{{amsmath,amssymb}}
 \usepackage{{booktabs}}
 \usepackage{{graphicx}}
@@ -412,10 +412,10 @@ def main():
 \urlstyle{{same}}
 \usepackage{{caption}}
 \renewcommand{{\thetable}}{{S\arabic{{table}}}}
-\renewcommand{{\arraystretch}}{{1.01}}
+\renewcommand{{\arraystretch}}{{1.00}}
 \captionsetup{{font=scriptsize,labelfont=bf,skip=2pt}}
-\setlength{{\textfloatsep}}{{4.5pt}}
-\setlength{{\intextsep}}{{4.5pt}}
+\setlength{{\textfloatsep}}{{3.5pt}}
+\setlength{{\intextsep}}{{3.5pt}}
 
 \begin{{document}}
 \begin{{center}}
