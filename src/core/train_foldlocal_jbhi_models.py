@@ -463,7 +463,10 @@ def main():
     features.region_cache = regional.RegionFeatureCache(manifest, "uni2h", 0, args.seed, resample_each_epoch=False)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     core_files = ["core/models/mmssl.py", "core/models/abmil.py", "core/loss/tangle_loss.py", "core/utils/learning.py"]
-    hashes = {name: sha256(OFFICIAL / name) for name in core_files}
+    if args.method == "tangle_official" or all((OFFICIAL / name).exists() for name in core_files):
+        hashes = {name: sha256(OFFICIAL / name) for name in core_files}
+    else:
+        hashes = {}
     protocol = {
         "method": args.method, "label": {"tangle_official": "TANGLE (official-code CRC adaptation)",
                                            "r2p": "R2P-MIL", "abmil": "ABMIL"}[args.method],

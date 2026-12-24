@@ -225,12 +225,12 @@ Gene & R2P ALL/MSS/MSI-H & TANGLE ALL/MSS/MSI-H & WSI ALL/MSS/MSI-H & CPTAC ($n_
 
 \begin{{table}}[htbp]
 \centering
-\caption{{TCGA MSI calibration audit (raw vs. inner-validation Platt/Isotonic; note inner-val was also used for early stopping, so calibration gains may carry mild optimistic bias) and external 95\%-sensitivity operating points.}}
+\caption{{TCGA MSI calibration audit (raw vs. inner-validation Platt/Isotonic; inner-val was also used for early stopping, so calibration gains may carry mild optimistic bias) and external operating points achieving at least 95\% sensitivity on target-cohort ROC curves (CPTAC: 95.8\% sensitivity; PAIP 2020: 100\% sensitivity). TCGA values represent five-fold mean AUROCs, whereas external AUROCs were computed from patient-level predictions averaged across five frozen source models.}}
 \scriptsize
 \resizebox{{\textwidth}}{{!}}{{%
 \begin{{tabular}}{{lccccc}}
 \toprule
-Evaluation Setting & Fold-Mean AUC & Pooled OOF AUC & Fold Brier & Fold / Pooled ECE$_{{10}}$ & Spec.@95\%Sens / NPV \\
+Evaluation Setting & AUROC & Pooled OOF AUC & Fold Brier & Fold / Pooled ECE$_{{10}}$ & Spec.@$\ge$95\%Sens / NPV \\
 \midrule
 {chr(10).join(cal_rows)}
 \bottomrule
